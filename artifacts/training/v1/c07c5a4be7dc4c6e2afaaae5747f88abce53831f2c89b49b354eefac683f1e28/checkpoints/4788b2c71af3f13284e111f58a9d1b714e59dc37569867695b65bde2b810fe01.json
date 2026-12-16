@@ -1,0 +1,95 @@
+{
+  "record": {
+    "experiment_id": "c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28",
+    "outcome": {
+      "kind": "result",
+      "result": {
+        "candidate_id": "f2badc03cbe52bc4cd7fe0aba2369e56b13ad31a2a64b722f1d375f9d4ec3156",
+        "eligible": true,
+        "family": "tree",
+        "fit_ids_sha256": "3ea5dc79a11fdc7df170497095c5c35fc6d0eec19a88dd489b635b43bc6f386a",
+        "fit_seconds": 0.2205679581966251,
+        "fold": 3,
+        "iterations": null,
+        "loss_summary": null,
+        "metrics": {
+          "accuracy": 0.8423720223010643,
+          "average_precision": 0.29044519687849046,
+          "f1": 0.07164179104477612,
+          "fn": 293,
+          "fp": 18,
+          "no_predicted_positives": false,
+          "precision": 0.4,
+          "recall": 0.03934426229508197,
+          "roc_auc": 0.7197704131776546,
+          "tn": 1650,
+          "tp": 12
+        },
+        "optimization": {
+          "criterion_converged": null,
+          "eligible": true,
+          "n_iter": null,
+          "observation_scope": "outputs_and_preprocessing",
+          "policy": {
+            "early_stopping": false,
+            "max_iter": 1000,
+            "name": "mlp_bounded_finite",
+            "random_state": 42,
+            "version": 1,
+            "warm_start": false
+          },
+          "status": "SUCCESS",
+          "stop_reason": "estimator_fit_completed"
+        },
+        "peak_rss_raw": 237764608,
+        "peak_rss_units": "bytes on macOS; KiB on Linux",
+        "prediction_checks": {
+          "binary_labels": true,
+          "classes": [
+            0,
+            1
+          ],
+          "finite": true,
+          "probability_rows_normalized": true
+        },
+        "predictions_sha256": "027647331cb4afc8b460d81085930c4a40f83f479546974485fba7a377aa2356",
+        "preprocessing_sha256": "0133d8aecc3d051ae5bb677b778bf159b57a138e0c16f33ff0d93fd032a075fe",
+        "schema_version": 2,
+        "score_seconds": 0.06364212487824261,
+        "score_type": "uncalibrated_probability",
+        "scores_sha256": "c4fd56115e3e435ab73dddc34298271deceae58848a1d49a4edfd032cc35761a",
+        "status": "SUCCESS",
+        "stop_reason": "estimator_fit_completed",
+        "threadpools": [
+          {
+            "filepath": "/Users/ismailtatli/ShopSense/.venv/lib/python3.13/site-packages/sklearn/.dylibs/libomp.dylib",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libomp",
+            "user_api": "openmp",
+            "version": null
+          }
+        ],
+        "validation_ids_sha256": "ef22fa8d4d6cbf6881fdc5aaf3f06b74f4cba9b84dab247a03020edb4e59b81b",
+        "warning_count": 2,
+        "warnings": [
+          {
+            "category": "UserWarning",
+            "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+          },
+          {
+            "category": "UserWarning",
+            "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+          }
+        ],
+        "weights": null
+      },
+      "wall_seconds": 2.0900782919488847
+    },
+    "schema_version": 2,
+    "status": "SUCCESS",
+    "task_id": "4788b2c71af3f13284e111f58a9d1b714e59dc37569867695b65bde2b810fe01"
+  },
+  "schema_version": 1,
+  "sha256": "e75135c5ea25a144cfea8020b611218918d314cf39941f9344df44c85ad8d9a6"
+}

@@ -1,0 +1,226 @@
+{
+  "assignment_sha256": "d98929746dafd7de10f6a536f39cbf61dce23962c7d85638181ce23eac4c7568",
+  "canonicalization": "typed-predictors-v1",
+  "created_at_utc": "2026-11-05T15:51:11.470249+00:00",
+  "diagnostics": {
+    "cv_validation_coverage": 9864,
+    "folds": [
+      {
+        "fitting": {
+          "class_counts": {
+            "0": 6671,
+            "1": 1220
+          },
+          "groups": 7813,
+          "positive_fraction": 0.15460651374984158,
+          "rows": 7891
+        },
+        "fold": 0,
+        "group_overlap": 0,
+        "holdout_members": 0,
+        "row_overlap": 0,
+        "validation": {
+          "class_counts": {
+            "0": 1667,
+            "1": 306
+          },
+          "groups": 1953,
+          "positive_fraction": 0.15509376583882412,
+          "rows": 1973
+        }
+      },
+      {
+        "fitting": {
+          "class_counts": {
+            "0": 6670,
+            "1": 1221
+          },
+          "groups": 7813,
+          "positive_fraction": 0.15473324040045622,
+          "rows": 7891
+        },
+        "fold": 1,
+        "group_overlap": 0,
+        "holdout_members": 0,
+        "row_overlap": 0,
+        "validation": {
+          "class_counts": {
+            "0": 1668,
+            "1": 305
+          },
+          "groups": 1953,
+          "positive_fraction": 0.15458692346680183,
+          "rows": 1973
+        }
+      },
+      {
+        "fitting": {
+          "class_counts": {
+            "0": 6670,
+            "1": 1221
+          },
+          "groups": 7813,
+          "positive_fraction": 0.15473324040045622,
+          "rows": 7891
+        },
+        "fold": 2,
+        "group_overlap": 0,
+        "holdout_members": 0,
+        "row_overlap": 0,
+        "validation": {
+          "class_counts": {
+            "0": 1668,
+            "1": 305
+          },
+          "groups": 1953,
+          "positive_fraction": 0.15458692346680183,
+          "rows": 1973
+        }
+      },
+      {
+        "fitting": {
+          "class_counts": {
+            "0": 6670,
+            "1": 1221
+          },
+          "groups": 7812,
+          "positive_fraction": 0.15473324040045622,
+          "rows": 7891
+        },
+        "fold": 3,
+        "group_overlap": 0,
+        "holdout_members": 0,
+        "row_overlap": 0,
+        "validation": {
+          "class_counts": {
+            "0": 1668,
+            "1": 305
+          },
+          "groups": 1954,
+          "positive_fraction": 0.15458692346680183,
+          "rows": 1973
+        }
+      },
+      {
+        "fitting": {
+          "class_counts": {
+            "0": 6671,
+            "1": 1221
+          },
+          "groups": 7813,
+          "positive_fraction": 0.1547136340598074,
+          "rows": 7892
+        },
+        "fold": 4,
+        "group_overlap": 0,
+        "holdout_members": 0,
+        "row_overlap": 0,
+        "validation": {
+          "class_counts": {
+            "0": 1667,
+            "1": 305
+          },
+          "groups": 1953,
+          "positive_fraction": 0.1546653144016227,
+          "rows": 1972
+        }
+      }
+    ],
+    "holdout": {
+      "class_counts": {
+        "0": 2084,
+        "1": 382
+      },
+      "groups": 2439,
+      "positive_fraction": 0.1549067315490673,
+      "rows": 2466
+    },
+    "holdout_fraction": 0.2,
+    "holdout_group_overlap": 0,
+    "holdout_row_overlap": 0,
+    "overall": {
+      "class_counts": {
+        "0": 10422,
+        "1": 1908
+      },
+      "groups": 12205,
+      "positive_fraction": 0.15474452554744525,
+      "rows": 12330
+    },
+    "pagevalues_ablation_overlap": 0,
+    "training": {
+      "class_counts": {
+        "0": 8338,
+        "1": 1526
+      },
+      "groups": 9766,
+      "positive_fraction": 0.15470397404703973,
+      "rows": 9864
+    }
+  },
+  "environment": {
+    "architecture": "arm64",
+    "packages": {
+      "build": "1.6.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.28.0",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "pip": "25.2",
+      "pytest": "8.4.2",
+      "ruff": "0.17.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "80.10.2",
+      "shopsense": "0.2.0",
+      "threadpoolctl": "3.8.0",
+      "ucimlrepo": "0.0.7",
+      "wheel": "0.48.0"
+    },
+    "platform": "darwin",
+    "python": "3.13.9"
+  },
+  "generator_sha256": "8aa4a0ce09caa6fee28593b76a66093629dce3fa298f61cf3d8df185dfa2c32f",
+  "independence": "Exact predictor groups; genuine user identifiers unavailable",
+  "policy": {
+    "cv_prevalence_tolerance": 0.01,
+    "cv_size_bounds": [
+      0.18,
+      0.22
+    ],
+    "holdout_fold": 0,
+    "holdout_prevalence_tolerance": 0.01,
+    "holdout_size_bounds": [
+      0.19,
+      0.21
+    ],
+    "method": "StratifiedGroupKFold",
+    "n_splits": 5,
+    "seed": 42,
+    "shuffle": true
+  },
+  "predictors": [
+    "Administrative",
+    "Administrative_Duration",
+    "Informational",
+    "Informational_Duration",
+    "ProductRelated",
+    "ProductRelated_Duration",
+    "BounceRates",
+    "ExitRates",
+    "PageValues",
+    "SpecialDay",
+    "Month",
+    "OperatingSystems",
+    "Browser",
+    "Region",
+    "TrafficType",
+    "VisitorType",
+    "Weekend"
+  ],
+  "schema_version": 1,
+  "source_rows": 12330,
+  "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "split_id": "bb7f93e20224c704e5b7a2eaed0bf8b01803f0d95f29ca0b6439413318e6b82a"
+}

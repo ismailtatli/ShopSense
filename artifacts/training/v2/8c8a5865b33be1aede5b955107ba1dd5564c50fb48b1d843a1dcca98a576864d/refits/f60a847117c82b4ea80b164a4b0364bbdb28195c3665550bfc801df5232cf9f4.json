@@ -1,0 +1,64 @@
+{
+  "record": {
+    "candidate": {
+      "base": 1,
+      "candidate_id": "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "balanced"
+    },
+    "fit_seconds": 2.4629305829294026,
+    "manifest_sha256": "81efe246a53e2ab3b1652f1fbb175ac1d825bfca262cf30b3f64857cecda13d3",
+    "model_directory": "models/f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+    "optimization": {
+      "eligible": true,
+      "error": null,
+      "finite_parameters_and_preprocessing": true,
+      "fit_seconds": 2.4629305829294026,
+      "fit_status": 0,
+      "n_iter": [
+        15745
+      ],
+      "n_support": [
+        5571,
+        1096
+      ],
+      "observation_scope": "final_parameters_preprocessing_and_outputs",
+      "policy": {
+        "early_stopping": false,
+        "max_iter": 1000,
+        "name": "mlp_bounded_finite",
+        "random_state": 42,
+        "version": 1,
+        "warm_start": false
+      },
+      "solver_policy": {
+        "convergence_warning_eligible": false,
+        "max_iter": 300000,
+        "name": "svc_strict_solver",
+        "require_fit_status_zero": true,
+        "version": 2
+      },
+      "status": "SUCCESS",
+      "stop_reason": "solver_stopping_criterion_met",
+      "warnings": []
+    },
+    "roundtrip": {
+      "prediction_sha256": "ca81bf5dd73a39ec59847f889e0e212df76b1e41ffbea85eeea0ee1fe1668793",
+      "row_ids_sha256": "322beb3a272574ac28215aa06f33a95100297438f8588aae12e792dd56497891",
+      "score_type": "decision_margin",
+      "scores_sha256": "c83e987bc8081d7d37b069054735c6b2b2ec81a4279434c687b8789f45257101",
+      "training_probe_rows": 32
+    },
+    "selection_sha256": "decea2dbdb73aa3b31a64615494ab5db12d9cd9dd9cd88ef0498281f1ea49276",
+    "status": "SUCCESS",
+    "wall_seconds": 4.278371458174661,
+    "warnings": []
+  },
+  "schema_version": 1,
+  "sha256": "e0e9654daed033c0f33aa3c81dcf6cd7d14904a866f40786c5603fa19be53111"
+}

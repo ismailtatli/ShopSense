@@ -1,0 +1,22 @@
+{
+  "canonical_fold_csv_sha256": "501095364bfb14fffea0a85aed0dfd6fc485b0158da5d950a7d782eb1b8c7f14",
+  "code_sha256": {
+    "finalization.py": "9b6ecba49813d0371e1adc22133bd7b981849807b7e550fd7e94184b35d8b525",
+    "finalize_phase03b_r2.py": "2f946bcd34ffdccaa4654fd55adc91d03b08269519d1bb112a1f90752ce4f84b"
+  },
+  "execution_handoff_id": "7b4b68d79165ae070dcd3a8dd4cce98ef6d8bd371e8d467844101b63a807dde4",
+  "original_fold_csv_sha256": "7dd861bee52e5f127f193189fda8ba1ecfb46ffdd04d19f1cef5b62c9fde33a5",
+  "purpose": "nested_csv_repr_handoff_v1",
+  "raw_cv_json_sha256": "0f1fb74392d28ae27a0a1207ef4b073eb605892f24241218afc067b8f4f66bb3",
+  "representation_only_columns": [
+    "loss_summary",
+    "prediction_checks",
+    "threadpools",
+    "weights"
+  ],
+  "schema_version": 1,
+  "scientific_experiment_id": "8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d",
+  "scientific_settings_changed": false,
+  "selection_sha256": "decea2dbdb73aa3b31a64615494ab5db12d9cd9dd9cd88ef0498281f1ea49276",
+  "semantic_equality": true
+}

@@ -1,0 +1,11 @@
+schema_version = 1
+phase = "3B"
+execution = "full_training"
+modeling_config = "configs/modeling-v2.toml"
+output = "artifacts/training/v1"
+cv_fits = 330
+refits = 10
+global_seconds = 10800
+seed = 42
+selection_metric = "average_precision"
+tie_tolerance = 1e-12

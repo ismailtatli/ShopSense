@@ -1,0 +1,410 @@
+{
+  "bytes": 388802,
+  "environment": {
+    "architecture": "arm64",
+    "packages": {
+      "build": "1.6.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.28.0",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "pip": "25.2",
+      "pytest": "8.4.2",
+      "ruff": "0.17.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "80.10.2",
+      "shopsense": "0.3.1",
+      "threadpoolctl": "3.8.0",
+      "ucimlrepo": "0.0.7",
+      "wheel": "0.48.0"
+    },
+    "platform": "darwin",
+    "python": "3.13.9"
+  },
+  "file": "pipeline.joblib",
+  "metadata": {
+    "assignment_sha256": "d98929746dafd7de10f6a536f39cbf61dce23962c7d85638181ce23eac4c7568",
+    "candidate": {
+      "base": 1,
+      "candidate_id": "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "balanced"
+    },
+    "complete_cv_results": 330,
+    "decision_policy": "native_predict; no threshold tuning",
+    "doi": "10.24432/C5F88Q",
+    "execution_handoff_sha256": "f5bf0bd2de477e01b4d0bea0ade6f979b777e4df971f91c0eb4f0c4a76957feb",
+    "experiment_id": "8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d",
+    "feature_set": "without_PageValues",
+    "license": "CC BY 4.0",
+    "model_family": "svc",
+    "optimization": {
+      "eligible": true,
+      "error": null,
+      "finite_parameters_and_preprocessing": true,
+      "fit_seconds": 2.4629305829294026,
+      "fit_status": 0,
+      "n_iter": [
+        15745
+      ],
+      "n_support": [
+        5571,
+        1096
+      ],
+      "observation_scope": "final_parameters_preprocessing_and_outputs",
+      "policy": {
+        "early_stopping": false,
+        "max_iter": 1000,
+        "name": "mlp_bounded_finite",
+        "random_state": 42,
+        "version": 1,
+        "warm_start": false
+      },
+      "solver_policy": {
+        "convergence_warning_eligible": false,
+        "max_iter": 300000,
+        "name": "svc_strict_solver",
+        "require_fit_status_zero": true,
+        "version": 2
+      },
+      "status": "SUCCESS",
+      "stop_reason": "solver_stopping_criterion_met",
+      "warnings": []
+    },
+    "positive_class": 1,
+    "prediction_checks": {
+      "binary_labels": true,
+      "classes": [
+        0,
+        1
+      ],
+      "finite": true,
+      "probability_rows_normalized": false
+    },
+    "predictor_contract": [
+      "Administrative",
+      "Administrative_Duration",
+      "Informational",
+      "Informational_Duration",
+      "ProductRelated",
+      "ProductRelated_Duration",
+      "BounceRates",
+      "ExitRates",
+      "SpecialDay",
+      "Month",
+      "OperatingSystems",
+      "Browser",
+      "Region",
+      "TrafficType",
+      "VisitorType",
+      "Weekend"
+    ],
+    "preprocessing": {
+      "categories": [
+        [
+          "Aug",
+          "Dec",
+          "Feb",
+          "Jul",
+          "June",
+          "Mar",
+          "May",
+          "Nov",
+          "Oct",
+          "Sep"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        [
+          "1",
+          "10",
+          "11",
+          "12",
+          "13",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "1",
+          "10",
+          "11",
+          "12",
+          "13",
+          "14",
+          "15",
+          "16",
+          "17",
+          "18",
+          "19",
+          "2",
+          "20",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ],
+        [
+          "New_Visitor",
+          "Other",
+          "Returning_Visitor"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ],
+      "feature_names": [
+        "numeric__Administrative",
+        "numeric__Administrative_Duration",
+        "numeric__Informational",
+        "numeric__Informational_Duration",
+        "numeric__ProductRelated",
+        "numeric__ProductRelated_Duration",
+        "numeric__BounceRates",
+        "numeric__ExitRates",
+        "numeric__SpecialDay",
+        "categorical__Month_Aug",
+        "categorical__Month_Dec",
+        "categorical__Month_Feb",
+        "categorical__Month_Jul",
+        "categorical__Month_June",
+        "categorical__Month_Mar",
+        "categorical__Month_May",
+        "categorical__Month_Nov",
+        "categorical__Month_Oct",
+        "categorical__Month_Sep",
+        "categorical__OperatingSystems_1",
+        "categorical__OperatingSystems_2",
+        "categorical__OperatingSystems_3",
+        "categorical__OperatingSystems_4",
+        "categorical__OperatingSystems_5",
+        "categorical__OperatingSystems_6",
+        "categorical__OperatingSystems_7",
+        "categorical__OperatingSystems_8",
+        "categorical__Browser_1",
+        "categorical__Browser_10",
+        "categorical__Browser_11",
+        "categorical__Browser_12",
+        "categorical__Browser_13",
+        "categorical__Browser_2",
+        "categorical__Browser_3",
+        "categorical__Browser_4",
+        "categorical__Browser_5",
+        "categorical__Browser_6",
+        "categorical__Browser_7",
+        "categorical__Browser_8",
+        "categorical__Browser_9",
+        "categorical__Region_1",
+        "categorical__Region_2",
+        "categorical__Region_3",
+        "categorical__Region_4",
+        "categorical__Region_5",
+        "categorical__Region_6",
+        "categorical__Region_7",
+        "categorical__Region_8",
+        "categorical__Region_9",
+        "categorical__TrafficType_1",
+        "categorical__TrafficType_10",
+        "categorical__TrafficType_11",
+        "categorical__TrafficType_12",
+        "categorical__TrafficType_13",
+        "categorical__TrafficType_14",
+        "categorical__TrafficType_15",
+        "categorical__TrafficType_16",
+        "categorical__TrafficType_17",
+        "categorical__TrafficType_18",
+        "categorical__TrafficType_19",
+        "categorical__TrafficType_2",
+        "categorical__TrafficType_20",
+        "categorical__TrafficType_3",
+        "categorical__TrafficType_4",
+        "categorical__TrafficType_5",
+        "categorical__TrafficType_6",
+        "categorical__TrafficType_7",
+        "categorical__TrafficType_8",
+        "categorical__TrafficType_9",
+        "categorical__VisitorType_New_Visitor",
+        "categorical__VisitorType_Other",
+        "categorical__VisitorType_Returning_Visitor",
+        "categorical__Weekend_0",
+        "categorical__Weekend_1"
+      ],
+      "fitted_rows": 9864,
+      "means": [
+        2.318734793187348,
+        80.46908991819029,
+        0.5054744525547445,
+        35.06500021932126,
+        31.959245742092456,
+        1203.8461580730336,
+        0.022201658768146795,
+        0.0430736558053528,
+        0.06119221411192215
+      ],
+      "medians": [
+        1.0,
+        7.0625,
+        0.0,
+        0.0,
+        18.0,
+        605.94285715,
+        0.003125,
+        0.025,
+        0.0
+      ],
+      "variances": [
+        11.158546006713198,
+        31240.68981089604,
+        1.6348037692175634,
+        20587.022211430434,
+        2008.9746164627252,
+        3820852.0711699445,
+        0.0023604783000139486,
+        0.0023668927049292944,
+        0.03923199306184548
+      ]
+    },
+    "result_schema_version": 2,
+    "roundtrip_training_probe": {
+      "prediction_sha256": "ca81bf5dd73a39ec59847f889e0e212df76b1e41ffbea85eeea0ee1fe1668793",
+      "row_ids_sha256": "322beb3a272574ac28215aa06f33a95100297438f8588aae12e792dd56497891",
+      "score_type": "decision_margin",
+      "scores_sha256": "c83e987bc8081d7d37b069054735c6b2b2ec81a4279434c687b8789f45257101",
+      "training_probe_rows": 32
+    },
+    "scope": "complete_training_selection",
+    "selected_hyperparameters": {
+      "C": 10.0,
+      "break_ties": false,
+      "cache_size": 256,
+      "class_weight": "balanced",
+      "coef0": 0.0,
+      "decision_function_shape": "ovr",
+      "degree": 3,
+      "gamma": 0.01,
+      "kernel": "rbf",
+      "max_iter": 300000,
+      "probability": "deprecated",
+      "random_state": 42,
+      "shrinking": true,
+      "tol": 0.001,
+      "verbose": false
+    },
+    "selection_evidence": {
+      "actual_iterations": [
+        [
+          11599
+        ],
+        [
+          12522
+        ],
+        [
+          12557
+        ],
+        [
+          13174
+        ],
+        [
+          12234
+        ]
+      ],
+      "base": 1,
+      "budget_capped_folds": 0,
+      "candidate_id": "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 7.34902216703631,
+      "mean_accuracy": 0.6500415857483739,
+      "mean_average_precision": 0.33288677542952494,
+      "mean_f1": 0.39295899057453526,
+      "mean_precision": 0.2686546475225956,
+      "mean_recall": 0.7319961427193828,
+      "mean_roc_auc": 0.7532590536669288,
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.012382498038085972,
+      "std_average_precision": 0.01302371430292267,
+      "std_f1": 0.009716536746187573,
+      "std_precision": 0.007916778659191827,
+      "std_recall": 0.023302093679498335,
+      "std_roc_auc": 0.01013513609777519,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "balanced"
+    },
+    "selection_sha256": "decea2dbdb73aa3b31a64615494ab5db12d9cd9dd9cd88ef0498281f1ea49276",
+    "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+    "source_url": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+    "split_id": "bb7f93e20224c704e5b7a2eaed0bf8b01803f0d95f29ca0b6439413318e6b82a",
+    "training_fingerprint": "af8175b5d47c1c86fd80e5f4e86107081f7a0a1a24fbba38e4f080064d8328c6",
+    "training_row_ids_sha256": "fe1435cee1ec319ee8d9bb656fe37fad68a9ec4bbd1c5095d44f89ba6f61123f",
+    "training_rows": 9864,
+    "warnings": []
+  },
+  "schema_version": 1,
+  "sha256": "412c1af42ea65da7cb77e485aef3274fe05361c27f263496b684cf84c19830e3"
+}

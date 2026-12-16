@@ -1,0 +1,11 @@
+{
+  "record": {
+    "charged_seconds": 8.654669040814042,
+    "outcome_kind": "result",
+    "phase": "cv",
+    "task": "a81a90ef42060ae97890396a4926044fa3bcb204761f24bdb380318d85f675ac:3",
+    "worker_wall_seconds": 8.649592082947493
+  },
+  "schema_version": 1,
+  "sha256": "6a2f95d8232d6c2218d5997a0afba36a5ba3a7456d3e947ef11b3cff99e6e0ef"
+}

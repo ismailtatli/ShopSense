@@ -1,0 +1,2 @@
+# Final dashboard: use the accepted scientific and UI versions unchanged.
+-r requirements/phase05.lock

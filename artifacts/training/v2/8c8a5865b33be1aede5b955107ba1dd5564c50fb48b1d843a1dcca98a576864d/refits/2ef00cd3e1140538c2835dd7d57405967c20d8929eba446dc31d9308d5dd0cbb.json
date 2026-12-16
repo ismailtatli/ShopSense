@@ -1,0 +1,44 @@
+{
+  "record": {
+    "candidate": {
+      "base": 0,
+      "candidate_id": "2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb",
+      "family": "dummy",
+      "feature_set": "full",
+      "params": {},
+      "weighting": "unweighted"
+    },
+    "fit_seconds": 0.2412305420730263,
+    "manifest_sha256": "d0b0b24062ed98621d0b7f2aeece10fba95fbd070f7694dd5a7e25c56af0768b",
+    "model_directory": "models/2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb",
+    "optimization": {
+      "criterion_converged": null,
+      "eligible": true,
+      "n_iter": null,
+      "observation_scope": "outputs_and_preprocessing",
+      "policy": {
+        "early_stopping": false,
+        "max_iter": 1000,
+        "name": "mlp_bounded_finite",
+        "random_state": 42,
+        "version": 1,
+        "warm_start": false
+      },
+      "status": "SUCCESS",
+      "stop_reason": "estimator_fit_completed"
+    },
+    "roundtrip": {
+      "prediction_sha256": "ca81bf5dd73a39ec59847f889e0e212df76b1e41ffbea85eeea0ee1fe1668793",
+      "row_ids_sha256": "322beb3a272574ac28215aa06f33a95100297438f8588aae12e792dd56497891",
+      "score_type": "uncalibrated_probability",
+      "scores_sha256": "450cab2764372383217991c08aa06c07f7354ec9cb1e1ee23cc8008796c343dc",
+      "training_probe_rows": 32
+    },
+    "selection_sha256": "decea2dbdb73aa3b31a64615494ab5db12d9cd9dd9cd88ef0498281f1ea49276",
+    "status": "SUCCESS",
+    "wall_seconds": 2.1035382500849664,
+    "warnings": []
+  },
+  "schema_version": 1,
+  "sha256": "14f4c170e2b361ab8271b9ff6d286a78eb54631892af04c3af2a89e97d4c8088"
+}

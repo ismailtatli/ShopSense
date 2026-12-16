@@ -1,0 +1,14 @@
+{
+  "editable": false,
+  "import_path": "/Users/ismailtatli/ShopSense/.wheel-check/phase03b-r2-venv/lib/python3.13/site-packages/shopsense/recovery.py",
+  "package_version": "0.3.1",
+  "solver_policy": {
+    "convergence_warning_eligible": false,
+    "max_iter": 300000,
+    "name": "svc_strict_solver",
+    "require_fit_status_zero": true,
+    "version": 2
+  },
+  "source_modules_match": true,
+  "status": "PASS"
+}

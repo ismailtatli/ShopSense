@@ -1,0 +1,11 @@
+{
+  "record": {
+    "charged_seconds": 3.037826375104487,
+    "outcome_kind": "result",
+    "phase": "refit",
+    "task": "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+    "worker_wall_seconds": 2.9480545839760453
+  },
+  "schema_version": 1,
+  "sha256": "7498f0d02e42d0a378164dd301d42512279110753fab34a17812913ebb9d1157"
+}

@@ -1,0 +1,33 @@
+{
+  "accepted_cv": 330,
+  "actual_fits_this_recovery": 224,
+  "archive_members_verified": 631,
+  "completion": "PHASE03B_COMPLETE",
+  "equivalence_replays": 9,
+  "experiment_files_unchanged": 962,
+  "experiment_id": "8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d",
+  "final_refits": 10,
+  "historical_checkpoints_unchanged": 126,
+  "historical_files_unchanged": 630,
+  "holdout_evaluations": 0,
+  "holdout_predictions": 0,
+  "junit": {
+    "integration.xml": 18,
+    "pytest.xml": 464,
+    "wheel_pytest.xml": 464
+  },
+  "matching_wheel_source_installed_modules": 20,
+  "new_cv": 205,
+  "new_principal_fits_in_final_proof": 0,
+  "reused_cv": 125,
+  "sha256": {
+    "artifacts/phase03b_r2_verification/dist/shopsense-0.3.1-py3-none-any.whl": "5c6af1f99fa1df8dad61959f3e6ded06cfabdb0e38e037a062662792ae56a62b",
+    "artifacts/phase03b_r2_verification/dist/shopsense-0.3.1.tar.gz": "96d7e9f2208d6c12d561250b34dba07257f99be5874c3fd86504923a4296a93e",
+    "artifacts/phase03b_r2_verification/model_registry.json": "c6cd9e8ee17cf442ba1e256d89f31fb442c97b41b9eb22eb29e15d03b8d5686c",
+    "artifacts/phase03b_r2_verification/scientific_summary.json": "6c8c19a2f86d28a7208ae96f28f9c09e2df661ad1a0dcdf4fc706a8b7e659759",
+    "artifacts/phase03b_r2_verification/verification.json": "99138feec3feb35dbfa81d6a6de6f84b3821faf3ea955fe7e51bb54310b47981",
+    "docs/PHASE03B_R2_COMPLETION.md": "c7130463e3b6993719a9cb4a83fa0b731d12eddd42ef8c42661cccf93d9a34dd"
+  },
+  "status": "PASS",
+  "total_actual_fits_across_lineage": 351
+}

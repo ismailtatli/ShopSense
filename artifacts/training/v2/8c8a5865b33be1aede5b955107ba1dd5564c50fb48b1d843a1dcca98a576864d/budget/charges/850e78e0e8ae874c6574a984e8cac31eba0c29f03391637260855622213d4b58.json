@@ -1,0 +1,12 @@
+{
+  "record": {
+    "charged_seconds": 0,
+    "origin_sha256": "3e737ce8ab10d85cf11fcae013b1fe7788c4b4f3202c38ed2b8d973e21606fcc",
+    "outcome_kind": "reused",
+    "phase": "cv",
+    "task": "3350fc3f8742a7e4887ed39da9d5de6cfbb21372f04bde73b39c2511f16ddc8e:2",
+    "worker_wall_seconds": 0
+  },
+  "schema_version": 1,
+  "sha256": "ed7cf37ddf331105899d0f4bf2acd5e3b15819dd8f03a22294ff3fb7a3f190e7"
+}

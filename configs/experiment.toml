@@ -1,0 +1,40 @@
+phase = "2"
+dataset_id = 468
+raw_dir = "data/raw"
+audit_dir = "artifacts/audit"
+expected_rows = 12330
+expected_features = 17
+negative_count = 10422
+positive_count = 1908
+iqr_multiplier = 1.5
+
+# Modeling remains deferred. Approved group-aware protocol amendment is below.
+[future_protocol]
+seed = 42
+holdout_fraction = 0.20
+cv_folds = 5
+selection_metric = "average_precision"
+
+[split]
+directory = "data/splits/v1"
+source_sha256 = "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9"
+assignment_sha256 = "d98929746dafd7de10f6a536f39cbf61dce23962c7d85638181ce23eac4c7568"
+method = "StratifiedGroupKFold"
+n_splits = 5
+shuffle = true
+seed = 42
+holdout_fold = 0
+holdout_size_bounds = [0.19, 0.21]
+holdout_prevalence_tolerance = 0.01
+cv_size_bounds = [0.18, 0.22]
+cv_prevalence_tolerance = 0.01
+
+[development]
+eda_directory = "artifacts/eda/v1"
+preprocessing_report = "artifacts/preprocessing/v1/checks.json"
+numeric_imputation = "median"
+categorical_imputation = "__missing__"
+unknown_categories = "ignore"
+numeric_transform = "identity"
+output = "dense_float64"
+figure_dpi = 300

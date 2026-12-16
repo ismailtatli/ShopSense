@@ -1,0 +1,72 @@
+[
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/e133fb27d324dc28304d522a9d27f055708dc159bd78ed520781d68c1ec27781",
+    "family": "tree",
+    "feature_set": "full",
+    "manifest_sha256": "d1e78b0ff407d71011c1c4b2a8c4f054674f2974f88fba73e3ac7ec8e554d011",
+    "pipeline_sha256": "43b32da2702c21c547a88f658f4b605261409cea3cf98264d47914d83f6aff33"
+  },
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/cec4e8e1e7757006f132c35427af517835b84f2c1ed7ac01da2fd60f30b5ed9f",
+    "family": "tree",
+    "feature_set": "without_PageValues",
+    "manifest_sha256": "33cfe163bd6043f880d8bacf21141dc207bd0a8ad8a42b68665696d4d20b1d53",
+    "pipeline_sha256": "7290309b04d0d0c8dfad6aa3802847e42332bca64d83bcf2670e6c3b69b8f469"
+  },
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+    "family": "svc",
+    "feature_set": "full",
+    "manifest_sha256": "547aa3035bfa7c49dfe068686af4281cc7682fe20da976d36ca5f00b012fa8f9",
+    "pipeline_sha256": "57963998a13ed2744eb77ee01a0cfb0d3889e7697d16345d36845857a5f53112"
+  },
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+    "family": "svc",
+    "feature_set": "without_PageValues",
+    "manifest_sha256": "81efe246a53e2ab3b1652f1fbb175ac1d825bfca262cf30b3f64857cecda13d3",
+    "pipeline_sha256": "412c1af42ea65da7cb77e485aef3274fe05361c27f263496b684cf84c19830e3"
+  },
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/380b8ceeab0d6d68622c33a1b1d7d3daed21649bbcb7f9455d6f92521e9a952c",
+    "family": "mlp",
+    "feature_set": "full",
+    "manifest_sha256": "162862d725edebc59fde931d22eef44cd1f176ed098158b96c8f897c59679c39",
+    "pipeline_sha256": "844fbe86b41727cdafdfd61858a2e64f0461a90e03e48cc8412a37597680e324"
+  },
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/4212f1a39e300271016f5349f7a1feeff4291845aaf92687f01fa29072be009c",
+    "family": "mlp",
+    "feature_set": "without_PageValues",
+    "manifest_sha256": "ef3097910ceb07cad9463a543a53360cfae028b7c94b60d88913efc215f1b436",
+    "pipeline_sha256": "2163e3fdf1af94db1902032d976a1004f0c30a9c5c22731a97621e17182d2aa8"
+  },
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4",
+    "family": "forest",
+    "feature_set": "full",
+    "manifest_sha256": "d390f0d13f97d75ea59ea1499a99865fada45d9dafc68e061794b283832edf37",
+    "pipeline_sha256": "a61715f7c9b76a175ce22a711cf1a7b9f5dffdab2848053569520ed119e5aba7"
+  },
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/9af6bf82948aa5c232f1fc371e60aca12c33e4ae8d1707ef650bc3f13d4dbefb",
+    "family": "forest",
+    "feature_set": "without_PageValues",
+    "manifest_sha256": "b14cca9a1a9ee477a8b756ca355cc6bcdc0e22ce6bef6adc2c03a9154b7f2c57",
+    "pipeline_sha256": "24b8a72bfc7e42409567fd2e04315aa911c374fb3588c4338c9aca2caf80cdb1"
+  },
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb",
+    "family": "dummy",
+    "feature_set": "full",
+    "manifest_sha256": "d0b0b24062ed98621d0b7f2aeece10fba95fbd070f7694dd5a7e25c56af0768b",
+    "pipeline_sha256": "58dc72191921f09645549fc5763ee50290661a40d876d4716cece1b1c558786c"
+  },
+  {
+    "directory": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/c1400d383853c91df7cac43723220984bc12b9e1b66c60857f507b002e3d9621",
+    "family": "dummy",
+    "feature_set": "without_PageValues",
+    "manifest_sha256": "b9f56f73543814bfec17d1a6fd22243ba6c0f50cd49ca3d23beb7d7cf3685a22",
+    "pipeline_sha256": "b077020bc297e1df77e00965923434ef9d3d48faa80345d707fd70cd767a9517"
+  }
+]

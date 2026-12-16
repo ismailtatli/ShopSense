@@ -1,0 +1,11 @@
+{
+  "record": {
+    "charged_seconds": 352.6773002871778,
+    "origin": "artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/inventory.json",
+    "origin_sha256": "c89eeadf0cc17c3377ed155a05a135123988cd5003abddd5a2483cef16191072",
+    "phase": "carryover",
+    "task": "historical_principal"
+  },
+  "schema_version": 1,
+  "sha256": "394661882c24ba8e36ed405ada23c53485ab7c3a25db41f21124961274f85a5a"
+}

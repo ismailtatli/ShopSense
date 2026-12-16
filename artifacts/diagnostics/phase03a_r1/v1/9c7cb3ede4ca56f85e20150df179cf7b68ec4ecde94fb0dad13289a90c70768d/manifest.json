@@ -1,0 +1,112 @@
+{
+  "anchors": [
+    {
+      "base": 0,
+      "candidate_id": "ed730b4f33aef14f0c3af0b760371a89f11e1c1adb126dc6ca2c14b87d411c45",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "c1e8af2954991d5ddd6c2d0ec672ef8d4e4af6d770cb4c0610ccc08b30f88ab9",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "9f2480305f784c3f657f89449d2871bfcf0a57a611a69f881ffc53d5864546f9",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "453ec4345a66631a2543cfa18c9be268784a66f375f8dc2316a3a773119dd289",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    }
+  ],
+  "assignment_sha256": "d98929746dafd7de10f6a536f39cbf61dce23962c7d85638181ce23eac4c7568",
+  "caps": [
+    500,
+    1000
+  ],
+  "code_sha256": {
+    "/Users/ismailtatli/ShopSense/scripts/diagnose_mlp.py": "8086bf5669e4e5036f0ba9d7f06013567bfe34e12b6456d48f75bcf2874de0c7",
+    "src/shopsense/mlp_diagnostic.py": "5ef02187de9e082fbe9aefafee709a741001a29a40d332360f50a54731ff8ed3",
+    "src/shopsense/modeling.py": "1df8b66b1d9fd23fabc5a6cf63c1fada3ea0f403fcc2676bdc0ce3d3bb5559a1",
+    "src/shopsense/preprocessing.py": "f0000065c653c8784b5dca7f384b284ccebe2c5c8dcfd21df6e9f54397459f0a",
+    "src/shopsense/search.py": "e71f57e7e52018f829750cfc4e6a92f6933ce57a6983a41da906cbdfcc679e43"
+  },
+  "environment": {
+    "architecture": "arm64",
+    "packages": {
+      "build": "1.6.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.28.0",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "pip": "25.2",
+      "pytest": "8.4.2",
+      "ruff": "0.17.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "80.10.2",
+      "shopsense": "0.3.0",
+      "threadpoolctl": "3.8.0",
+      "ucimlrepo": "0.0.7",
+      "wheel": "0.48.0"
+    },
+    "platform": "darwin",
+    "python": "3.13.9"
+  },
+  "fit_ids_sha256": "e3712fae19ba24ea4c726b0cd6a4cf132cc640adc51752947168baccc3afdf94",
+  "fit_rows": 7891,
+  "fold": 0,
+  "fresh_independent_fits": true,
+  "global_seconds": 600,
+  "historical_artifacts_sha256": {
+    "artifacts/modeling/v1/4ed8d715a7660d054407d486fc67cfc983ba8d741f6e4fb9bd6f60cddcb702b9/preflight.json": "e356d36e1a137b5731a33ae43bb45636ff066b9a749347de4201e53968907151",
+    "artifacts/modeling/v1/70b517cad1d50a965a2a1d487469ea27e51db529de2f7e847caa61c3830b099f/preflight.json": "60044cd03e30410d9f1d66c452c812f48e8ad3a25fd96eee0468c164a171f9c6"
+  },
+  "schema_version": 1,
+  "scope": "Phase 3A-R1 training-loss diagnosis only",
+  "seed": 42,
+  "selection_permitted": false,
+  "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "split_id": "bb7f93e20224c704e5b7a2eaed0bf8b01803f0d95f29ca0b6439413318e6b82a",
+  "training_fingerprint": "af8175b5d47c1c86fd80e5f4e86107081f7a0a1a24fbba38e4f080064d8328c6",
+  "worker_seconds": 300
+}

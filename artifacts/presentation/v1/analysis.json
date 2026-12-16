@@ -1,0 +1,6097 @@
+{
+  "candidates": [
+    {
+      "base": 0,
+      "candidate_id": "c146484c4aedb6eb575f0cc88873da0e95ae44d1d35d9a6c82010c8215c7d1a6",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "cec4e8e1e7757006f132c35427af517835b84f2c1ed7ac01da2fd60f30b5ed9f",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "e133fb27d324dc28304d522a9d27f055708dc159bd78ed520781d68c1ec27781",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "aac1b24b76b96c8357ad32bd7ca1306ab06578ec37f2d0fa6db9d3a2e492be55",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "e3cc3ee68d4f1a59c0066977adf9b4dd3bcb015fcc7e8d1639b6acd16dc90176",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "8f400415a85cb0dac54b39a2cc3fa2222101695f6e976d5cde209064fdcae3b7",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "c9e2c7323f6ecfc71ab01ad09ce1c4e3b6efe2120cbe44835913d45d86a6e04a",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "5cd0a9929f871608fc8bd31366d770958203048a06729cc6037fbb2e05b93474",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "e282cfab3416d0294a911000cf68b000bf0f3e505fb402b2e48306ea6ef14986",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 3,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "ca18f586c83fa514fa206cc96c985d290b0155579d6b8f11c9d92ba3370412fc",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 3,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "eef653e4cb754b561e89e31bb4d5ca618be29426c7a5a9aed4673872c546bb0a",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 3,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "d2ddb1c82a2bd80e726b9cecf598dd5763a2179ab16493e68f8b2277e4006994",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 3,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "740455a3ee058a70135e5aa9aa7336f690e8bac3dc3ed4ab2d06dc0efd7db039",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "f2badc03cbe52bc4cd7fe0aba2369e56b13ad31a2a64b722f1d375f9d4ec3156",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "cb0197abbf24f9ed8f295a4d467c17f7ee75764302d27a543e615775a5cb6d8b",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "5642f42832bf79883e985e9c9af400e5b79b758949666cb4636193c5ec6af8a6",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "39f78c0a4d5869ca5664bc63d2c329634d02c74b9cc62397638f9a0680146edf",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "95461f61c7e9d557ce2ab80351fc6deb6c6e29e5f15421dc966ba4ef8b09b495",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "3350fc3f8742a7e4887ed39da9d5de6cfbb21372f04bde73b39c2511f16ddc8e",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "ab50867834b3856965dd0a8ee4c528d94b338561d3c74b05b945722196d1d0c2",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "cb401e75fc6665d8ffb0c5770ffcf6ae9e2cb174a1d2b2b1d02b02cba78bac58",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "fcfd1a7bb87a24565bb268a8113599b85438260de3ad5af9bea19ba0495da397",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "781af1067517461e5596568686acbb21d2941d633e4b8c6f5fb46635c409aa10",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "7fea2622a3fb19bc344037aa0ca076d9e6921e1a8a3762820bbf3619680bfa44",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "5ceaffae8ba6b7ee0ae2653b49173d1bac4cf5a6430d028aca6bfa764602690d",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "d82b6a52fbcfd07c2c6f5ace3339ee068048f11e7b6c123a867815b2c01a00b4",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "68947c0bc5dd63f72c30ed9341e5312b8c0a845665a9a8f7b3447a333507a529",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "8a447f23a6b82024203bc7820b397f072f86ae6a7d0caf270068adb72d5fce95",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "b516e52806db8b92e2d6a1c8e5ddf0f122ebc5ccda0ba079de936abee3a842ac",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "68e4ecba825194b07ca7ce2b2b506a4d33c13d121efaa2b02c00becbc1cf8181",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "ed730b4f33aef14f0c3af0b760371a89f11e1c1adb126dc6ca2c14b87d411c45",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "c1e8af2954991d5ddd6c2d0ec672ef8d4e4af6d770cb4c0610ccc08b30f88ab9",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "9f2480305f784c3f657f89449d2871bfcf0a57a611a69f881ffc53d5864546f9",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "453ec4345a66631a2543cfa18c9be268784a66f375f8dc2316a3a773119dd289",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "380b8ceeab0d6d68622c33a1b1d7d3daed21649bbcb7f9455d6f92521e9a952c",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "688d4938621de35f102906982473f44a2b210794c2b8ccc7b6ff103cd7437763",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "450d9775a9071a98e13ae241406f2031b355561136d30ff445823f864d630da8",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "4212f1a39e300271016f5349f7a1feeff4291845aaf92687f01fa29072be009c",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "5e8957fed1195ece7503e2a10db4e726ce99ce68080c514fe781527c048a70ac",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "6c8b14f0fb7b58a23dacfb9ad0a0073eef8b73e8f733cd7580182742aa24a85e",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "af4decccca72796696e080808e97281f0b69e3ab876d3c1042628824fe910a23",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "94c4a982addb3b4e4c3275b85c27c46e9f62aee92059718c67c895663f420185",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "5c586ef4e60fe8592c1bb38e23511c6b76b20f36eb07154e768dfbbec5214164",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "50974e35c0469214602df0bacbe5022aabd639f905dd51e7fa9c021c78cfc862",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "a81a90ef42060ae97890396a4926044fa3bcb204761f24bdb380318d85f675ac",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "29dc511b73d0058c0a50d03c5e0679320999653c72fd19c011b2af07eddc81ff",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "406376d05fa7442621d0c816ee90af620fa617995ac9e9552607e5ee9bbf1495",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "9af6bf82948aa5c232f1fc371e60aca12c33e4ae8d1707ef650bc3f13d4dbefb",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "7b923b1d0197a91032f42c7b140125cc91a37af6e5d4ffdbc10002da81e683d5",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "ecc38b02cf8fbeeb922298bd65af3d7d2a226afd8932359368efaca7bdce1b5d",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "a2049ea8f890db7651e284d2e129ed752b10bdce6ab94a43ffea4f65ca9f3996",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "d91a54c00881d7a70317bd7b6b58c2a422d2b1888e06ecc2f169af7ae6c3a4e5",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "d71f7e13b54d98b9b7d797525473eabeb615995ae713afdd5542b9ed29689fc5",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "09f1e9e93993e22d15b02cc66ae4261a9133dcb784ac29efafbc1cf787fe824c",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "da38e96ad6e230904365a6b8ef4896b71736ed99c914ecaccd7e2e9fc0094459",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "c12a7da29086eeaf37b7b5378cb7976a5e080c33436f5128439876b4458461a7",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "5469d28a0a3054036bed304273697c20f86d18e1f1434d9e02211a43be42f592",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "52db14e75fdee575c4884e21ad47e89c33d14d5b386f07d3ab5df437c63f72d0",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "f2e81747a5d10274af50880c36136e330098b9d88d092a062d95b578c4bb2930",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "bc0d5f7425acf0c7c1ae16d9bdcac4584ffc2a11243e612db769bea641adb384",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "4c1f69da31232c05e6b514972db3507af51f7898ef25a59934ba43fd83f792a6",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb",
+      "family": "dummy",
+      "feature_set": "full",
+      "params": {},
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "c1400d383853c91df7cac43723220984bc12b9e1b66c60857f507b002e3d9621",
+      "family": "dummy",
+      "feature_set": "without_PageValues",
+      "params": {},
+      "weighting": "unweighted"
+    }
+  ],
+  "evaluation_id": "d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb",
+  "experiment_id": "8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d",
+  "models": {
+    "21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4": {
+      "balanced_accuracy": 0.7974507843354001,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.9489844119036372,
+          "precision": 0.9344186046511628,
+          "recall": 0.9640115163147792,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.6905444126074498,
+          "precision": 0.7626582278481012,
+          "recall": 0.6308900523560209,
+          "support": 382
+        },
+        "accuracy": 0.9124087591240876,
+        "macro avg": {
+          "f1-score": 0.8197644122555435,
+          "precision": 0.848538416249632,
+          "recall": 0.7974507843354001,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.9089503163111217,
+          "precision": 0.9078117660709643,
+          "recall": 0.9124087591240876,
+          "support": 2466
+        }
+      },
+      "family": "forest",
+      "feature_set": "full",
+      "importance": {
+        "encoded": [
+          {
+            "encoded": "numeric__Administrative",
+            "importance": 0.024288788813172174,
+            "original": "Administrative"
+          },
+          {
+            "encoded": "numeric__Administrative_Duration",
+            "importance": 0.024971990875553213,
+            "original": "Administrative_Duration"
+          },
+          {
+            "encoded": "numeric__Informational",
+            "importance": 0.004346164089738093,
+            "original": "Informational"
+          },
+          {
+            "encoded": "numeric__Informational_Duration",
+            "importance": 0.008966941107884948,
+            "original": "Informational_Duration"
+          },
+          {
+            "encoded": "numeric__ProductRelated",
+            "importance": 0.045064592451491164,
+            "original": "ProductRelated"
+          },
+          {
+            "encoded": "numeric__ProductRelated_Duration",
+            "importance": 0.04694707706604119,
+            "original": "ProductRelated_Duration"
+          },
+          {
+            "encoded": "numeric__BounceRates",
+            "importance": 0.04322443777506973,
+            "original": "BounceRates"
+          },
+          {
+            "encoded": "numeric__ExitRates",
+            "importance": 0.05856025453548751,
+            "original": "ExitRates"
+          },
+          {
+            "encoded": "numeric__PageValues",
+            "importance": 0.6595414426952276,
+            "original": "PageValues"
+          },
+          {
+            "encoded": "numeric__SpecialDay",
+            "importance": 0.00047285048299389767,
+            "original": "SpecialDay"
+          },
+          {
+            "encoded": "categorical__Month_Aug",
+            "importance": 0.0004295418739905878,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Dec",
+            "importance": 0.0017706018382965863,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Feb",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Jul",
+            "importance": 0.0006294823708591292,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_June",
+            "importance": 6.54125183896929e-05,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Mar",
+            "importance": 0.0026279554983206985,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_May",
+            "importance": 0.006540253689373996,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Nov",
+            "importance": 0.03297094072164665,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Oct",
+            "importance": 0.0005712628520386252,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Sep",
+            "importance": 0.0011366444493157238,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_1",
+            "importance": 0.0007317018223821917,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_2",
+            "importance": 0.0017949787024126621,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_3",
+            "importance": 0.0011728270496640452,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_4",
+            "importance": 3.554498056616479e-05,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_5",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_6",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_7",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_8",
+            "importance": 1.5433056381546405e-06,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__Browser_1",
+            "importance": 0.0006668438717956785,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_10",
+            "importance": 0.00011007852520404788,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_11",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_12",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_13",
+            "importance": 1.131790325508048e-06,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_2",
+            "importance": 0.0016592422550162275,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_3",
+            "importance": 6.366032815747783e-06,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_4",
+            "importance": 0.0005869528320479041,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_5",
+            "importance": 2.897935577797469e-05,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_6",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_7",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_8",
+            "importance": 5.960521517190047e-05,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_9",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Region_1",
+            "importance": 0.002573242818383976,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_2",
+            "importance": 0.00035784984772586323,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_3",
+            "importance": 0.0009616622741773928,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_4",
+            "importance": 0.0003098274441840815,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_5",
+            "importance": 1.4428311155231876e-05,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_6",
+            "importance": 0.00014029467973286625,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_7",
+            "importance": 0.00019813781266236064,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_8",
+            "importance": 0.00018523203848126618,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_9",
+            "importance": 0.00032991807855676104,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__TrafficType_1",
+            "importance": 0.0015129327101563296,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_10",
+            "importance": 0.0005679146614543547,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_11",
+            "importance": 0.00043559816421016065,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_12",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_13",
+            "importance": 8.920017762566877e-05,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_14",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_15",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_16",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_17",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_18",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_19",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_2",
+            "importance": 0.002770822790618747,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_20",
+            "importance": 0.00013566557363783977,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_3",
+            "importance": 0.0003392698366986091,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_4",
+            "importance": 0.0005165080667107112,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_5",
+            "importance": 0.0004583150804516535,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_6",
+            "importance": 6.183434091329913e-05,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_7",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_8",
+            "importance": 0.0010724361491662284,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_9",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__VisitorType_New_Visitor",
+            "importance": 0.005649283643672142,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__VisitorType_Other",
+            "importance": 6.698090175261144e-06,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__VisitorType_Returning_Visitor",
+            "importance": 0.007924840881297395,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__Weekend_0",
+            "importance": 0.0016910419155582738,
+            "original": "Weekend"
+          },
+          {
+            "encoded": "categorical__Weekend_1",
+            "importance": 0.0017146131688842079,
+            "original": "Weekend"
+          }
+        ],
+        "method": "impurity_decrease",
+        "original": [
+          {
+            "feature": "PageValues",
+            "importance": 0.6595414426952276
+          },
+          {
+            "feature": "ExitRates",
+            "importance": 0.05856025453548751
+          },
+          {
+            "feature": "ProductRelated_Duration",
+            "importance": 0.04694707706604119
+          },
+          {
+            "feature": "Month",
+            "importance": 0.04674209581223169
+          },
+          {
+            "feature": "ProductRelated",
+            "importance": 0.045064592451491164
+          },
+          {
+            "feature": "BounceRates",
+            "importance": 0.04322443777506973
+          },
+          {
+            "feature": "Administrative_Duration",
+            "importance": 0.024971990875553213
+          },
+          {
+            "feature": "Administrative",
+            "importance": 0.024288788813172174
+          },
+          {
+            "feature": "VisitorType",
+            "importance": 0.013580822615144799
+          },
+          {
+            "feature": "Informational_Duration",
+            "importance": 0.008966941107884948
+          },
+          {
+            "feature": "TrafficType",
+            "importance": 0.007960497551643603
+          },
+          {
+            "feature": "Region",
+            "importance": 0.0050705933050598
+          },
+          {
+            "feature": "Informational",
+            "importance": 0.004346164089738093
+          },
+          {
+            "feature": "OperatingSystems",
+            "importance": 0.0037365958606632188
+          },
+          {
+            "feature": "Weekend",
+            "importance": 0.0034056550844424817
+          },
+          {
+            "feature": "Browser",
+            "importance": 0.003119199878154989
+          },
+          {
+            "feature": "SpecialDay",
+            "importance": 0.00047285048299389767
+          }
+        ]
+      },
+      "kappa": 0.6400593576079641,
+      "mcc": 0.6439659161305704,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__PageValues",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0,
+          0.0
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          0.9640115163147792,
+          0.03598848368522073
+        ],
+        [
+          0.36910994764397903,
+          0.6308900523560209
+        ]
+      ],
+      "specificity": 0.9640115163147792,
+      "undefined_positive_precision": false,
+      "zero_division_policy": 0
+    },
+    "2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb": {
+      "balanced_accuracy": 0.5,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.916043956043956,
+          "precision": 0.8450932684509327,
+          "recall": 1.0,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 382
+        },
+        "accuracy": 0.8450932684509327,
+        "macro avg": {
+          "f1-score": 0.458021978021978,
+          "precision": 0.42254663422546634,
+          "recall": 0.5,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.7741425808579093,
+          "precision": 0.7141826323810802,
+          "recall": 0.8450932684509327,
+          "support": 2466
+        }
+      },
+      "family": "dummy",
+      "feature_set": "full",
+      "kappa": 0.0,
+      "mcc": 0.0,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__PageValues",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0,
+          0.0
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "specificity": 1.0,
+      "undefined_positive_precision": true,
+      "zero_division_policy": 0
+    },
+    "380b8ceeab0d6d68622c33a1b1d7d3daed21649bbcb7f9455d6f92521e9a952c": {
+      "balanced_accuracy": 0.7694199636221122,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.9368770764119602,
+          "precision": 0.9267605633802817,
+          "recall": 0.9472168905950096,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.6295264623955432,
+          "precision": 0.6726190476190477,
+          "recall": 0.5916230366492147,
+          "support": 382
+        },
+        "accuracy": 0.8921330089213301,
+        "macro avg": {
+          "f1-score": 0.7832017694037516,
+          "precision": 0.7996898054996646,
+          "recall": 0.7694199636221122,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.8892663973550781,
+          "precision": 0.8873923318227832,
+          "recall": 0.8921330089213301,
+          "support": 2466
+        }
+      },
+      "family": "mlp",
+      "feature_set": "full",
+      "kappa": 0.566706564043216,
+      "mcc": 0.5683042019750953,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__PageValues",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "fitted_rows": 9864,
+        "means": [
+          2.318734793187348,
+          80.46908991819029,
+          0.5054744525547445,
+          35.06500021932126,
+          31.959245742092456,
+          1203.8461580730336,
+          0.022201658768146795,
+          0.0430736558053528,
+          5.860459149340836,
+          0.06119221411192215
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0,
+          0.0
+        ],
+        "variances": [
+          11.158546006713198,
+          31240.68981089604,
+          1.6348037692175634,
+          20587.022211430434,
+          2008.9746164627252,
+          3820852.0711699445,
+          0.0023604783000139486,
+          0.0023668927049292944,
+          338.2393972239683,
+          0.03923199306184548
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          0.9472168905950096,
+          0.052783109404990404
+        ],
+        [
+          0.4083769633507853,
+          0.5916230366492147
+        ]
+      ],
+      "scaled_training": {
+        "Administrative": {
+          "high": 2.299476395523072,
+          "low": -0.6941403246542565,
+          "maximum": 7.388624819824531,
+          "median": -0.39477865263652356,
+          "minimum": -0.6941403246542565,
+          "outliers": 327,
+          "q1": -0.6941403246542565,
+          "q3": 0.5033063634166749,
+          "rows": 9864
+        },
+        "Administrative_Duration": {
+          "high": 0.8482344616440627,
+          "low": -0.45526973666593235,
+          "maximum": 18.77382828179637,
+          "median": -0.41531225089752044,
+          "minimum": -0.45526973666593235,
+          "outliers": 931,
+          "q1": -0.45526973666593235,
+          "q3": 0.06636993596379821,
+          "rows": 9864
+        },
+        "BounceRates": {
+          "high": 0.4006402568050999,
+          "low": -0.4569676089740177,
+          "maximum": 3.659550113833606,
+          "median": -0.39264701955514864,
+          "minimum": -0.4569676089740177,
+          "outliers": 1233,
+          "q1": -0.4569676089740177,
+          "q3": -0.11392445854585294,
+          "rows": 9864
+        },
+        "ExitRates": {
+          "high": 1.238618365882781,
+          "low": -0.88536520024642,
+          "maximum": 3.2255707474582787,
+          "median": -0.3714982067833327,
+          "minimum": -0.88536520024642,
+          "outliers": 879,
+          "q1": -0.5917269241402786,
+          "q3": 0.14236878667975464,
+          "rows": 9864
+        },
+        "Informational": {
+          "high": -0.3953360287933041,
+          "low": -0.3953360287933041,
+          "maximum": 18.375275706547978,
+          "median": -0.3953360287933041,
+          "minimum": -0.3953360287933041,
+          "outliers": 2092,
+          "q1": -0.3953360287933041,
+          "q3": -0.3953360287933041,
+          "rows": 9864
+        },
+        "Informational_Duration": {
+          "high": -0.2443864255874026,
+          "low": -0.2443864255874026,
+          "maximum": 17.5235485476052,
+          "median": -0.2443864255874026,
+          "minimum": -0.2443864255874026,
+          "outliers": 1912,
+          "q1": -0.2443864255874026,
+          "q3": -0.2443864255874026,
+          "rows": 9864
+        },
+        "PageValues": {
+          "high": -0.3186541267286645,
+          "low": -0.3186541267286645,
+          "maximum": 19.307672481033435,
+          "median": -0.3186541267286645,
+          "minimum": -0.3186541267286645,
+          "outliers": 2189,
+          "q1": -0.3186541267286645,
+          "q3": -0.3186541267286645,
+          "rows": 9864
+        },
+        "ProductRelated": {
+          "high": 1.161064529850968,
+          "low": -0.7130324523744925,
+          "maximum": 15.01599579130348,
+          "median": -0.3114402418976081,
+          "minimum": -0.7130324523744925,
+          "outliers": 809,
+          "q1": -0.5568577038557041,
+          "q3": 0.1347733252989301,
+          "rows": 9864
+        },
+        "ProductRelated_Duration": {
+          "high": 1.1241898231655756,
+          "low": -0.6158725947917592,
+          "maximum": 32.112178966899684,
+          "median": -0.305879829332551,
+          "minimum": -0.6158725947917592,
+          "outliers": 760,
+          "q1": -0.5206533793194955,
+          "q3": 0.13836079313623384,
+          "rows": 9864
+        },
+        "SpecialDay": {
+          "high": -0.3089413085195111,
+          "low": -0.3089413085195111,
+          "maximum": 4.7397615861730955,
+          "median": -0.3089413085195111,
+          "minimum": -0.3089413085195111,
+          "outliers": 1002,
+          "q1": -0.3089413085195111,
+          "q3": -0.3089413085195111,
+          "rows": 9864
+        }
+      },
+      "specificity": 0.9472168905950096,
+      "undefined_positive_precision": false,
+      "zero_division_policy": 0
+    },
+    "4212f1a39e300271016f5349f7a1feeff4291845aaf92687f01fa29072be009c": {
+      "balanced_accuracy": 0.6805629528393846,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.8227848101265823,
+          "precision": 0.9133489461358314,
+          "recall": 0.7485604606525912,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.4105263157894737,
+          "precision": 0.3087071240105541,
+          "recall": 0.612565445026178,
+          "support": 382
+        },
+        "accuracy": 0.7274939172749392,
+        "macro avg": {
+          "f1-score": 0.616655562958028,
+          "precision": 0.6110280350731927,
+          "recall": 0.6805629528393846,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.7589231942154812,
+          "precision": 0.8196858577125321,
+          "recall": 0.7274939172749392,
+          "support": 2466
+        }
+      },
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "kappa": 0.25759096252544667,
+      "mcc": 0.2831787411566796,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "fitted_rows": 9864,
+        "means": [
+          2.318734793187348,
+          80.46908991819029,
+          0.5054744525547445,
+          35.06500021932126,
+          31.959245742092456,
+          1203.8461580730336,
+          0.022201658768146795,
+          0.0430736558053528,
+          0.06119221411192215
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0
+        ],
+        "variances": [
+          11.158546006713198,
+          31240.68981089604,
+          1.6348037692175634,
+          20587.022211430434,
+          2008.9746164627252,
+          3820852.0711699445,
+          0.0023604783000139486,
+          0.0023668927049292944,
+          0.03923199306184548
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          0.7485604606525912,
+          0.2514395393474088
+        ],
+        [
+          0.387434554973822,
+          0.612565445026178
+        ]
+      ],
+      "scaled_training": {
+        "Administrative": {
+          "high": 2.299476395523072,
+          "low": -0.6941403246542565,
+          "maximum": 7.388624819824531,
+          "median": -0.39477865263652356,
+          "minimum": -0.6941403246542565,
+          "outliers": 327,
+          "q1": -0.6941403246542565,
+          "q3": 0.5033063634166749,
+          "rows": 9864
+        },
+        "Administrative_Duration": {
+          "high": 0.8482344616440627,
+          "low": -0.45526973666593235,
+          "maximum": 18.77382828179637,
+          "median": -0.41531225089752044,
+          "minimum": -0.45526973666593235,
+          "outliers": 931,
+          "q1": -0.45526973666593235,
+          "q3": 0.06636993596379821,
+          "rows": 9864
+        },
+        "BounceRates": {
+          "high": 0.4006402568050999,
+          "low": -0.4569676089740177,
+          "maximum": 3.659550113833606,
+          "median": -0.39264701955514864,
+          "minimum": -0.4569676089740177,
+          "outliers": 1233,
+          "q1": -0.4569676089740177,
+          "q3": -0.11392445854585294,
+          "rows": 9864
+        },
+        "ExitRates": {
+          "high": 1.238618365882781,
+          "low": -0.88536520024642,
+          "maximum": 3.2255707474582787,
+          "median": -0.3714982067833327,
+          "minimum": -0.88536520024642,
+          "outliers": 879,
+          "q1": -0.5917269241402786,
+          "q3": 0.14236878667975464,
+          "rows": 9864
+        },
+        "Informational": {
+          "high": -0.3953360287933041,
+          "low": -0.3953360287933041,
+          "maximum": 18.375275706547978,
+          "median": -0.3953360287933041,
+          "minimum": -0.3953360287933041,
+          "outliers": 2092,
+          "q1": -0.3953360287933041,
+          "q3": -0.3953360287933041,
+          "rows": 9864
+        },
+        "Informational_Duration": {
+          "high": -0.2443864255874026,
+          "low": -0.2443864255874026,
+          "maximum": 17.5235485476052,
+          "median": -0.2443864255874026,
+          "minimum": -0.2443864255874026,
+          "outliers": 1912,
+          "q1": -0.2443864255874026,
+          "q3": -0.2443864255874026,
+          "rows": 9864
+        },
+        "ProductRelated": {
+          "high": 1.161064529850968,
+          "low": -0.7130324523744925,
+          "maximum": 15.01599579130348,
+          "median": -0.3114402418976081,
+          "minimum": -0.7130324523744925,
+          "outliers": 809,
+          "q1": -0.5568577038557041,
+          "q3": 0.1347733252989301,
+          "rows": 9864
+        },
+        "ProductRelated_Duration": {
+          "high": 1.1241898231655756,
+          "low": -0.6158725947917592,
+          "maximum": 32.112178966899684,
+          "median": -0.305879829332551,
+          "minimum": -0.6158725947917592,
+          "outliers": 760,
+          "q1": -0.5206533793194955,
+          "q3": 0.13836079313623384,
+          "rows": 9864
+        },
+        "SpecialDay": {
+          "high": -0.3089413085195111,
+          "low": -0.3089413085195111,
+          "maximum": 4.7397615861730955,
+          "median": -0.3089413085195111,
+          "minimum": -0.3089413085195111,
+          "outliers": 1002,
+          "q1": -0.3089413085195111,
+          "q3": -0.3089413085195111,
+          "rows": 9864
+        }
+      },
+      "specificity": 0.7485604606525912,
+      "undefined_positive_precision": false,
+      "zero_division_policy": 0
+    },
+    "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87": {
+      "balanced_accuracy": 0.7318964737566701,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.938927738927739,
+          "precision": 0.9129646418857661,
+          "recall": 0.9664107485604606,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.5919003115264797,
+          "precision": 0.7307692307692307,
+          "recall": 0.4973821989528796,
+          "support": 382
+        },
+        "accuracy": 0.8937550689375506,
+        "macro avg": {
+          "f1-score": 0.7654140252271093,
+          "precision": 0.8218669363274984,
+          "recall": 0.7318964737566701,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.8851708543911286,
+          "precision": 0.8847413462464649,
+          "recall": 0.8937550689375506,
+          "support": 2466
+        }
+      },
+      "family": "svc",
+      "feature_set": "full",
+      "kappa": 0.5333498972938145,
+      "mcc": 0.5464057377195431,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__PageValues",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "fitted_rows": 9864,
+        "means": [
+          2.318734793187348,
+          80.46908991819029,
+          0.5054744525547445,
+          35.06500021932126,
+          31.959245742092456,
+          1203.8461580730336,
+          0.022201658768146795,
+          0.0430736558053528,
+          5.860459149340836,
+          0.06119221411192215
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0,
+          0.0
+        ],
+        "variances": [
+          11.158546006713198,
+          31240.68981089604,
+          1.6348037692175634,
+          20587.022211430434,
+          2008.9746164627252,
+          3820852.0711699445,
+          0.0023604783000139486,
+          0.0023668927049292944,
+          338.2393972239683,
+          0.03923199306184548
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          0.9664107485604606,
+          0.03358925143953935
+        ],
+        [
+          0.5026178010471204,
+          0.4973821989528796
+        ]
+      ],
+      "scaled_training": {
+        "Administrative": {
+          "high": 2.299476395523072,
+          "low": -0.6941403246542565,
+          "maximum": 7.388624819824531,
+          "median": -0.39477865263652356,
+          "minimum": -0.6941403246542565,
+          "outliers": 327,
+          "q1": -0.6941403246542565,
+          "q3": 0.5033063634166749,
+          "rows": 9864
+        },
+        "Administrative_Duration": {
+          "high": 0.8482344616440627,
+          "low": -0.45526973666593235,
+          "maximum": 18.77382828179637,
+          "median": -0.41531225089752044,
+          "minimum": -0.45526973666593235,
+          "outliers": 931,
+          "q1": -0.45526973666593235,
+          "q3": 0.06636993596379821,
+          "rows": 9864
+        },
+        "BounceRates": {
+          "high": 0.4006402568050999,
+          "low": -0.4569676089740177,
+          "maximum": 3.659550113833606,
+          "median": -0.39264701955514864,
+          "minimum": -0.4569676089740177,
+          "outliers": 1233,
+          "q1": -0.4569676089740177,
+          "q3": -0.11392445854585294,
+          "rows": 9864
+        },
+        "ExitRates": {
+          "high": 1.238618365882781,
+          "low": -0.88536520024642,
+          "maximum": 3.2255707474582787,
+          "median": -0.3714982067833327,
+          "minimum": -0.88536520024642,
+          "outliers": 879,
+          "q1": -0.5917269241402786,
+          "q3": 0.14236878667975464,
+          "rows": 9864
+        },
+        "Informational": {
+          "high": -0.3953360287933041,
+          "low": -0.3953360287933041,
+          "maximum": 18.375275706547978,
+          "median": -0.3953360287933041,
+          "minimum": -0.3953360287933041,
+          "outliers": 2092,
+          "q1": -0.3953360287933041,
+          "q3": -0.3953360287933041,
+          "rows": 9864
+        },
+        "Informational_Duration": {
+          "high": -0.2443864255874026,
+          "low": -0.2443864255874026,
+          "maximum": 17.5235485476052,
+          "median": -0.2443864255874026,
+          "minimum": -0.2443864255874026,
+          "outliers": 1912,
+          "q1": -0.2443864255874026,
+          "q3": -0.2443864255874026,
+          "rows": 9864
+        },
+        "PageValues": {
+          "high": -0.3186541267286645,
+          "low": -0.3186541267286645,
+          "maximum": 19.307672481033435,
+          "median": -0.3186541267286645,
+          "minimum": -0.3186541267286645,
+          "outliers": 2189,
+          "q1": -0.3186541267286645,
+          "q3": -0.3186541267286645,
+          "rows": 9864
+        },
+        "ProductRelated": {
+          "high": 1.161064529850968,
+          "low": -0.7130324523744925,
+          "maximum": 15.01599579130348,
+          "median": -0.3114402418976081,
+          "minimum": -0.7130324523744925,
+          "outliers": 809,
+          "q1": -0.5568577038557041,
+          "q3": 0.1347733252989301,
+          "rows": 9864
+        },
+        "ProductRelated_Duration": {
+          "high": 1.1241898231655756,
+          "low": -0.6158725947917592,
+          "maximum": 32.112178966899684,
+          "median": -0.305879829332551,
+          "minimum": -0.6158725947917592,
+          "outliers": 760,
+          "q1": -0.5206533793194955,
+          "q3": 0.13836079313623384,
+          "rows": 9864
+        },
+        "SpecialDay": {
+          "high": -0.3089413085195111,
+          "low": -0.3089413085195111,
+          "maximum": 4.7397615861730955,
+          "median": -0.3089413085195111,
+          "minimum": -0.3089413085195111,
+          "outliers": 1002,
+          "q1": -0.3089413085195111,
+          "q3": -0.3089413085195111,
+          "rows": 9864
+        }
+      },
+      "specificity": 0.9664107485604606,
+      "undefined_positive_precision": false,
+      "zero_division_policy": 0
+    },
+    "9af6bf82948aa5c232f1fc371e60aca12c33e4ae8d1707ef650bc3f13d4dbefb": {
+      "balanced_accuracy": 0.5144858357367528,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.9150442477876106,
+          "precision": 0.8489326765188834,
+          "recall": 0.9923224568138196,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.06796116504854369,
+          "precision": 0.4666666666666667,
+          "recall": 0.03664921465968586,
+          "support": 382
+        },
+        "accuracy": 0.8442822384428224,
+        "macro avg": {
+          "f1-score": 0.49150270641807714,
+          "precision": 0.657799671592775,
+          "recall": 0.5144858357367528,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.7838253760899936,
+          "precision": 0.789717098350373,
+          "recall": 0.8442822384428225,
+          "support": 2466
+        }
+      },
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "importance": {
+        "encoded": [
+          {
+            "encoded": "numeric__Administrative",
+            "importance": 0.06341856943970382,
+            "original": "Administrative"
+          },
+          {
+            "encoded": "numeric__Administrative_Duration",
+            "importance": 0.08798272694609284,
+            "original": "Administrative_Duration"
+          },
+          {
+            "encoded": "numeric__Informational",
+            "importance": 0.02163100941655431,
+            "original": "Informational"
+          },
+          {
+            "encoded": "numeric__Informational_Duration",
+            "importance": 0.03650642967198324,
+            "original": "Informational_Duration"
+          },
+          {
+            "encoded": "numeric__ProductRelated",
+            "importance": 0.10211116600028054,
+            "original": "ProductRelated"
+          },
+          {
+            "encoded": "numeric__ProductRelated_Duration",
+            "importance": 0.1348965927573064,
+            "original": "ProductRelated_Duration"
+          },
+          {
+            "encoded": "numeric__BounceRates",
+            "importance": 0.07227678326524778,
+            "original": "BounceRates"
+          },
+          {
+            "encoded": "numeric__ExitRates",
+            "importance": 0.14258651273757225,
+            "original": "ExitRates"
+          },
+          {
+            "encoded": "numeric__SpecialDay",
+            "importance": 0.006628081832288361,
+            "original": "SpecialDay"
+          },
+          {
+            "encoded": "categorical__Month_Aug",
+            "importance": 0.00487754092208341,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Dec",
+            "importance": 0.0092653237530809,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Feb",
+            "importance": 0.00041306367456762574,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Jul",
+            "importance": 0.003363727979508081,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_June",
+            "importance": 0.0012741184124298868,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Mar",
+            "importance": 0.008246827606264006,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_May",
+            "importance": 0.011510709340565545,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Nov",
+            "importance": 0.03627574523932225,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Oct",
+            "importance": 0.007340150525681366,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Sep",
+            "importance": 0.005488343134597281,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_1",
+            "importance": 0.007719613339669635,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_2",
+            "importance": 0.012577597498067415,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_3",
+            "importance": 0.010091745480588983,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_4",
+            "importance": 0.002505485562867136,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_5",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_6",
+            "importance": 7.837127687467851e-06,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_7",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_8",
+            "importance": 0.0006336692587489341,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__Browser_1",
+            "importance": 0.00778589523081108,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_10",
+            "importance": 0.0018812090396509067,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_11",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_12",
+            "importance": 6.424064524900038e-05,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_13",
+            "importance": 0.000627315908563091,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_2",
+            "importance": 0.012613300174602177,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_3",
+            "importance": 0.00023471026102103512,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_4",
+            "importance": 0.005275180749693695,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_5",
+            "importance": 0.00381596895111539,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_6",
+            "importance": 0.0008022565095767866,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_7",
+            "importance": 0.00027260229377074416,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_8",
+            "importance": 0.0011626957693455565,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_9",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Region_1",
+            "importance": 0.0148282583110741,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_2",
+            "importance": 0.006874804078568807,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_3",
+            "importance": 0.011603727105735009,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_4",
+            "importance": 0.006679632082198123,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_5",
+            "importance": 0.002611148841852966,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_6",
+            "importance": 0.004415432647474735,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_7",
+            "importance": 0.004695403075665816,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_8",
+            "importance": 0.0025936823809304143,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_9",
+            "importance": 0.0037746701223226008,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__TrafficType_1",
+            "importance": 0.008428779275594916,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_10",
+            "importance": 0.0043773927652641775,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_11",
+            "importance": 0.0026705865885981654,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_12",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_13",
+            "importance": 0.002962964558564872,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_14",
+            "importance": 9.18828749958535e-06,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_15",
+            "importance": 1.799499093659085e-05,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_16",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_17",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_18",
+            "importance": 1.4741650264764694e-06,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_19",
+            "importance": 1.8984074606404197e-06,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_2",
+            "importance": 0.016486398942710857,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_20",
+            "importance": 0.003251740071680811,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_3",
+            "importance": 0.007843781886560638,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_4",
+            "importance": 0.005948712556282835,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_5",
+            "importance": 0.0025596531910715096,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_6",
+            "importance": 0.0022046870704610076,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_7",
+            "importance": 0.0005636225646868067,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_8",
+            "importance": 0.00582980846150704,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_9",
+            "importance": 0.00010081076656652408,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__VisitorType_New_Visitor",
+            "importance": 0.01580173366141752,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__VisitorType_Other",
+            "importance": 0.00043274426710492454,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__VisitorType_Returning_Visitor",
+            "importance": 0.016387735518711043,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__Weekend_0",
+            "importance": 0.011568658825945105,
+            "original": "Weekend"
+          },
+          {
+            "encoded": "categorical__Weekend_1",
+            "importance": 0.010308128074366391,
+            "original": "Weekend"
+          }
+        ],
+        "method": "impurity_decrease",
+        "original": [
+          {
+            "feature": "ExitRates",
+            "importance": 0.14258651273757225
+          },
+          {
+            "feature": "ProductRelated_Duration",
+            "importance": 0.1348965927573064
+          },
+          {
+            "feature": "ProductRelated",
+            "importance": 0.10211116600028054
+          },
+          {
+            "feature": "Month",
+            "importance": 0.08805555058810034
+          },
+          {
+            "feature": "Administrative_Duration",
+            "importance": 0.08798272694609284
+          },
+          {
+            "feature": "BounceRates",
+            "importance": 0.07227678326524778
+          },
+          {
+            "feature": "Administrative",
+            "importance": 0.06341856943970382
+          },
+          {
+            "feature": "TrafficType",
+            "importance": 0.06325949455047346
+          },
+          {
+            "feature": "Region",
+            "importance": 0.05807675864582257
+          },
+          {
+            "feature": "Informational_Duration",
+            "importance": 0.03650642967198324
+          },
+          {
+            "feature": "Browser",
+            "importance": 0.034535375533399464
+          },
+          {
+            "feature": "OperatingSystems",
+            "importance": 0.033535948267629574
+          },
+          {
+            "feature": "VisitorType",
+            "importance": 0.032622213447233483
+          },
+          {
+            "feature": "Weekend",
+            "importance": 0.021876786900311494
+          },
+          {
+            "feature": "Informational",
+            "importance": 0.02163100941655431
+          },
+          {
+            "feature": "SpecialDay",
+            "importance": 0.006628081832288361
+          }
+        ]
+      },
+      "kappa": 0.04644980424380087,
+      "mcc": 0.09562133908299891,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          0.9923224568138196,
+          0.007677543186180422
+        ],
+        [
+          0.9633507853403142,
+          0.03664921465968586
+        ]
+      ],
+      "specificity": 0.9923224568138196,
+      "undefined_positive_precision": false,
+      "zero_division_policy": 0
+    },
+    "c1400d383853c91df7cac43723220984bc12b9e1b66c60857f507b002e3d9621": {
+      "balanced_accuracy": 0.5,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.916043956043956,
+          "precision": 0.8450932684509327,
+          "recall": 1.0,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 382
+        },
+        "accuracy": 0.8450932684509327,
+        "macro avg": {
+          "f1-score": 0.458021978021978,
+          "precision": 0.42254663422546634,
+          "recall": 0.5,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.7741425808579093,
+          "precision": 0.7141826323810802,
+          "recall": 0.8450932684509327,
+          "support": 2466
+        }
+      },
+      "family": "dummy",
+      "feature_set": "without_PageValues",
+      "kappa": 0.0,
+      "mcc": 0.0,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ]
+      ],
+      "specificity": 1.0,
+      "undefined_positive_precision": true,
+      "zero_division_policy": 0
+    },
+    "cec4e8e1e7757006f132c35427af517835b84f2c1ed7ac01da2fd60f30b5ed9f": {
+      "balanced_accuracy": 0.5485411160575213,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.9102795311091073,
+          "precision": 0.8584183673469388,
+          "recall": 0.968809980806142,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.1975806451612903,
+          "precision": 0.4298245614035088,
+          "recall": 0.12827225130890052,
+          "support": 382
+        },
+        "accuracy": 0.8386050283860503,
+        "macro avg": {
+          "f1-score": 0.5539300881351988,
+          "precision": 0.6441214643752238,
+          "recall": 0.5485411160575213,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.7998776761082694,
+          "precision": 0.7920263017060668,
+          "recall": 0.8386050283860502,
+          "support": 2466
+        }
+      },
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "importance": {
+        "encoded": [
+          {
+            "encoded": "numeric__Administrative",
+            "importance": 0.07697703516891201,
+            "original": "Administrative"
+          },
+          {
+            "encoded": "numeric__Administrative_Duration",
+            "importance": 0.04800408912391116,
+            "original": "Administrative_Duration"
+          },
+          {
+            "encoded": "numeric__Informational",
+            "importance": 0.0,
+            "original": "Informational"
+          },
+          {
+            "encoded": "numeric__Informational_Duration",
+            "importance": 0.014764681708177158,
+            "original": "Informational_Duration"
+          },
+          {
+            "encoded": "numeric__ProductRelated",
+            "importance": 0.015420897272228477,
+            "original": "ProductRelated"
+          },
+          {
+            "encoded": "numeric__ProductRelated_Duration",
+            "importance": 0.18931308904435537,
+            "original": "ProductRelated_Duration"
+          },
+          {
+            "encoded": "numeric__BounceRates",
+            "importance": 0.03558267493074496,
+            "original": "BounceRates"
+          },
+          {
+            "encoded": "numeric__ExitRates",
+            "importance": 0.3647933784791681,
+            "original": "ExitRates"
+          },
+          {
+            "encoded": "numeric__SpecialDay",
+            "importance": 0.0,
+            "original": "SpecialDay"
+          },
+          {
+            "encoded": "categorical__Month_Aug",
+            "importance": 0.006419068226554668,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Dec",
+            "importance": 0.01369345331628227,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Feb",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Jul",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_June",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Mar",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_May",
+            "importance": 0.009745456991878326,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Nov",
+            "importance": 0.1192880928437925,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Oct",
+            "importance": 0.014702114765401628,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Sep",
+            "importance": 0.0025367060475560183,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_1",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_2",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_3",
+            "importance": 0.008892780336015225,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_4",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_5",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_6",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_7",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_8",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__Browser_1",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_10",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_11",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_12",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_13",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_2",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_3",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_4",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_5",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_6",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_7",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_8",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_9",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Region_1",
+            "importance": 0.0064902667115231275,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_2",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_3",
+            "importance": 0.00038012793901223116,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_4",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_5",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_6",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_7",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_8",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_9",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__TrafficType_1",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_10",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_11",
+            "importance": 0.0034784718767935825,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_12",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_13",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_14",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_15",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_16",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_17",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_18",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_19",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_2",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_20",
+            "importance": 0.007104866382632731,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_3",
+            "importance": 0.006747845966607868,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_4",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_5",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_6",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_7",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_8",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_9",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__VisitorType_New_Visitor",
+            "importance": 0.008419181886952417,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__VisitorType_Other",
+            "importance": 0.0,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__VisitorType_Returning_Visitor",
+            "importance": 0.04724572098150033,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__Weekend_0",
+            "importance": 0.0,
+            "original": "Weekend"
+          },
+          {
+            "encoded": "categorical__Weekend_1",
+            "importance": 0.0,
+            "original": "Weekend"
+          }
+        ],
+        "method": "impurity_decrease",
+        "original": [
+          {
+            "feature": "ExitRates",
+            "importance": 0.3647933784791681
+          },
+          {
+            "feature": "ProductRelated_Duration",
+            "importance": 0.18931308904435537
+          },
+          {
+            "feature": "Month",
+            "importance": 0.1663848921914654
+          },
+          {
+            "feature": "Administrative",
+            "importance": 0.07697703516891201
+          },
+          {
+            "feature": "VisitorType",
+            "importance": 0.05566490286845275
+          },
+          {
+            "feature": "Administrative_Duration",
+            "importance": 0.04800408912391116
+          },
+          {
+            "feature": "BounceRates",
+            "importance": 0.03558267493074496
+          },
+          {
+            "feature": "TrafficType",
+            "importance": 0.01733118422603418
+          },
+          {
+            "feature": "ProductRelated",
+            "importance": 0.015420897272228477
+          },
+          {
+            "feature": "Informational_Duration",
+            "importance": 0.014764681708177158
+          },
+          {
+            "feature": "OperatingSystems",
+            "importance": 0.008892780336015225
+          },
+          {
+            "feature": "Region",
+            "importance": 0.006870394650535358
+          },
+          {
+            "feature": "Browser",
+            "importance": 0.0
+          },
+          {
+            "feature": "Informational",
+            "importance": 0.0
+          },
+          {
+            "feature": "SpecialDay",
+            "importance": 0.0
+          },
+          {
+            "feature": "Weekend",
+            "importance": 0.0
+          }
+        ]
+      },
+      "kappa": 0.13606211048906733,
+      "mcc": 0.16728199817813816,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          0.968809980806142,
+          0.031190019193857964
+        ],
+        [
+          0.8717277486910995,
+          0.12827225130890052
+        ]
+      ],
+      "specificity": 0.968809980806142,
+      "undefined_positive_precision": false,
+      "zero_division_policy": 0
+    },
+    "e133fb27d324dc28304d522a9d27f055708dc159bd78ed520781d68c1ec27781": {
+      "balanced_accuracy": 0.8477881842208399,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.9037871033776868,
+          "precision": 0.9682017543859649,
+          "recall": 0.8474088291746641,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.6328125,
+          "precision": 0.5046728971962616,
+          "recall": 0.8481675392670157,
+          "support": 382
+        },
+        "accuracy": 0.8475263584752636,
+        "macro avg": {
+          "f1-score": 0.7682998016888434,
+          "precision": 0.7364373257911132,
+          "recall": 0.8477881842208399,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.8618113132356445,
+          "precision": 0.8963980141400336,
+          "recall": 0.8475263584752635,
+          "support": 2466
+        }
+      },
+      "family": "tree",
+      "feature_set": "full",
+      "importance": {
+        "encoded": [
+          {
+            "encoded": "numeric__Administrative",
+            "importance": 0.007649673499012729,
+            "original": "Administrative"
+          },
+          {
+            "encoded": "numeric__Administrative_Duration",
+            "importance": 0.019638531520145854,
+            "original": "Administrative_Duration"
+          },
+          {
+            "encoded": "numeric__Informational",
+            "importance": 0.006768808505495139,
+            "original": "Informational"
+          },
+          {
+            "encoded": "numeric__Informational_Duration",
+            "importance": 0.0027890375465229158,
+            "original": "Informational_Duration"
+          },
+          {
+            "encoded": "numeric__ProductRelated",
+            "importance": 0.010372605422245445,
+            "original": "ProductRelated"
+          },
+          {
+            "encoded": "numeric__ProductRelated_Duration",
+            "importance": 0.030509022827695863,
+            "original": "ProductRelated_Duration"
+          },
+          {
+            "encoded": "numeric__BounceRates",
+            "importance": 0.010231137668680593,
+            "original": "BounceRates"
+          },
+          {
+            "encoded": "numeric__ExitRates",
+            "importance": 0.007137296425478048,
+            "original": "ExitRates"
+          },
+          {
+            "encoded": "numeric__PageValues",
+            "importance": 0.7796970176242,
+            "original": "PageValues"
+          },
+          {
+            "encoded": "numeric__SpecialDay",
+            "importance": 0.0,
+            "original": "SpecialDay"
+          },
+          {
+            "encoded": "categorical__Month_Aug",
+            "importance": 0.00010586835884998647,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Dec",
+            "importance": 0.001673624198442873,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Feb",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Jul",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_June",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Mar",
+            "importance": 0.01232645215218078,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_May",
+            "importance": 0.01638514700074731,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Nov",
+            "importance": 0.07698693195651542,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Oct",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__Month_Sep",
+            "importance": 0.0,
+            "original": "Month"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_1",
+            "importance": 0.0037824774675378875,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_2",
+            "importance": 0.002296647483010229,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_3",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_4",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_5",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_6",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_7",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__OperatingSystems_8",
+            "importance": 0.0,
+            "original": "OperatingSystems"
+          },
+          {
+            "encoded": "categorical__Browser_1",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_10",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_11",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_12",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_13",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_2",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_3",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_4",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_5",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_6",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_7",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_8",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Browser_9",
+            "importance": 0.0,
+            "original": "Browser"
+          },
+          {
+            "encoded": "categorical__Region_1",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_2",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_3",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_4",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_5",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_6",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_7",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_8",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__Region_9",
+            "importance": 0.0,
+            "original": "Region"
+          },
+          {
+            "encoded": "categorical__TrafficType_1",
+            "importance": 0.0011393209225235897,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_10",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_11",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_12",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_13",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_14",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_15",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_16",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_17",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_18",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_19",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_2",
+            "importance": 0.0047604160297996445,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_20",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_3",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_4",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_5",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_6",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_7",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_8",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__TrafficType_9",
+            "importance": 0.0,
+            "original": "TrafficType"
+          },
+          {
+            "encoded": "categorical__VisitorType_New_Visitor",
+            "importance": 0.005749983390915574,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__VisitorType_Other",
+            "importance": 0.0,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__VisitorType_Returning_Visitor",
+            "importance": 0.0,
+            "original": "VisitorType"
+          },
+          {
+            "encoded": "categorical__Weekend_0",
+            "importance": 0.0,
+            "original": "Weekend"
+          },
+          {
+            "encoded": "categorical__Weekend_1",
+            "importance": 0.0,
+            "original": "Weekend"
+          }
+        ],
+        "method": "impurity_decrease",
+        "original": [
+          {
+            "feature": "PageValues",
+            "importance": 0.7796970176242
+          },
+          {
+            "feature": "Month",
+            "importance": 0.10747802366673637
+          },
+          {
+            "feature": "ProductRelated_Duration",
+            "importance": 0.030509022827695863
+          },
+          {
+            "feature": "Administrative_Duration",
+            "importance": 0.019638531520145854
+          },
+          {
+            "feature": "ProductRelated",
+            "importance": 0.010372605422245445
+          },
+          {
+            "feature": "BounceRates",
+            "importance": 0.010231137668680593
+          },
+          {
+            "feature": "Administrative",
+            "importance": 0.007649673499012729
+          },
+          {
+            "feature": "ExitRates",
+            "importance": 0.007137296425478048
+          },
+          {
+            "feature": "Informational",
+            "importance": 0.006768808505495139
+          },
+          {
+            "feature": "OperatingSystems",
+            "importance": 0.006079124950548116
+          },
+          {
+            "feature": "TrafficType",
+            "importance": 0.005899736952323234
+          },
+          {
+            "feature": "VisitorType",
+            "importance": 0.005749983390915574
+          },
+          {
+            "feature": "Informational_Duration",
+            "importance": 0.0027890375465229158
+          },
+          {
+            "feature": "Browser",
+            "importance": 0.0
+          },
+          {
+            "feature": "Region",
+            "importance": 0.0
+          },
+          {
+            "feature": "SpecialDay",
+            "importance": 0.0
+          },
+          {
+            "feature": "Weekend",
+            "importance": 0.0
+          }
+        ]
+      },
+      "kappa": 0.5442975265101028,
+      "mcc": 0.573515852331642,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__PageValues",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0,
+          0.0
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          0.8474088291746641,
+          0.15259117082533588
+        ],
+        [
+          0.1518324607329843,
+          0.8481675392670157
+        ]
+      ],
+      "specificity": 0.8474088291746641,
+      "undefined_positive_precision": false,
+      "zero_division_policy": 0
+    },
+    "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4": {
+      "balanced_accuracy": 0.6975007788083729,
+      "classification_report": {
+        "0": {
+          "f1-score": 0.7603870233352306,
+          "precision": 0.9342657342657342,
+          "recall": 0.6410748560460653,
+          "support": 2084
+        },
+        "1": {
+          "f1-score": 0.40620592383638926,
+          "precision": 0.277992277992278,
+          "recall": 0.7539267015706806,
+          "support": 382
+        },
+        "accuracy": 0.6585563665855637,
+        "macro avg": {
+          "f1-score": 0.5832964735858099,
+          "precision": 0.6061290061290061,
+          "recall": 0.6975007788083729,
+          "support": 2466
+        },
+        "weighted avg": {
+          "f1-score": 0.70552198683541,
+          "precision": 0.8326045581520033,
+          "recall": 0.6585563665855637,
+          "support": 2466
+        }
+      },
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "kappa": 0.2324754073879121,
+      "mcc": 0.28955525458632103,
+      "preprocessing": {
+        "categories": [
+          [
+            "Aug",
+            "Dec",
+            "Feb",
+            "Jul",
+            "June",
+            "Mar",
+            "May",
+            "Nov",
+            "Oct",
+            "Sep"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "1",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "2",
+            "20",
+            "3",
+            "4",
+            "5",
+            "6",
+            "7",
+            "8",
+            "9"
+          ],
+          [
+            "New_Visitor",
+            "Other",
+            "Returning_Visitor"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        "feature_names": [
+          "numeric__Administrative",
+          "numeric__Administrative_Duration",
+          "numeric__Informational",
+          "numeric__Informational_Duration",
+          "numeric__ProductRelated",
+          "numeric__ProductRelated_Duration",
+          "numeric__BounceRates",
+          "numeric__ExitRates",
+          "numeric__SpecialDay",
+          "categorical__Month_Aug",
+          "categorical__Month_Dec",
+          "categorical__Month_Feb",
+          "categorical__Month_Jul",
+          "categorical__Month_June",
+          "categorical__Month_Mar",
+          "categorical__Month_May",
+          "categorical__Month_Nov",
+          "categorical__Month_Oct",
+          "categorical__Month_Sep",
+          "categorical__OperatingSystems_1",
+          "categorical__OperatingSystems_2",
+          "categorical__OperatingSystems_3",
+          "categorical__OperatingSystems_4",
+          "categorical__OperatingSystems_5",
+          "categorical__OperatingSystems_6",
+          "categorical__OperatingSystems_7",
+          "categorical__OperatingSystems_8",
+          "categorical__Browser_1",
+          "categorical__Browser_10",
+          "categorical__Browser_11",
+          "categorical__Browser_12",
+          "categorical__Browser_13",
+          "categorical__Browser_2",
+          "categorical__Browser_3",
+          "categorical__Browser_4",
+          "categorical__Browser_5",
+          "categorical__Browser_6",
+          "categorical__Browser_7",
+          "categorical__Browser_8",
+          "categorical__Browser_9",
+          "categorical__Region_1",
+          "categorical__Region_2",
+          "categorical__Region_3",
+          "categorical__Region_4",
+          "categorical__Region_5",
+          "categorical__Region_6",
+          "categorical__Region_7",
+          "categorical__Region_8",
+          "categorical__Region_9",
+          "categorical__TrafficType_1",
+          "categorical__TrafficType_10",
+          "categorical__TrafficType_11",
+          "categorical__TrafficType_12",
+          "categorical__TrafficType_13",
+          "categorical__TrafficType_14",
+          "categorical__TrafficType_15",
+          "categorical__TrafficType_16",
+          "categorical__TrafficType_17",
+          "categorical__TrafficType_18",
+          "categorical__TrafficType_19",
+          "categorical__TrafficType_2",
+          "categorical__TrafficType_20",
+          "categorical__TrafficType_3",
+          "categorical__TrafficType_4",
+          "categorical__TrafficType_5",
+          "categorical__TrafficType_6",
+          "categorical__TrafficType_7",
+          "categorical__TrafficType_8",
+          "categorical__TrafficType_9",
+          "categorical__VisitorType_New_Visitor",
+          "categorical__VisitorType_Other",
+          "categorical__VisitorType_Returning_Visitor",
+          "categorical__Weekend_0",
+          "categorical__Weekend_1"
+        ],
+        "fitted_rows": 9864,
+        "means": [
+          2.318734793187348,
+          80.46908991819029,
+          0.5054744525547445,
+          35.06500021932126,
+          31.959245742092456,
+          1203.8461580730336,
+          0.022201658768146795,
+          0.0430736558053528,
+          0.06119221411192215
+        ],
+        "medians": [
+          1.0,
+          7.0625,
+          0.0,
+          0.0,
+          18.0,
+          605.94285715,
+          0.003125,
+          0.025,
+          0.0
+        ],
+        "variances": [
+          11.158546006713198,
+          31240.68981089604,
+          1.6348037692175634,
+          20587.022211430434,
+          2008.9746164627252,
+          3820852.0711699445,
+          0.0023604783000139486,
+          0.0023668927049292944,
+          0.03923199306184548
+        ]
+      },
+      "row_normalized_confusion": [
+        [
+          0.6410748560460653,
+          0.35892514395393477
+        ],
+        [
+          0.24607329842931938,
+          0.7539267015706806
+        ]
+      ],
+      "scaled_training": {
+        "Administrative": {
+          "high": 2.299476395523072,
+          "low": -0.6941403246542565,
+          "maximum": 7.388624819824531,
+          "median": -0.39477865263652356,
+          "minimum": -0.6941403246542565,
+          "outliers": 327,
+          "q1": -0.6941403246542565,
+          "q3": 0.5033063634166749,
+          "rows": 9864
+        },
+        "Administrative_Duration": {
+          "high": 0.8482344616440627,
+          "low": -0.45526973666593235,
+          "maximum": 18.77382828179637,
+          "median": -0.41531225089752044,
+          "minimum": -0.45526973666593235,
+          "outliers": 931,
+          "q1": -0.45526973666593235,
+          "q3": 0.06636993596379821,
+          "rows": 9864
+        },
+        "BounceRates": {
+          "high": 0.4006402568050999,
+          "low": -0.4569676089740177,
+          "maximum": 3.659550113833606,
+          "median": -0.39264701955514864,
+          "minimum": -0.4569676089740177,
+          "outliers": 1233,
+          "q1": -0.4569676089740177,
+          "q3": -0.11392445854585294,
+          "rows": 9864
+        },
+        "ExitRates": {
+          "high": 1.238618365882781,
+          "low": -0.88536520024642,
+          "maximum": 3.2255707474582787,
+          "median": -0.3714982067833327,
+          "minimum": -0.88536520024642,
+          "outliers": 879,
+          "q1": -0.5917269241402786,
+          "q3": 0.14236878667975464,
+          "rows": 9864
+        },
+        "Informational": {
+          "high": -0.3953360287933041,
+          "low": -0.3953360287933041,
+          "maximum": 18.375275706547978,
+          "median": -0.3953360287933041,
+          "minimum": -0.3953360287933041,
+          "outliers": 2092,
+          "q1": -0.3953360287933041,
+          "q3": -0.3953360287933041,
+          "rows": 9864
+        },
+        "Informational_Duration": {
+          "high": -0.2443864255874026,
+          "low": -0.2443864255874026,
+          "maximum": 17.5235485476052,
+          "median": -0.2443864255874026,
+          "minimum": -0.2443864255874026,
+          "outliers": 1912,
+          "q1": -0.2443864255874026,
+          "q3": -0.2443864255874026,
+          "rows": 9864
+        },
+        "ProductRelated": {
+          "high": 1.161064529850968,
+          "low": -0.7130324523744925,
+          "maximum": 15.01599579130348,
+          "median": -0.3114402418976081,
+          "minimum": -0.7130324523744925,
+          "outliers": 809,
+          "q1": -0.5568577038557041,
+          "q3": 0.1347733252989301,
+          "rows": 9864
+        },
+        "ProductRelated_Duration": {
+          "high": 1.1241898231655756,
+          "low": -0.6158725947917592,
+          "maximum": 32.112178966899684,
+          "median": -0.305879829332551,
+          "minimum": -0.6158725947917592,
+          "outliers": 760,
+          "q1": -0.5206533793194955,
+          "q3": 0.13836079313623384,
+          "rows": 9864
+        },
+        "SpecialDay": {
+          "high": -0.3089413085195111,
+          "low": -0.3089413085195111,
+          "maximum": 4.7397615861730955,
+          "median": -0.3089413085195111,
+          "minimum": -0.3089413085195111,
+          "outliers": 1002,
+          "q1": -0.3089413085195111,
+          "q3": -0.3089413085195111,
+          "rows": 9864
+        }
+      },
+      "specificity": 0.6410748560460653,
+      "undefined_positive_precision": false,
+      "zero_division_policy": 0
+    }
+  },
+  "numeric_training": {
+    "Administrative": {
+      "high": 10.0,
+      "low": 0.0,
+      "maximum": 27.0,
+      "median": 1.0,
+      "minimum": 0.0,
+      "outliers": 327,
+      "q1": 0.0,
+      "q3": 4.0,
+      "rows": 9864
+    },
+    "Administrative_Duration": {
+      "high": 230.3948365,
+      "low": 0.0,
+      "maximum": 3398.75,
+      "median": 7.0625,
+      "minimum": 0.0,
+      "outliers": 931,
+      "q1": 0.0,
+      "q3": 92.20000000249999,
+      "rows": 9864
+    },
+    "BounceRates": {
+      "high": 0.041666667,
+      "low": 0.0,
+      "maximum": 0.2,
+      "median": 0.003125,
+      "minimum": 0.0,
+      "outliers": 1233,
+      "q1": 0.0,
+      "q3": 0.016666667,
+      "rows": 9864
+    },
+    "ExitRates": {
+      "high": 0.103333333,
+      "low": 0.0,
+      "maximum": 0.2,
+      "median": 0.025,
+      "minimum": 0.0,
+      "outliers": 879,
+      "q1": 0.014285714,
+      "q3": 0.05,
+      "rows": 9864
+    },
+    "Informational": {
+      "high": 0.0,
+      "low": 0.0,
+      "maximum": 24.0,
+      "median": 0.0,
+      "minimum": 0.0,
+      "outliers": 2092,
+      "q1": 0.0,
+      "q3": 0.0,
+      "rows": 9864
+    },
+    "Informational_Duration": {
+      "high": 0.0,
+      "low": 0.0,
+      "maximum": 2549.375,
+      "median": 0.0,
+      "minimum": 0.0,
+      "outliers": 1912,
+      "q1": 0.0,
+      "q3": 0.0,
+      "rows": 9864
+    },
+    "PageValues": {
+      "high": 0.0,
+      "low": 0.0,
+      "maximum": 360.9533839,
+      "median": 0.0,
+      "minimum": 0.0,
+      "outliers": 2189,
+      "q1": 0.0,
+      "q3": 0.0,
+      "rows": 9864
+    },
+    "ProductRelated": {
+      "high": 84.0,
+      "low": 0.0,
+      "maximum": 705.0,
+      "median": 18.0,
+      "minimum": 0.0,
+      "outliers": 809,
+      "q1": 7.0,
+      "q3": 38.0,
+      "rows": 9864
+    },
+    "ProductRelated_Duration": {
+      "high": 3401.3,
+      "low": 0.0,
+      "maximum": 63973.52223,
+      "median": 605.94285715,
+      "minimum": 0.0,
+      "outliers": 760,
+      "q1": 186.12500002500002,
+      "q3": 1474.2999997499999,
+      "rows": 9864
+    },
+    "SpecialDay": {
+      "high": 0.0,
+      "low": 0.0,
+      "maximum": 1.0,
+      "median": 0.0,
+      "minimum": 0.0,
+      "outliers": 1002,
+      "q1": 0.0,
+      "q3": 0.0,
+      "rows": 9864
+    }
+  },
+  "schema_version": 1,
+  "selected": [
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "e133fb27d324dc28304d522a9d27f055708dc159bd78ed520781d68c1ec27781",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "tree",
+      "feature_set": "full",
+      "fit_seconds": 1.0856001251377165,
+      "mean_accuracy": 0.8534067929214786,
+      "mean_average_precision": 0.6892697074915128,
+      "mean_f1": 0.6397195640922028,
+      "mean_precision": 0.5180002295404472,
+      "mean_recall": 0.8381335047680274,
+      "mean_roc_auc": 0.9160966320480355,
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.016583514421813838,
+      "std_average_precision": 0.018177132899817077,
+      "std_f1": 0.0251861015170237,
+      "std_precision": 0.033617443100711915,
+      "std_recall": 0.0076815354973677145,
+      "std_roc_auc": 0.0031128461170904704,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "balanced"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "cec4e8e1e7757006f132c35427af517835b84f2c1ed7ac01da2fd60f30b5ed9f",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 1.0276953750289977,
+      "mean_accuracy": 0.8404294692342568,
+      "mean_average_precision": 0.32332118610813637,
+      "mean_f1": 0.20253752349715928,
+      "mean_precision": 0.44448745607034545,
+      "mean_recall": 0.13239258544948035,
+      "mean_roc_auc": 0.7420088751675398,
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.005200834079933158,
+      "std_average_precision": 0.02186683545796995,
+      "std_f1": 0.04975252759371617,
+      "std_precision": 0.05660140435435832,
+      "std_recall": 0.03841500933097995,
+      "std_roc_auc": 0.012965265601374709,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        [
+          12834
+        ],
+        [
+          13132
+        ],
+        [
+          12603
+        ],
+        [
+          12798
+        ],
+        [
+          13892
+        ]
+      ],
+      "base": 1,
+      "budget_capped_folds": 0,
+      "candidate_id": "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "svc",
+      "feature_set": "full",
+      "fit_seconds": 3.6640188759192824,
+      "mean_accuracy": 0.8937556094496802,
+      "mean_average_precision": 0.6879365328196798,
+      "mean_f1": 0.5869698650393118,
+      "mean_precision": 0.7360609562442024,
+      "mean_recall": 0.48886531661845056,
+      "mean_roc_auc": 0.8826345135501736,
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.005604384150927566,
+      "std_average_precision": 0.015718390753114125,
+      "std_f1": 0.028401077837864955,
+      "std_precision": 0.028053937519993955,
+      "std_recall": 0.03435192397773436,
+      "std_roc_auc": 0.009044181558853814,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        [
+          11599
+        ],
+        [
+          12522
+        ],
+        [
+          12557
+        ],
+        [
+          13174
+        ],
+        [
+          12234
+        ]
+      ],
+      "base": 1,
+      "budget_capped_folds": 0,
+      "candidate_id": "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 7.34902216703631,
+      "mean_accuracy": 0.6500415857483739,
+      "mean_average_precision": 0.33288677542952494,
+      "mean_f1": 0.39295899057453526,
+      "mean_precision": 0.2686546475225956,
+      "mean_recall": 0.7319961427193828,
+      "mean_roc_auc": 0.7532590536669288,
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.012382498038085972,
+      "std_average_precision": 0.01302371430292267,
+      "std_f1": 0.009716536746187573,
+      "std_precision": 0.007916778659191827,
+      "std_recall": 0.023302093679498335,
+      "std_roc_auc": 0.01013513609777519,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "balanced"
+    },
+    {
+      "actual_iterations": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "base": 1,
+      "budget_capped_folds": 5,
+      "candidate_id": "380b8ceeab0d6d68622c33a1b1d7d3daed21649bbcb7f9455d6f92521e9a952c",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "mlp",
+      "feature_set": "full",
+      "fit_seconds": 36.361360498005524,
+      "mean_accuracy": 0.886963150606206,
+      "mean_average_precision": 0.6540248140287553,
+      "mean_f1": 0.611119826890549,
+      "mean_precision": 0.6528607636331796,
+      "mean_recall": 0.5747112396871317,
+      "mean_roc_auc": 0.896089793398098,
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "status": "BUDGET_CAPPED",
+      "std_accuracy": 0.004007390123201234,
+      "std_average_precision": 0.019830496960099794,
+      "std_f1": 0.019597913323284612,
+      "std_precision": 0.011405469812196707,
+      "std_recall": 0.027828776902101865,
+      "std_roc_auc": 0.008185961777160716,
+      "stopping_reasons": [
+        "max_iter_reached"
+      ],
+      "warning_count": 9,
+      "warnings": [
+        {
+          "category": "ConvergenceWarning",
+          "fold": 0,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 1,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 2,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 3,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 4,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "base": 1,
+      "budget_capped_folds": 5,
+      "candidate_id": "4212f1a39e300271016f5349f7a1feeff4291845aaf92687f01fa29072be009c",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 37.34414870874025,
+      "mean_accuracy": 0.7181660839178814,
+      "mean_average_precision": 0.30208472461439034,
+      "mean_f1": 0.36758482460502917,
+      "mean_precision": 0.28170330636311647,
+      "mean_recall": 0.5295274831243973,
+      "mean_roc_auc": 0.7174871856900343,
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "status": "BUDGET_CAPPED",
+      "std_accuracy": 0.014900536778103818,
+      "std_average_precision": 0.015014129074345363,
+      "std_f1": 0.026716266247060715,
+      "std_precision": 0.020843785725312765,
+      "std_recall": 0.04274704094522793,
+      "std_roc_auc": 0.01317373414256974,
+      "stopping_reasons": [
+        "max_iter_reached"
+      ],
+      "warning_count": 9,
+      "warnings": [
+        {
+          "category": "ConvergenceWarning",
+          "fold": 0,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 1,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 2,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 3,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 4,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "balanced"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 3,
+      "budget_capped_folds": 0,
+      "candidate_id": "21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "forest",
+      "feature_set": "full",
+      "fit_seconds": 9.758751165820286,
+      "mean_accuracy": 0.9039948534423644,
+      "mean_average_precision": 0.7502556557343618,
+      "mean_f1": 0.6572849909459818,
+      "mean_precision": 0.7354975348759133,
+      "mean_recall": 0.5956969891781849,
+      "mean_roc_auc": 0.9325211035576751,
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.0033363027534484596,
+      "std_average_precision": 0.01569187443654765,
+      "std_f1": 0.012668974327391018,
+      "std_precision": 0.028986435028428247,
+      "std_recall": 0.03170636539284056,
+      "std_roc_auc": 0.0032940263223740648,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "9af6bf82948aa5c232f1fc371e60aca12c33e4ae8d1707ef650bc3f13d4dbefb",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 5.1443572929129004,
+      "mean_accuracy": 0.8478304473475078,
+      "mean_average_precision": 0.37916308468570425,
+      "mean_f1": 0.09516153543873791,
+      "mean_precision": 0.599351332398317,
+      "mean_recall": 0.05177756348441016,
+      "mean_roc_auc": 0.7757315109525263,
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.0020753146234231894,
+      "std_average_precision": 0.02808130458231157,
+      "std_f1": 0.013727872867325899,
+      "std_precision": 0.0868548782726261,
+      "std_recall": 0.00787896711809111,
+      "std_roc_auc": 0.012707601638675991,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "dummy",
+      "feature_set": "full",
+      "fit_seconds": 0.9827457508072257,
+      "mean_accuracy": 0.8452960298718295,
+      "mean_average_precision": 0.15470397012817044,
+      "mean_f1": 0.0,
+      "mean_precision": 0.0,
+      "mean_recall": 0.0,
+      "mean_roc_auc": 0.5,
+      "params": {},
+      "status": "SUCCESS",
+      "std_accuracy": 0.00022053045370856007,
+      "std_average_precision": 0.00022053045370852328,
+      "std_f1": 0.0,
+      "std_precision": 0.0,
+      "std_recall": 0.0,
+      "std_roc_auc": 0.0,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "c1400d383853c91df7cac43723220984bc12b9e1b66c60857f507b002e3d9621",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "dummy",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 0.9505702080205083,
+      "mean_accuracy": 0.8452960298718295,
+      "mean_average_precision": 0.15470397012817044,
+      "mean_f1": 0.0,
+      "mean_precision": 0.0,
+      "mean_recall": 0.0,
+      "mean_roc_auc": 0.5,
+      "params": {},
+      "status": "SUCCESS",
+      "std_accuracy": 0.00022053045370856007,
+      "std_average_precision": 0.00022053045370852328,
+      "std_f1": 0.0,
+      "std_precision": 0.0,
+      "std_recall": 0.0,
+      "std_roc_auc": 0.0,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    }
+  ],
+  "training_fingerprint": "af8175b5d47c1c86fd80e5f4e86107081f7a0a1a24fbba38e4f080064d8328c6",
+  "training_rows": 9864
+}

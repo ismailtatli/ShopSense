@@ -1,0 +1,9 @@
+{
+  "record": {
+    "diagnostic_id": "59aebd0f6bd49fdf875b814bbfca053d3f436e15ad0ad7bb54856561cbd687ae",
+    "reserved_seconds": 300,
+    "started_utc": "2026-11-06T23:37:52.266364+00:00"
+  },
+  "schema_version": 1,
+  "sha256": "e28e0dc0f7193d25bcebf5529c253af2aacc82a49b601b151b9dbe8427de007d"
+}

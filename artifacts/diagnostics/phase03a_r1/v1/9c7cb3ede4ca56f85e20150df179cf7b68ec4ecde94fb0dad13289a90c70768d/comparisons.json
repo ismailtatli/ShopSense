@@ -1,0 +1,42 @@
+[
+  {
+    "best_loss_drop_500_to_final": 0.031387981652186814,
+    "candidate_id": "ed730b4f33aef14f0c3af0b760371a89f11e1c1adb126dc6ca2c14b87d411c45",
+    "feature_set": "full",
+    "historical_matches": 2,
+    "loss_drop_500_to_final": 0.03130102745058996,
+    "prefix_identical": true,
+    "status_1000": "nonconverged",
+    "weighting": "unweighted"
+  },
+  {
+    "best_loss_drop_500_to_final": 0.02737606224755698,
+    "candidate_id": "c1e8af2954991d5ddd6c2d0ec672ef8d4e4af6d770cb4c0610ccc08b30f88ab9",
+    "feature_set": "without_PageValues",
+    "historical_matches": 2,
+    "loss_drop_500_to_final": 0.02728589756478103,
+    "prefix_identical": true,
+    "status_1000": "nonconverged",
+    "weighting": "unweighted"
+  },
+  {
+    "best_loss_drop_500_to_final": 0.0415818607707614,
+    "candidate_id": "9f2480305f784c3f657f89449d2871bfcf0a57a611a69f881ffc53d5864546f9",
+    "feature_set": "full",
+    "historical_matches": 2,
+    "loss_drop_500_to_final": 0.041786533112101884,
+    "prefix_identical": true,
+    "status_1000": "nonconverged",
+    "weighting": "balanced"
+  },
+  {
+    "best_loss_drop_500_to_final": 0.04684715199530132,
+    "candidate_id": "453ec4345a66631a2543cfa18c9be268784a66f375f8dc2316a3a773119dd289",
+    "feature_set": "without_PageValues",
+    "historical_matches": 2,
+    "loss_drop_500_to_final": 0.04666090235916848,
+    "prefix_identical": true,
+    "status_1000": "nonconverged",
+    "weighting": "balanced"
+  }
+]

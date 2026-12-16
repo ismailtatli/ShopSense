@@ -1,0 +1,14 @@
+{
+  "converged_1000": 0,
+  "diagnostic_id": "9c7cb3ede4ca56f85e20150df179cf7b68ec4ecde94fb0dad13289a90c70768d",
+  "directory": "artifacts/diagnostics/phase03a_r1/v1/9c7cb3ede4ca56f85e20150df179cf7b68ec4ecde94fb0dad13289a90c70768d",
+  "fits": 8,
+  "preservation": {
+    "snapshot_sha256": "0c3112b8a39759108a54d83428273855eb7c75e5986738b7e79fd685c2a9ed2a",
+    "status": "PASS",
+    "unchanged_files": 170
+  },
+  "selection_permitted": false,
+  "total_fit_seconds": 42.77963162306696,
+  "total_worker_seconds": 60.28940570726991
+}

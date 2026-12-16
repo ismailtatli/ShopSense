@@ -1,0 +1,109 @@
+{
+  "record": {
+    "experiment_id": "8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d",
+    "lineage": {
+      "method": "inactive_cap_equivalence",
+      "origin_path": "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/ea9068b7253d3150fc9aa825d25f9a2766ab31edaa7b23375b3d573342013b3f.json",
+      "origin_result_sha256": "265a7f7c90d791264580e186e1b76aa6039f365832cb444c54529c9c898177f6",
+      "origin_sha256": "de21b8a5a9de4bbacfdcd480d7775b9cc2ad43882db1d56825d3bf53fc0a8d5c",
+      "origin_svc_max_iter": 100000,
+      "parent_experiment_id": "c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28",
+      "recovery_gate_sha256": "9b72ce0068b6e15b23298311b49d3d743c2dda3f41a8d71fa634681114e1a6bd",
+      "target_svc_max_iter": 300000
+    },
+    "outcome": {
+      "kind": "result",
+      "result": {
+        "candidate_id": "39f78c0a4d5869ca5664bc63d2c329634d02c74b9cc62397638f9a0680146edf",
+        "eligible": true,
+        "family": "svc",
+        "fit_ids_sha256": "3ea5dc79a11fdc7df170497095c5c35fc6d0eec19a88dd489b635b43bc6f386a",
+        "fit_seconds": 0.7153707498218864,
+        "fold": 3,
+        "iterations": [
+          6009
+        ],
+        "loss_summary": null,
+        "metrics": {
+          "accuracy": 0.8900152052711606,
+          "average_precision": 0.6722774376556473,
+          "f1": 0.5633802816901409,
+          "fn": 165,
+          "fp": 52,
+          "no_predicted_positives": false,
+          "precision": 0.7291666666666666,
+          "recall": 0.45901639344262296,
+          "roc_auc": 0.877367614105437,
+          "tn": 1616,
+          "tp": 140
+        },
+        "optimization": {
+          "criterion_converged": null,
+          "eligible": true,
+          "n_iter": [
+            6009
+          ],
+          "observation_scope": "outputs_and_preprocessing",
+          "policy": {
+            "early_stopping": false,
+            "max_iter": 1000,
+            "name": "mlp_bounded_finite",
+            "random_state": 42,
+            "version": 1,
+            "warm_start": false
+          },
+          "status": "SUCCESS",
+          "stop_reason": "estimator_fit_completed"
+        },
+        "peak_rss_raw": 304791552,
+        "peak_rss_units": "bytes on macOS; KiB on Linux",
+        "prediction_checks": {
+          "binary_labels": true,
+          "classes": [
+            0,
+            1
+          ],
+          "finite": true,
+          "probability_rows_normalized": false
+        },
+        "predictions_sha256": "a3d171a7ad52e458e6b1509a318d9ca02f831c26e8ce71ebc870a6f6ec503a6e",
+        "preprocessing_sha256": "44d86ddb3b3d37805852f258e79c6ff636fae567afe9e7a43c5b816771e3115c",
+        "schema_version": 2,
+        "score_seconds": 0.758984750136733,
+        "score_type": "decision_margin",
+        "scores_sha256": "aca35b689a00fe316f3aa9bc83e4efcb10941b0775008df3d407bccf55a86b72",
+        "status": "SUCCESS",
+        "stop_reason": "estimator_fit_completed",
+        "threadpools": [
+          {
+            "filepath": "/Users/ismailtatli/ShopSense/.venv/lib/python3.13/site-packages/sklearn/.dylibs/libomp.dylib",
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "prefix": "libomp",
+            "user_api": "openmp",
+            "version": null
+          }
+        ],
+        "validation_ids_sha256": "ef22fa8d4d6cbf6881fdc5aaf3f06b74f4cba9b84dab247a03020edb4e59b81b",
+        "warning_count": 2,
+        "warnings": [
+          {
+            "category": "UserWarning",
+            "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+          },
+          {
+            "category": "UserWarning",
+            "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+          }
+        ],
+        "weights": null
+      },
+      "wall_seconds": 3.285515374969691
+    },
+    "schema_version": 2,
+    "status": "SUCCESS",
+    "task_id": "61878d4f3a36f271ac6f75868bdb19a52a49f3f304880dca5c56da4323c70ffc"
+  },
+  "schema_version": 1,
+  "sha256": "6fe16e3095793d75b93e832a9a7da6606abfebf03152fb29ee63d6aaac157114"
+}

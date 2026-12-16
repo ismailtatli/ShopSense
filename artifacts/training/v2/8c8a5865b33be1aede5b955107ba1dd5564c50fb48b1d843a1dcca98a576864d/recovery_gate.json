@@ -1,0 +1,81 @@
+{
+  "record": {
+    "atol": 0.0,
+    "experiment_id": "8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d",
+    "proofs": [
+      {
+        "candidate_id": "3350fc3f8742a7e4887ed39da9d5de6cfbb21372f04bde73b39c2511f16ddc8e",
+        "fold": 0,
+        "origin_sha256": "813fdda2e575dbb9505385cddf14714088d1b877fb009599975bd71a998c8055",
+        "path": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/equivalence/3350fc3f8742a7e4887ed39da9d5de6cfbb21372f04bde73b39c2511f16ddc8e-0.json",
+        "sha256": "2bfffef0ba085913358fa8e8381a5aff39114ced167075c7c1a2f1bfd46b61d4"
+      },
+      {
+        "candidate_id": "39f78c0a4d5869ca5664bc63d2c329634d02c74b9cc62397638f9a0680146edf",
+        "fold": 0,
+        "origin_sha256": "4fdfd06a05b5a241ee9c26258d087dfaa17d447a6bb55252f7ecc210afa6bec5",
+        "path": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/equivalence/39f78c0a4d5869ca5664bc63d2c329634d02c74b9cc62397638f9a0680146edf-0.json",
+        "sha256": "5079bf5de63ad752517fc2f3c8bb19cf5376d3595fa796405cb9c9f75121598b"
+      },
+      {
+        "candidate_id": "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+        "fold": 0,
+        "origin_sha256": "96f4dc025ee7427ddd126d03142c1faa905af528065307012cb4fadf148cc8be",
+        "path": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/equivalence/4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87-0.json",
+        "sha256": "12b8ea7830be11aeb5689111d7537cf33a28e003e76e0b1b397f66b6ff276315"
+      },
+      {
+        "candidate_id": "781af1067517461e5596568686acbb21d2941d633e4b8c6f5fb46635c409aa10",
+        "fold": 0,
+        "origin_sha256": "56f4cc59b21e1e17f7d3dd8d206f7e7b5662a5a9b46bcdefd1396ac34e1f2515",
+        "path": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/equivalence/781af1067517461e5596568686acbb21d2941d633e4b8c6f5fb46635c409aa10-0.json",
+        "sha256": "d4276a422afa5807a6a57d4a0fb87b3aad70f6771a456fa2f6c829f84a914389"
+      },
+      {
+        "candidate_id": "95461f61c7e9d557ce2ab80351fc6deb6c6e29e5f15421dc966ba4ef8b09b495",
+        "fold": 0,
+        "origin_sha256": "93dc86581be2d6373bb86d56f0308eced85c2365a9d3ead7f962d2cf763cfd48",
+        "path": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/equivalence/95461f61c7e9d557ce2ab80351fc6deb6c6e29e5f15421dc966ba4ef8b09b495-0.json",
+        "sha256": "cf8ffd5fac6dbd28b6cdca892b629f4ea5c94e1eede65fd87cc8bd6c86abe7aa"
+      },
+      {
+        "candidate_id": "ab50867834b3856965dd0a8ee4c528d94b338561d3c74b05b945722196d1d0c2",
+        "fold": 0,
+        "origin_sha256": "ed1100d2a83916811771be6cc6b1841a774d6e8cadf616c2e795bd7ad776d78d",
+        "path": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/equivalence/ab50867834b3856965dd0a8ee4c528d94b338561d3c74b05b945722196d1d0c2-0.json",
+        "sha256": "85d6a3a323782a7c7cb6c65c94a5c32b016a3c2bd602cf539c9a9764b030b269"
+      },
+      {
+        "candidate_id": "cb401e75fc6665d8ffb0c5770ffcf6ae9e2cb174a1d2b2b1d02b02cba78bac58",
+        "fold": 0,
+        "origin_sha256": "d736847cb5c7868fbef1d246fdebbb92521af5661ff18cb8c204a710d16167ca",
+        "path": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/equivalence/cb401e75fc6665d8ffb0c5770ffcf6ae9e2cb174a1d2b2b1d02b02cba78bac58-0.json",
+        "sha256": "26c9d7b505e40b7be061fbcfa5eb47edf5ed8eb596803f00609f99f93f2d3fe0"
+      },
+      {
+        "candidate_id": "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+        "fold": 0,
+        "origin_sha256": "20207a4c2ff6e3ab207b5e6e8e117a85fc5cf4dec6efa00db88cd842d984c1e4",
+        "path": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/equivalence/f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4-0.json",
+        "sha256": "ff699d5cfb24e410f36a86975c1bae2740b2cbcf79cd3c006408b0ea5cacb639"
+      },
+      {
+        "candidate_id": "fcfd1a7bb87a24565bb268a8113599b85438260de3ad5af9bea19ba0495da397",
+        "fold": 0,
+        "origin_sha256": "153e6a240bd0adf328cd6c8d62870cf0e78a02a711c0ad5757598a35fc12d4a9",
+        "path": "artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/equivalence/fcfd1a7bb87a24565bb268a8113599b85438260de3ad5af9bea19ba0495da397-0.json",
+        "sha256": "d82108cc21673bb3cf94185995b06b70a565474752f35c8228a0c900f6f432b1"
+      }
+    ],
+    "rtol": 0.0,
+    "status": "PASS",
+    "svc_actual_old_cap": 100000,
+    "svc_amended_cap": 300000,
+    "svc_fit_status_evidence": "original checked_fit SUCCESS requires fit_status_=0; not separately observed in old record",
+    "svc_verified": 45,
+    "tree_verified": 80,
+    "unreplayed_svc_basis": "inactive iteration guard, identical source/folds/parameters/preprocessing/build; nine representative exact replays"
+  },
+  "schema_version": 1,
+  "sha256": "be6a5836e01463eabe63ab7964c9f01b798405cbe4c1e70a5504b8ea892269dc"
+}

@@ -1,0 +1,85 @@
+{
+  "confidence_intervals": "omitted: row independence cannot be assumed",
+  "display_settings": {
+    "font": "DejaVu Sans",
+    "hexbin_gridsize": 30,
+    "histogram_bins": 40,
+    "palette": {
+      "negative": "#24658B",
+      "positive": "#C46A21",
+      "small_support": "#64748B"
+    },
+    "pdf_timestamps": "omitted for reproducibility"
+  },
+  "display_transforms": [
+    "log1p for nonnegative numeric views",
+    "positive PageValues ECDF"
+  ],
+  "environment": {
+    "architecture": "arm64",
+    "packages": {
+      "build": "1.6.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.28.0",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "pip": "25.2",
+      "pytest": "8.4.2",
+      "ruff": "0.17.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "80.10.2",
+      "shopsense": "0.2.0",
+      "threadpoolctl": "3.8.0",
+      "ucimlrepo": "0.0.7",
+      "wheel": "0.48.0"
+    },
+    "platform": "darwin",
+    "python": "3.13.9"
+  },
+  "generator_sha256": {
+    "eda.py": "a4a16fdbee16650b7ec9fcfb27d73d66e56a82999014e710b2e8ff27b50f8548",
+    "visualization.py": "a9d4f0f5e9e9d47421d601e83956ab62d66b7f5f5046059516fc0ae82e8c641a"
+  },
+  "output_sha256": {
+    "figures/01_train_class_balance.pdf": "8b91c322460af9c5dbcdfa415dc0406adb9391be1963930850188514feb12f13",
+    "figures/01_train_class_balance.png": "cb062d36aea130592faec01f87f45154be8ccdf1c4593650ad39ba5eda2bf9c4",
+    "figures/02_train_activity_counts.pdf": "d006eb86958a679659a9182ce30a063ccbcabed0de8757302b52be16562fe6d1",
+    "figures/02_train_activity_counts.png": "c72a977dd47b0c3d97fb5ee7575cc485a528a17a369f125b66f0e602e3a06089",
+    "figures/03_train_durations.pdf": "67233825e1a4e835bf8bb6aafe5e72ef8d2c5571ee127f8e3eb36b568579df4d",
+    "figures/03_train_durations.png": "d99531fe5d6e41291ac35869322ea02633cfd7b8e12db3c023345b2c57e21dd5",
+    "figures/04_train_bounce_exit.pdf": "1e6ad45e807ea53de4229ff5d9176d385ef9de49c3618f10d6781ac772e064b5",
+    "figures/04_train_bounce_exit.png": "b90da8f4102f3d2a926ca39034d1b8d0f8d4adc57a12634b187d67d1a939ec2e",
+    "figures/05_train_pagevalues.pdf": "c9203f80c1226dae27502a09bcae2a6bc558d6f508390e9f42c5c4348d8fdb1a",
+    "figures/05_train_pagevalues.png": "625fd15ba0177d05ee11e1180691470866c2fbda4d2e1650ccf8bb92b7910476",
+    "figures/06_train_calendar.pdf": "1f25809bee3c98f5cd5391945e6e4d9b1e656a56bb1dac2f04074b31982392d4",
+    "figures/06_train_calendar.png": "dbbfd70d7ddd0108dfeb2a82df5ddca8b8b7720f01725aa7a21d049c26e92a00",
+    "figures/07_train_visitors.pdf": "818b3f2b6e788c62f088d0bd2fdd1cef0c695960546cb8bc4044f8453f322e9d",
+    "figures/07_train_visitors.png": "067d1df8712dca242e5e77f79cc13b868bd553c302aadf3c96a291c943c4e3db",
+    "figures/08_train_category_rates.pdf": "29b52ab2619613b3589456aa03457e535b78a841447afcb2cf2096938ba5b32d",
+    "figures/08_train_category_rates.png": "07f5ce5a1197c55b13cfe231e11ccbd72892e3fc2035bb406cc963a2491b4a7d",
+    "figures/09_train_numeric_associations.pdf": "dc4daf87355fa6e209a1e8b3e1864674e3b5f83ee1d89e68d5f98b850116a1ec",
+    "figures/09_train_numeric_associations.png": "8f28c9ba825d94f5d1bce86d77d46ad257f26eaf58d8b43ddcb3246116d333a9",
+    "figures/10_train_behavior_pairs.pdf": "505889f24300576fb401f472dbadd63bf22bf0230654208cf409c868943f4be5",
+    "figures/10_train_behavior_pairs.png": "05fb1b51b62b7803589b980f70a4f415fbedb09744f2cf17992a7ab8b40ce986",
+    "tables/behavior_hexagons.csv": "d5d3d5c6682d2107718daacbbf63941180d2b92dd387ef30c388bb0d3e6e083b",
+    "tables/categorical_rates.csv": "f90244de5e3e98bcf04b7d50312891459b8dc10aafa516779d510285812ffacf",
+    "tables/class_balance.csv": "d52cf04e1d57581481f2d8d95d8ba120b781678867bc93f84f9be8eec9f68f21",
+    "tables/ecdf_points.csv": "134086da00a9ace6bee99032f40cf25064bd5c1d02628c73357e892f5b430ffd",
+    "tables/numeric_by_class.csv": "61bbc5fb852d1bd22506cee19d525d49eaa079da8000f9cdde7b834b59590d12",
+    "tables/numeric_histograms.csv": "8a44f3ad16f377f19afd12d82ced44e0548b9fd2e9d17dfff70a0dfe25b6112d",
+    "tables/numeric_spearman.csv": "683abde59304d72d49d8c4fa1ff28a98b5ecf1421d10dc0c7549bfd8e11618a9"
+  },
+  "png_dpi": 300,
+  "schema_version": 1,
+  "scope": "training only",
+  "seed": 42,
+  "small_support_threshold": 30,
+  "source_modified": false,
+  "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "split_id": "bb7f93e20224c704e5b7a2eaed0bf8b01803f0d95f29ca0b6439413318e6b82a",
+  "training_fingerprint": "af8175b5d47c1c86fd80e5f4e86107081f7a0a1a24fbba38e4f080064d8328c6",
+  "training_row_ids_sha256": "fe1435cee1ec319ee8d9bb656fe37fad68a9ec4bbd1c5095d44f89ba6f61123f",
+  "training_rows": 9864
+}

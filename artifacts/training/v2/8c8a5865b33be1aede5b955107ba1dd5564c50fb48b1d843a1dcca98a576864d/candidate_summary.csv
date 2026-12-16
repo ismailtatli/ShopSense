@@ -1,0 +1,2687 @@
+family,base,params,weighting,feature_set,candidate_id,fit_seconds,converged_folds,budget_capped_folds,failed_folds,status,warning_count,stopping_reasons,actual_iterations,warnings,mean_average_precision,std_average_precision,mean_accuracy,std_accuracy,mean_precision,std_precision,mean_recall,std_recall,mean_f1,std_f1,mean_roc_auc,std_roc_auc
+tree,0,"{
+  ""ccp_alpha"": 0.0,
+  ""max_depth"": 6,
+  ""min_samples_leaf"": 5
+}",unweighted,full,c146484c4aedb6eb575f0cc88873da0e95ae44d1d35d9a6c82010c8215c7d1a6,1.0796006661839783,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6775470472058028,0.029575118543633604,0.8923365022119094,0.004688746580539594,0.6789842409567022,0.02657226084350271,0.580634308368156,0.04002670106996215,0.6248351096927179,0.020085535264976282,0.913185569215982,0.008700865527227675
+tree,0,"{
+  ""ccp_alpha"": 0.0,
+  ""max_depth"": 6,
+  ""min_samples_leaf"": 5
+}",unweighted,without_PageValues,cec4e8e1e7757006f132c35427af517835b84f2c1ed7ac01da2fd60f30b5ed9f,1.0276953750289977,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.32332118610813637,0.02186683545796995,0.8404294692342568,0.005200834079933158,0.44448745607034545,0.05660140435435832,0.13239258544948035,0.03841500933097995,0.20253752349715928,0.04975252759371617,0.7420088751675398,0.012965265601374709
+tree,0,"{
+  ""ccp_alpha"": 0.0,
+  ""max_depth"": 6,
+  ""min_samples_leaf"": 5
+}",balanced,full,e133fb27d324dc28304d522a9d27f055708dc159bd78ed520781d68c1ec27781,1.0856001251377165,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6892697074915128,0.018177132899817077,0.8534067929214786,0.016583514421813838,0.5180002295404472,0.033617443100711915,0.8381335047680274,0.0076815354973677145,0.6397195640922028,0.0251861015170237,0.9160966320480355,0.0031128461170904704
+tree,0,"{
+  ""ccp_alpha"": 0.0,
+  ""max_depth"": 6,
+  ""min_samples_leaf"": 5
+}",balanced,without_PageValues,aac1b24b76b96c8357ad32bd7ca1306ab06578ec37f2d0fa6db9d3a2e492be55,1.034093998838216,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.3156304605392458,0.021266202015909876,0.6219578919880867,0.03643264627445774,0.2558145811731366,0.016281768715070623,0.7496432015429123,0.047307270557536245,0.3808579843745739,0.01722495016635136,0.741957484110503,0.012119829976653992
+tree,1,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": null,
+  ""min_samples_leaf"": 1
+}",unweighted,full,e3cc3ee68d4f1a59c0066977adf9b4dd3bcb015fcc7e8d1639b6acd16dc90176,1.1669609181117266,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6556857099150121,0.01700704631678368,0.8944656514055367,0.005797201850773495,0.711516085730213,0.05699303576368668,0.5557977070609665,0.11283847709844477,0.6147380648609537,0.056630586595784536,0.9041366487206595,0.007563755680270058
+tree,1,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": null,
+  ""min_samples_leaf"": 1
+}",unweighted,without_PageValues,8f400415a85cb0dac54b39a2cc3fa2222101695f6e976d5cde209064fdcae3b7,1.161572040989995,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.3040589340252609,0.01456333082403954,0.8440797109867594,0.0019267560719614639,0.4407843137254902,0.12527670258546958,0.05048537447765992,0.046177252589061905,0.08654487722887472,0.0713703364355706,0.7288782688298372,0.009723399388008595
+tree,1,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": null,
+  ""min_samples_leaf"": 1
+}",balanced,full,c9e2c7323f6ecfc71ab01ad09ce1c4e3b6efe2120cbe44835913d45d86a6e04a,1.1874417928047478,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6537855999995161,0.008360737338445851,0.8437767364491631,0.01308268193042535,0.49819093356212496,0.023673562731064333,0.8584485160184292,0.014422867015097427,0.6301266960346016,0.018259656097046106,0.9176578421414755,0.006520505081081818
+tree,1,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": null,
+  ""min_samples_leaf"": 1
+}",balanced,without_PageValues,5cd0a9929f871608fc8bd31366d770958203048a06729cc6037fbb2e05b93474,1.1712407909799367,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.3098102976070728,0.015223597914411111,0.6080697941479755,0.013894284360917828,0.2543541887619768,0.006546647957220043,0.7929111753991214,0.01509621412916074,0.3850866630860941,0.0073064762102074896,0.7444591085297969,0.00967673691321633
+tree,2,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": 3,
+  ""min_samples_leaf"": 1
+}",unweighted,full,e282cfab3416d0294a911000cf68b000bf0f3e505fb402b2e48306ea6ef14986,1.0378460411448032,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6381130433503882,0.01607473335389464,0.8899034532106356,0.0060167889571019284,0.6923917484795075,0.030321949166416482,0.5269131040394299,0.09106848996672834,0.5932813287579418,0.05439616666184381,0.9022013653828808,0.007802637703290704
+tree,2,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": 3,
+  ""min_samples_leaf"": 1
+}",unweighted,without_PageValues,ca18f586c83fa514fa206cc96c985d290b0155579d6b8f11c9d92ba3370412fc,0.9926325839478523,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.27650691651291226,0.013480390508912823,0.8452960298718295,0.00022053045370856007,0.0,0.0,0.0,0.0,0.0,0.0,0.7163261608747697,0.010734412152371453
+tree,2,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": 3,
+  ""min_samples_leaf"": 1
+}",balanced,full,eef653e4cb754b561e89e31bb4d5ca618be29426c7a5a9aed4673872c546bb0a,1.0504602491855621,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6413737448867777,0.008388048750549704,0.8306967077863531,0.01746462613551526,0.4762220639497011,0.0297181532673343,0.8702432229722492,0.02222750453553017,0.6147791570639292,0.02010539571217619,0.9143128355382462,0.0068258186382803045
+tree,2,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": 3,
+  ""min_samples_leaf"": 1
+}",balanced,without_PageValues,d2ddb1c82a2bd80e726b9cecf598dd5763a2179ab16493e68f8b2277e4006994,0.9928192079532892,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.2690638915882876,0.010377407898312938,0.5964104662435784,0.03148167631602511,0.24391010762782656,0.011079441848778663,0.7620786456659167,0.04830434091003599,0.3690533818683538,0.010408537615828654,0.7190421547283243,0.009976218730415012
+tree,3,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": 10,
+  ""min_samples_leaf"": 1
+}",unweighted,full,740455a3ee058a70135e5aa9aa7336f690e8bac3dc3ed4ab2d06dc0efd7db039,1.1443907499779016,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6556857099150121,0.01700704631678368,0.8944656514055367,0.005797201850773495,0.711516085730213,0.05699303576368668,0.5557977070609665,0.11283847709844477,0.6147380648609537,0.056630586595784536,0.9041366487206595,0.007563755680270058
+tree,3,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": 10,
+  ""min_samples_leaf"": 1
+}",unweighted,without_PageValues,f2badc03cbe52bc4cd7fe0aba2369e56b13ad31a2a64b722f1d375f9d4ec3156,1.099700248800218,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.3040589340252609,0.01456333082403954,0.8440797109867594,0.0019267560719614639,0.4407843137254902,0.12527670258546958,0.05048537447765992,0.046177252589061905,0.08654487722887472,0.0713703364355706,0.7288782688298372,0.009723399388008595
+tree,3,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": 10,
+  ""min_samples_leaf"": 1
+}",balanced,full,cb0197abbf24f9ed8f295a4d467c17f7ee75764302d27a543e615775a5cb6d8b,1.137305417098105,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6537802950171255,0.00835892212777923,0.8437767364491631,0.01308268193042535,0.49819093356212496,0.023673562731064333,0.8584485160184292,0.014422867015097427,0.6301266960346016,0.018259656097046106,0.9176570558852347,0.006519827328687587
+tree,3,"{
+  ""ccp_alpha"": 0.001,
+  ""max_depth"": 10,
+  ""min_samples_leaf"": 1
+}",balanced,without_PageValues,5642f42832bf79883e985e9c9af400e5b79b758949666cb4636193c5ec6af8a6,1.0922683752141893,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.310413295928161,0.015162917229577745,0.6093875843152333,0.013353201530517299,0.2551387242147247,0.006509071740275173,0.7935647701703632,0.016084219079324114,0.3860674530188034,0.00752835997007709,0.7451392155818158,0.010000936786081537
+svc,0,"{
+  ""C"": 1.0,
+  ""gamma"": ""scale""
+}",unweighted,full,39f78c0a4d5869ca5664bc63d2c329634d02c74b9cc62397638f9a0680146edf,3.6244048746302724,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  [
+    5728
+  ],
+  [
+    5967
+  ],
+  [
+    5813
+  ],
+  [
+    6009
+  ],
+  [
+    5753
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6823725386991173,0.01609539239011882,0.8931470901799032,0.005641697271057306,0.7395752867743293,0.027393336840464976,0.4777177756348442,0.03643003920269937,0.5798795941962418,0.03049786456482551,0.8821588716535151,0.00646029767922718
+svc,0,"{
+  ""C"": 1.0,
+  ""gamma"": ""scale""
+}",unweighted,without_PageValues,95461f61c7e9d557ce2ab80351fc6deb6c6e29e5f15421dc966ba4ef8b09b495,5.321310874773189,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  [
+    16335
+  ],
+  [
+    17014
+  ],
+  [
+    16158
+  ],
+  [
+    15379
+  ],
+  [
+    17019
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.2916894519754134,0.010785821196241536,0.8451946099935335,0.00030043716793386356,0.0,0.0,0.0,0.0,0.0,0.0,0.6884577958896287,0.012500598111672744
+svc,0,"{
+  ""C"": 1.0,
+  ""gamma"": ""scale""
+}",balanced,full,3350fc3f8742a7e4887ed39da9d5de6cfbb21372f04bde73b39c2511f16ddc8e,5.0549909570254385,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  [
+    6424
+  ],
+  [
+    6063
+  ],
+  [
+    6523
+  ],
+  [
+    6510
+  ],
+  [
+    6763
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6523682784856855,0.01827111665655223,0.8691196775125452,0.006650276198779964,0.5565901552894514,0.017284815096355814,0.7627965284474447,0.016120941242314737,0.643392688427864,0.012660169748582297,0.9049150638665988,0.0036927950067130936
+svc,0,"{
+  ""C"": 1.0,
+  ""gamma"": ""scale""
+}",balanced,without_PageValues,ab50867834b3856965dd0a8ee4c528d94b338561d3c74b05b945722196d1d0c2,7.10546666639857,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  [
+    7908
+  ],
+  [
+    7793
+  ],
+  [
+    7834
+  ],
+  [
+    7809
+  ],
+  [
+    7752
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.325673862512126,0.011083368744935308,0.6636259379925136,0.00985729620984679,0.2705753817684503,0.005873583755918384,0.6920132861887925,0.024509154123940287,0.38893792636768904,0.007420130204830815,0.7462971530810332,0.01273811827649206
+svc,1,"{
+  ""C"": 10.0,
+  ""gamma"": 0.01
+}",unweighted,full,4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87,3.6640188759192824,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  [
+    12834
+  ],
+  [
+    13132
+  ],
+  [
+    12603
+  ],
+  [
+    12798
+  ],
+  [
+    13892
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6879365328196798,0.015718390753114125,0.8937556094496802,0.005604384150927566,0.7360609562442024,0.028053937519993955,0.48886531661845056,0.03435192397773436,0.5869698650393118,0.028401077837864955,0.8826345135501736,0.009044181558853814
+svc,1,"{
+  ""C"": 10.0,
+  ""gamma"": 0.01
+}",unweighted,without_PageValues,cb401e75fc6665d8ffb0c5770ffcf6ae9e2cb174a1d2b2b1d02b02cba78bac58,6.838319667847827,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  [
+    66231
+  ],
+  [
+    69213
+  ],
+  [
+    66550
+  ],
+  [
+    69379
+  ],
+  [
+    63965
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.29088768027577966,0.018851687837614057,0.8446876648137277,0.0007040965759729095,0.13999999999999999,0.21908902300206642,0.0013114754098360656,0.0017958116639513644,0.0025932541767363666,0.003551029482051158,0.6870383616447151,0.011873192186866856
+svc,1,"{
+  ""C"": 10.0,
+  ""gamma"": 0.01
+}",balanced,full,fcfd1a7bb87a24565bb268a8113599b85438260de3ad5af9bea19ba0495da397,5.223538625519723,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  [
+    11512
+  ],
+  [
+    11329
+  ],
+  [
+    11490
+  ],
+  [
+    11992
+  ],
+  [
+    12174
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6786727492246657,0.020130588520925485,0.8720599801169747,0.005214365671125576,0.5634968639447836,0.014033451785554716,0.7713039751419694,0.014414929638527198,0.6510708077115834,0.009391255460583985,0.9096240706857021,0.00326298197631197
+svc,1,"{
+  ""C"": 10.0,
+  ""gamma"": 0.01
+}",balanced,without_PageValues,f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4,7.34902216703631,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  [
+    11599
+  ],
+  [
+    12522
+  ],
+  [
+    12557
+  ],
+  [
+    13174
+  ],
+  [
+    12234
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.33288677542952494,0.01302371430292267,0.6500415857483739,0.012382498038085972,0.2686546475225956,0.007916778659191827,0.7319961427193828,0.023302093679498335,0.39295899057453526,0.009716536746187573,0.7532590536669288,0.01013513609777519
+svc,2,"{
+  ""C"": 100.0,
+  ""gamma"": ""scale""
+}",unweighted,full,781af1067517461e5596568686acbb21d2941d633e4b8c6f5fb46635c409aa10,6.350803916808218,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  [
+    61321
+  ],
+  [
+    62942
+  ],
+  [
+    62047
+  ],
+  [
+    62541
+  ],
+  [
+    63904
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6005144006212725,0.024081067569854113,0.87013428752664,0.0038308356013643887,0.5917666895624069,0.010246425012364823,0.5164041572913318,0.03586656780146575,0.5511560904095935,0.023754779865402476,0.8550035285511157,0.010819087210134904
+svc,2,"{
+  ""C"": 100.0,
+  ""gamma"": ""scale""
+}",unweighted,without_PageValues,7fea2622a3fb19bc344037aa0ca076d9e6921e1a8a3762820bbf3619680bfa44,10.338771041249856,0,0,0,SUCCESS,4,"[
+  ""solver_stopping_criterion_met""
+]","[
+  [
+    114806
+  ],
+  [
+    110345
+  ],
+  [
+    114050
+  ],
+  [
+    110331
+  ],
+  [
+    108894
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.268774311583776,0.018923609379022602,0.8019068787659777,0.009741846502860009,0.3104067020543782,0.038154719899271695,0.22872174006214507,0.027545876220542564,0.2632246615714855,0.031394611640400485,0.6795216809691395,0.01330964003729989
+svc,2,"{
+  ""C"": 100.0,
+  ""gamma"": ""scale""
+}",balanced,full,5ceaffae8ba6b7ee0ae2653b49173d1bac4cf5a6430d028aca6bfa764602690d,6.3328348328359425,0,0,0,SUCCESS,4,"[
+  ""solver_stopping_criterion_met""
+]","[
+  [
+    61403
+  ],
+  [
+    64782
+  ],
+  [
+    66209
+  ],
+  [
+    61904
+  ],
+  [
+    69584
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.5875010194643518,0.021096621843306997,0.8594881303273709,0.006124951846274929,0.5444376923506405,0.01992492307991313,0.5714261223615129,0.02875281449702814,0.5570769747002899,0.015335281189544572,0.8554112910470038,0.009927990608570697
+svc,2,"{
+  ""C"": 100.0,
+  ""gamma"": ""scale""
+}",balanced,without_PageValues,d82b6a52fbcfd07c2c6f5ace3339ee068048f11e7b6c123a867815b2c01a00b4,10.718324874993414,0,0,0,SUCCESS,4,"[
+  ""solver_stopping_criterion_met""
+]","[
+  [
+    111715
+  ],
+  [
+    105747
+  ],
+  [
+    109366
+  ],
+  [
+    109440
+  ],
+  [
+    115654
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.2675317263627758,0.020614135484994512,0.7516228208605218,0.010063151553025272,0.27409548403511363,0.017746814149640817,0.36631951141112185,0.019773350210800057,0.3134511822377931,0.017577502188359146,0.6861581139853837,0.014613054314778641
+svc,3,"{
+  ""C"": 0.1,
+  ""gamma"": ""scale""
+}",unweighted,full,68947c0bc5dd63f72c30ed9341e5312b8c0a845665a9a8f7b3447a333507a529,3.3960890409071,0,0,0,SUCCESS,4,"[
+  ""solver_stopping_criterion_met""
+]","[
+  [
+    2741
+  ],
+  [
+    2873
+  ],
+  [
+    2728
+  ],
+  [
+    2771
+  ],
+  [
+    2848
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.663089343639518,0.025214163805473234,0.8850367897652796,0.0023434273437517887,0.763232969955659,0.02587457267583285,0.3735433408336012,0.020712806988841453,0.5010613032410772,0.016901271004054145,0.8817409767111742,0.009064406005387361
+svc,3,"{
+  ""C"": 0.1,
+  ""gamma"": ""scale""
+}",unweighted,without_PageValues,8a447f23a6b82024203bc7820b397f072f86ae6a7d0caf270068adb72d5fce95,4.8229483750183135,0,0,0,SUCCESS,4,"[
+  ""solver_stopping_criterion_met""
+]","[
+  [
+    7772
+  ],
+  [
+    7710
+  ],
+  [
+    7974
+  ],
+  [
+    7591
+  ],
+  [
+    8447
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.2913476009579229,0.01089067152176114,0.8452960298718295,0.00022053045370856007,0.0,0.0,0.0,0.0,0.0,0.0,0.6876665640164693,0.013129623482717484
+svc,3,"{
+  ""C"": 0.1,
+  ""gamma"": ""scale""
+}",balanced,full,b516e52806db8b92e2d6a1c8e5ddf0f122ebc5ccda0ba079de936abee3a842ac,5.721659834031016,0,0,0,SUCCESS,4,"[
+  ""solver_stopping_criterion_met""
+]","[
+  [
+    4997
+  ],
+  [
+    4986
+  ],
+  [
+    4950
+  ],
+  [
+    4960
+  ],
+  [
+    4979
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6325531528844721,0.023684006678277924,0.8472220308855143,0.00808700608319246,0.5045444812681096,0.0175565310444375,0.7726047358834245,0.018096885215091753,0.6102380824998608,0.013908960307617606,0.8982227549874239,0.005263018972237827
+svc,3,"{
+  ""C"": 0.1,
+  ""gamma"": ""scale""
+}",balanced,without_PageValues,68e4ecba825194b07ca7ce2b2b506a4d33c13d121efaa2b02c00becbc1cf8181,7.286770041799173,0,0,0,SUCCESS,4,"[
+  ""solver_stopping_criterion_met""
+]","[
+  [
+    6512
+  ],
+  [
+    6494
+  ],
+  [
+    6486
+  ],
+  [
+    6478
+  ],
+  [
+    6483
+  ]
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.3239991595649744,0.015423359177849405,0.59722403563729,0.014330994855127684,0.24865062545711228,0.007038577542370775,0.7922554376942033,0.01948516341745815,0.37843496616333905,0.00863850870016065,0.7435746607202752,0.00711670188905006
+mlp,0,"{
+  ""alpha"": 0.001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.001
+}",unweighted,full,ed730b4f33aef14f0c3af0b760371a89f11e1c1adb126dc6ca2c14b87d411c45,34.19981583300978,0,5,0,BUDGET_CAPPED,9,"[
+  ""max_iter_reached""
+]","[
+  1000,
+  1000,
+  1000,
+  1000,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 2,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6038130422608696,0.027931229667685943,0.8743921232788692,0.004651595879029158,0.6044999629829528,0.018294579527192815,0.5452266152362585,0.02529498342483162,0.57305570520434,0.01762712457719151,0.8731953901938188,0.011686158998873035
+mlp,0,"{
+  ""alpha"": 0.001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.001
+}",unweighted,without_PageValues,c1e8af2954991d5ddd6c2d0ec672ef8d4e4af6d770cb4c0610ccc08b30f88ab9,32.84558054222725,3,2,0,BUDGET_CAPPED,6,"[
+  ""max_iter_reached"",
+  ""training_loss_criterion""
+]","[
+  1000,
+  884,
+  859,
+  992,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.27137356750540653,0.0142400501295467,0.8019050282258771,0.009542751292093221,0.3079546582858247,0.027682966646063546,0.22348869602485805,0.029488652124810246,0.2582137824786904,0.025909347037680032,0.6906938398967263,0.017376217817039626
+mlp,0,"{
+  ""alpha"": 0.001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.001
+}",balanced,full,9f2480305f784c3f657f89449d2871bfcf0a57a611a69f881ffc53d5864546f9,35.76671783346683,1,4,0,BUDGET_CAPPED,8,"[
+  ""max_iter_reached"",
+  ""training_loss_criterion""
+]","[
+  1000,
+  1000,
+  877,
+  1000,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6274679108177581,0.01305892100820746,0.8576643716542491,0.0038435435324256535,0.5319272006781006,0.008866101360232838,0.6631951141112182,0.025949630585849183,0.5902894027462646,0.01565212954528131,0.8790681714360943,0.009085734665416208
+mlp,0,"{
+  ""alpha"": 0.001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.001
+}",balanced,without_PageValues,453ec4345a66631a2543cfa18c9be268784a66f375f8dc2316a3a773119dd289,37.419799748575315,2,3,0,BUDGET_CAPPED,7,"[
+  ""max_iter_reached"",
+  ""training_loss_criterion""
+]","[
+  1000,
+  1000,
+  846,
+  959,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.2765176213586513,0.016648147112294995,0.727088925648383,0.01979881002626927,0.27676315061778867,0.02047700920020359,0.46988535304832324,0.03298016839237911,0.34779694260847926,0.01968333491962468,0.7004081866471751,0.014992591526209569
+mlp,1,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.0003
+}",unweighted,full,380b8ceeab0d6d68622c33a1b1d7d3daed21649bbcb7f9455d6f92521e9a952c,36.361360498005524,0,5,0,BUDGET_CAPPED,9,"[
+  ""max_iter_reached""
+]","[
+  1000,
+  1000,
+  1000,
+  1000,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 2,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6540248140287553,0.019830496960099794,0.886963150606206,0.004007390123201234,0.6528607636331796,0.011405469812196707,0.5747112396871317,0.027828776902101865,0.611119826890549,0.019597913323284612,0.896089793398098,0.008185961777160716
+mlp,1,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.0003
+}",unweighted,without_PageValues,688d4938621de35f102906982473f44a2b210794c2b8ccc7b6ff103cd7437763,34.327946335310116,0,5,0,BUDGET_CAPPED,9,"[
+  ""max_iter_reached""
+]","[
+  1000,
+  1000,
+  1000,
+  1000,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 2,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.2950773665070222,0.006338296901737309,0.8200523497232929,0.0066693452915131506,0.34980121380628504,0.01636143265799763,0.18677595628415303,0.0289576242036917,0.2419765698311136,0.02215606142284828,0.7137988494330114,0.010497522347886283
+mlp,1,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.0003
+}",balanced,full,450d9775a9071a98e13ae241406f2031b355561136d30ff445823f864d630da8,35.72988420748152,0,5,0,BUDGET_CAPPED,9,"[
+  ""max_iter_reached""
+]","[
+  1000,
+  1000,
+  1000,
+  1000,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 2,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6523381598977609,0.012241813556829332,0.8544209403005482,0.007654673121311254,0.5217432156513943,0.01783789455325175,0.7293689060323584,0.024870547951869153,0.6079565619144881,0.012594471884802746,0.8945352627510477,0.008055546479969377
+mlp,1,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.0003
+}",balanced,without_PageValues,4212f1a39e300271016f5349f7a1feeff4291845aaf92687f01fa29072be009c,37.34414870874025,0,5,0,BUDGET_CAPPED,9,"[
+  ""max_iter_reached""
+]","[
+  1000,
+  1000,
+  1000,
+  1000,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 2,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.30208472461439034,0.015014129074345363,0.7181660839178814,0.014900536778103818,0.28170330636311647,0.020843785725312765,0.5295274831243973,0.04274704094522793,0.36758482460502917,0.026716266247060715,0.7174871856900343,0.01317373414256974
+mlp,2,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.001
+}",unweighted,full,5e8957fed1195ece7503e2a10db4e726ce99ce68080c514fe781527c048a70ac,35.61497133318335,0,5,0,BUDGET_CAPPED,9,"[
+  ""max_iter_reached""
+]","[
+  1000,
+  1000,
+  1000,
+  1000,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 2,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6059626501756303,0.03918560404684418,0.8718581170343244,0.005428127776262174,0.5918947881699188,0.018196018904287705,0.5537576342012215,0.03811636346721312,0.5716898798822576,0.02409197751667056,0.8728501097520702,0.014340553520150992
+mlp,2,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.001
+}",unweighted,without_PageValues,6c8b14f0fb7b58a23dacfb9ad0a0073eef8b73e8f733cd7580182742aa24a85e,36.3494959580712,0,5,0,BUDGET_CAPPED,9,"[
+  ""max_iter_reached""
+]","[
+  1000,
+  1000,
+  1000,
+  1000,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 2,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.26870541270361253,0.008319104037907284,0.8023121470480288,0.011363588928152235,0.314374144366409,0.02024832497848094,0.2313511196828458,0.028299717136002628,0.2651768646469358,0.017566713542751734,0.6933893358506887,0.010317380881875355
+mlp,2,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.001
+}",balanced,full,af4decccca72796696e080808e97281f0b69e3ab876d3c1042628824fe910a23,38.11310191685334,0,5,0,BUDGET_CAPPED,9,"[
+  ""max_iter_reached""
+]","[
+  1000,
+  1000,
+  1000,
+  1000,
+  1000
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 2,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 4,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.615461038878893,0.01395206889476525,0.8585763280966475,0.003080407117125276,0.5351037654896863,0.008016949135600037,0.6546726668809602,0.020350153336287286,0.5887818363819398,0.011097767186469187,0.8803275425751241,0.00877828213129543
+mlp,2,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32
+  ],
+  ""learning_rate_init"": 0.001
+}",balanced,without_PageValues,94c4a982addb3b4e4c3275b85c27c46e9f62aee92059718c67c895663f420185,36.97125845775008,2,3,0,BUDGET_CAPPED,7,"[
+  ""max_iter_reached"",
+  ""training_loss_criterion""
+]","[
+  1000,
+  1000,
+  792,
+  1000,
+  927
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 0,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 1,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 3,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.2681020314862118,0.006676201411301866,0.7253649419290236,0.012530826575736752,0.268451625523256,0.01679854904316972,0.4489253187613843,0.03651438285036573,0.3357322152493675,0.02121378708380767,0.6922569989053557,0.010824139401250042
+mlp,3,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32,
+    16
+  ],
+  ""learning_rate_init"": 0.001
+}",unweighted,full,5c586ef4e60fe8592c1bb38e23511c6b76b20f36eb07154e768dfbbec5214164,36.55842662486248,5,0,0,CONVERGED,4,"[
+  ""training_loss_criterion""
+]","[
+  714,
+  714,
+  759,
+  835,
+  820
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.556583172666202,0.02111783419824583,0.8597932638284179,0.006128232095251148,0.5437339827947254,0.018784289799594966,0.5812536162005786,0.040102595954752004,0.5614973451835084,0.026281487772451706,0.8629869850014975,0.012179834460613836
+mlp,3,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32,
+    16
+  ],
+  ""learning_rate_init"": 0.001
+}",unweighted,without_PageValues,50974e35c0469214602df0bacbe5022aabd639f905dd51e7fa9c021c78cfc862,39.611909875879064,5,0,0,CONVERGED,4,"[
+  ""training_loss_criterion""
+]","[
+  930,
+  883,
+  974,
+  940,
+  778
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.24908491717562206,0.011359290369323165,0.7792992929908739,0.011984081160793886,0.27992242910853726,0.024169106637029678,0.2693517625629487,0.026698424875601066,0.2739953063338737,0.022133910658690352,0.674248191411231,0.012890801545044859
+mlp,3,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32,
+    16
+  ],
+  ""learning_rate_init"": 0.001
+}",balanced,full,a81a90ef42060ae97890396a4926044fa3bcb204761f24bdb380318d85f675ac,34.239316790830344,5,0,0,CONVERGED,4,"[
+  ""training_loss_criterion""
+]","[
+  795,
+  744,
+  734,
+  747,
+  787
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.5156290621368951,0.03287378619270923,0.8517838178492818,0.006206718892361936,0.5186502942000433,0.019014375285064188,0.6101125040180007,0.037300424893345854,0.5599439037083811,0.015321142482390682,0.8640618444695697,0.007002332336111349
+mlp,3,"{
+  ""alpha"": 0.0001,
+  ""hidden_layer_sizes"": [
+    32,
+    16
+  ],
+  ""learning_rate_init"": 0.001
+}",balanced,without_PageValues,29dc511b73d0058c0a50d03c5e0679320999653c72fd19c011b2af07eddc81ff,38.771200416609645,4,1,0,BUDGET_CAPPED,5,"[
+  ""max_iter_reached"",
+  ""training_loss_criterion""
+]","[
+  793,
+  970,
+  1000,
+  601,
+  913
+]","[
+  {
+    ""category"": ""ConvergenceWarning"",
+    ""fold"": 2,
+    ""message"": ""Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet.""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.25476365005332924,0.00978761271068606,0.7514211119895465,0.01893534016780457,0.278233478948044,0.019616379388360465,0.3768241722918676,0.03812865741973553,0.31911807765416345,0.01762311996625086,0.6943998840283837,0.011036184253804478
+forest,0,"{
+  ""max_depth"": null,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 3
+}",unweighted,full,406376d05fa7442621d0c816ee90af620fa617995ac9e9552607e5ee9bbf1495,4.955239124130458,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.7410007596595316,0.017403733312515716,0.900547811273696,0.004128722118306487,0.787861295778584,0.037125230892216456,0.49084110146790955,0.018057380110352683,0.6042600009489613,0.013091164446053986,0.9254918490550841,0.0022303891707718903
+forest,0,"{
+  ""max_depth"": null,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 3
+}",unweighted,without_PageValues,9af6bf82948aa5c232f1fc371e60aca12c33e4ae8d1707ef650bc3f13d4dbefb,5.1443572929129004,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.37916308468570425,0.02808130458231157,0.8478304473475078,0.0020753146234231894,0.599351332398317,0.0868548782726261,0.05177756348441016,0.00787896711809111,0.09516153543873791,0.013727872867325899,0.7757315109525263,0.012707601638675991
+forest,0,"{
+  ""max_depth"": null,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 3
+}",balanced,full,7b923b1d0197a91032f42c7b140125cc91a37af6e5d4ffdbc10002da81e683d5,5.231566290836781,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.7264042692349368,0.017142559760856678,0.8750002313175127,0.004700830083595475,0.567518642383636,0.01347519437322976,0.8125725918782815,0.023884908425965537,0.6679500320090069,0.005357424842852832,0.9280450363379797,0.0025199284290616194
+forest,0,"{
+  ""max_depth"": null,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 3
+}",balanced,without_PageValues,ecc38b02cf8fbeeb922298bd65af3d7d2a226afd8932359368efaca7bdce1b5d,5.383936709957197,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.3727700102156176,0.0259459689478599,0.7615574967949674,0.006696424196488132,0.3341002995564827,0.01197609548967118,0.5452394728383156,0.03022854100366716,0.41420880145534067,0.016769141974662907,0.777760554745899,0.011633401431273989
+forest,1,"{
+  ""max_depth"": 8,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 1
+}",unweighted,full,a2049ea8f890db7651e284d2e129ed752b10bdce6ab94a43ffea4f65ca9f3996,3.8376168753020465,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.7393943946488728,0.013677381902255025,0.886050680124891,0.005075344073555371,0.8764838080626056,0.04000316484414324,0.30802742955105544,0.04100977588802149,0.4541578186197592,0.04315984870491283,0.9221214997014565,0.0016751372473053582
+forest,1,"{
+  ""max_depth"": 8,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 1
+}",unweighted,without_PageValues,d91a54c00881d7a70317bd7b6b58c2a422d2b1888e06ecc2f169af7ae6c3a4e5,3.7418352912645787,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.37254012048113294,0.022305191990068758,0.8454987154167469,0.00045274363895858073,0.4,0.5477225575051662,0.001962927247401693,0.0029241662934837214,0.003904592139886258,0.005812742896645316,0.7733169795003904,0.011449803458859232
+forest,1,"{
+  ""max_depth"": 8,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 1
+}",balanced,full,d71f7e13b54d98b9b7d797525473eabeb615995ae713afdd5542b9ed29689fc5,4.271250249817967,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6915178414588947,0.008227109097807859,0.8571575292822269,0.007482341518008725,0.5244187492973792,0.01622939081051712,0.8414100503589413,0.01111127746103359,0.6459046022930548,0.00945360655166697,0.9186372398877009,0.003166970780325398
+forest,1,"{
+  ""max_depth"": 8,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 1
+}",balanced,without_PageValues,09f1e9e93993e22d15b02cc66ae4261a9133dcb784ac29efafbc1cf787fe824c,4.162883209064603,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.36653448726814786,0.0213779529047134,0.6589623199193164,0.009458297033971804,0.2789574231066991,0.005625853706421071,0.7595092681881497,0.01963376662256525,0.4079798960831142,0.006835498790652336,0.7726810134713562,0.011041798066409541
+forest,2,"{
+  ""max_depth"": 8,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 3
+}",unweighted,full,da38e96ad6e230904365a6b8ef4896b71736ed99c914ecaccd7e2e9fc0094459,3.8159839988220483,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.7391010011786563,0.014583856812069917,0.8856447949961396,0.0038522812618109106,0.8730317626340962,0.0439499725556348,0.3067073824065145,0.030361487104968592,0.45280541133619784,0.03066816041082634,0.9217868854119071,0.0027911244828310333
+forest,2,"{
+  ""max_depth"": 8,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 3
+}",unweighted,without_PageValues,c12a7da29086eeaf37b7b5378cb7976a5e080c33436f5128439876b4458461a7,3.756935833254829,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.3725863008687108,0.020108947899382588,0.8453973983462341,3.505749181584462e-05,0.2,0.44721359549995804,0.0006535947712418301,0.0014614823382351567,0.0013029315960912053,0.0029134436188922343,0.7750248788895503,0.009967072537076625
+forest,2,"{
+  ""max_depth"": 8,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 3
+}",balanced,full,5469d28a0a3054036bed304273697c20f86d18e1f1434d9e02211a43be42f592,4.233546916861087,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.6947315547961835,0.011042651216716697,0.8587796818921566,0.006929412156560419,0.5277286791256143,0.015186855659242143,0.8440330011786135,0.013881202526276311,0.6491878365492965,0.008570149143631967,0.9200978568753941,0.0035309283679915778
+forest,2,"{
+  ""max_depth"": 8,
+  ""max_features"": ""sqrt"",
+  ""min_samples_leaf"": 3
+}",balanced,without_PageValues,52db14e75fdee575c4884e21ad47e89c33d14d5b386f07d3ab5df437c63f72d0,4.145571499364451,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.3704267121671133,0.019932156554618736,0.6526763436206228,0.008287505936337387,0.27504215421666184,0.005991168965691087,0.7608100289296047,0.0172337798586038,0.40398943207522253,0.007860364031202624,0.7728666401567257,0.010583415468707962
+forest,3,"{
+  ""max_depth"": 8,
+  ""max_features"": 0.5,
+  ""min_samples_leaf"": 10
+}",unweighted,full,21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4,9.758751165820286,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.7502556557343618,0.01569187443654765,0.9039948534423644,0.0033363027534484596,0.7354975348759133,0.028986435028428247,0.5956969891781849,0.03170636539284056,0.6572849909459818,0.012668974327391018,0.9325211035576751,0.0032940263223740648
+forest,3,"{
+  ""max_depth"": 8,
+  ""max_features"": 0.5,
+  ""min_samples_leaf"": 10
+}",unweighted,without_PageValues,f2e81747a5d10274af50880c36136e330098b9d88d092a062d95b578c4bb2930,9.768396873958409,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.37750168935007405,0.028004946919930985,0.8472223393088644,0.0031088345482511858,0.5465299813984025,0.07668529629530131,0.07143683702989392,0.013837641409525188,0.12621573588317808,0.023159275439941635,0.7762725595523637,0.012158973553142957
+forest,3,"{
+  ""max_depth"": 8,
+  ""max_features"": 0.5,
+  ""min_samples_leaf"": 10
+}",balanced,full,bc0d5f7425acf0c7c1ae16d9bdcac4584ffc2a11243e612db769bea641adb384,9.077051375992596,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.745728645602936,0.015700273994044413,0.8624287927590422,0.006053018463537014,0.5357855438160092,0.013717994139838345,0.8374820529304617,0.008583132890985319,0.6533407260258555,0.007852956813206354,0.9336395176535435,0.003799317685880572
+forest,3,"{
+  ""max_depth"": 8,
+  ""max_features"": 0.5,
+  ""min_samples_leaf"": 10
+}",balanced,without_PageValues,4c1f69da31232c05e6b514972db3507af51f7898ef25a59934ba43fd83f792a6,9.139473375165835,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.3720560731226913,0.02586971419094626,0.6884626535305735,0.012059726473192978,0.2931456413832575,0.011712427827859207,0.7175720561448623,0.028957328446314743,0.4161662018219824,0.01545175636533427,0.7763166236902401,0.012784504617351733
+dummy,0,{},unweighted,full,2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb,0.9827457508072257,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.15470397012817044,0.00022053045370852328,0.8452960298718295,0.00022053045370856007,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0
+dummy,0,{},unweighted,without_PageValues,c1400d383853c91df7cac43723220984bc12b9e1b66c60857f507b002e3d9621,0.9505702080205083,0,0,0,SUCCESS,4,"[
+  ""estimator_fit_completed""
+]","[
+  null,
+  null,
+  null,
+  null,
+  null
+]","[
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 3,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  },
+  {
+    ""category"": ""UserWarning"",
+    ""fold"": 4,
+    ""message"": ""Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}""
+  }
+]",0.15470397012817044,0.00022053045370852328,0.8452960298718295,0.00022053045370856007,0.0,0.0,0.0,0.0,0.0,0.0,0.5,0.0

@@ -1,0 +1,11 @@
+{
+  "record": {
+    "contract_sha256": "d745781b8a0ba67f14ca0970e8275cce6796aa63d019699db064ca295af3e9d1",
+    "evaluation_id": "d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb",
+    "model_count": 10,
+    "retries_authorized": false,
+    "started_utc": "2026-11-07T08:18:11.248827+00:00"
+  },
+  "schema_version": 1,
+  "sha256": "cd84417564407eb1f9aed80316efd03b875f8df353084d8b4eb2ef31c18d0457"
+}

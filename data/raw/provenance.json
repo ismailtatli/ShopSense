@@ -1,0 +1,101 @@
+{
+  "acquired_at_utc": "2026-11-05T15:13:18.451349+00:00",
+  "citation": "Sakar, C. & Kastro, Y. (2018). Online Shoppers Purchasing Intention Dataset. UCI.",
+  "dataset_id": 468,
+  "doi": "10.24432/C5F88Q",
+  "download_url": "https://archive.ics.uci.edu/static/public/468/data.csv",
+  "environment": {
+    "architecture": "arm64",
+    "packages": {
+      "build": "1.6.1",
+      "matplotlib": "3.11.2",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "pip": "25.2",
+      "pytest": "8.4.2",
+      "ruff": "0.17.3",
+      "setuptools": "80.10.2",
+      "shopsense": "0.1.0",
+      "ucimlrepo": "0.0.7",
+      "wheel": "0.48.0"
+    },
+    "platform": "darwin",
+    "python": "3.13.9"
+  },
+  "file": "online_shoppers_intention.csv",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "method": "ucimlrepo.fetch_ucirepo(id=468) + official CSV bytes",
+  "original_bytes": true,
+  "resolved_download_url": "https://archive.ics.uci.edu/static/public/468/data.csv",
+  "schema_version": 1,
+  "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "size_bytes": 1072063,
+  "source_url": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+  "transformations": [],
+  "uci_metadata": {
+    "abstract": "Of the 12,330 sessions in the dataset,\n84.5% (10,422) were negative class samples that did not\nend with shopping, and the rest (1908) were positive class\nsamples ending with shopping.",
+    "additional_info": {
+      "citation": null,
+      "funded_by": null,
+      "instances_represent": null,
+      "preprocessing_description": null,
+      "purpose": null,
+      "recommended_data_splits": null,
+      "sensitive_data": null,
+      "summary": "The dataset consists of feature vectors belonging to 12,330 sessions. \r\nThe dataset was formed so that each session\r\nwould belong to a different user in a 1-year period to avoid\r\nany tendency to a specific campaign, special day, user\r\nprofile, or period. ",
+      "variable_info": "The dataset consists of 10 numerical and 8 categorical attributes.\r\nThe 'Revenue' attribute can be used as the class label.\r\n\r\n\"Administrative\", \"Administrative Duration\", \"Informational\", \"Informational Duration\", \"Product Related\" and \"Product Related Duration\" represent the number of different types of pages visited by the visitor in that session and total time spent in each of these page categories. The values of these features are derived from the URL information of the pages visited by the user and updated in real time when a user takes an action, e.g. moving from one page to another. The \"Bounce Rate\", \"Exit Rate\" and \"Page Value\" features represent the metrics measured by \"Google Analytics\" for each page in the e-commerce site. The value of \"Bounce Rate\" feature for a web page refers to the percentage of visitors who enter the site from that page and then leave (\"bounce\") without triggering any other requests to the analytics server during that session. The value of \"Exit Rate\" feature for a specific web page is calculated as for all pageviews to the page, the percentage that were the last in the session. The \"Page Value\" feature represents the average value for a web page that a user visited before completing an e-commerce transaction. The \"Special Day\" feature indicates the closeness of the site visiting time to a specific special day (e.g. Mother\u2019s Day, Valentine's Day) in which the sessions are more likely to be finalized with transaction. The value of this attribute is determined by considering the dynamics of e-commerce such as the duration between the order date and delivery date. For example, for Valentina\u2019s day, this value takes a nonzero value between February 2 and February 12, zero before and after this date unless it is close to another special day, and its maximum value of 1 on February 8. The dataset also includes operating system, browser, region, traffic type, visitor type as returning or new visitor, a Boolean value indicating whether the date of the visit is weekend, and month of the year."
+    },
+    "area": "Business",
+    "characteristics": [
+      "Multivariate"
+    ],
+    "creators": [
+      "C. Sakar",
+      "Yomi Kastro"
+    ],
+    "data_url": "https://archive.ics.uci.edu/static/public/468/data.csv",
+    "dataset_doi": "10.24432/C5F88Q",
+    "demographics": [],
+    "feature_types": [
+      "Integer",
+      "Real"
+    ],
+    "has_missing_values": "no",
+    "index_col": null,
+    "intro_paper": {
+      "DOI": "10.1007/s00521-018-3523-0",
+      "ID": 367,
+      "URL": "https://www.semanticscholar.org/paper/747e098f85ca2d20afd6313b11242c0c427e6fb3",
+      "acl": null,
+      "arxiv": null,
+      "authors": "C. O. Sakar, S. Polat, Mete Katircioglu, Yomi Kastro",
+      "corpus": null,
+      "journal": null,
+      "mag": null,
+      "pmcid": null,
+      "pmid": null,
+      "sha": null,
+      "title": "Real-time prediction of online shoppers\u2019 purchasing intention using multilayer perceptron and LSTM recurrent neural networks",
+      "type": "NATIVE",
+      "venue": "Neural computing & applications (Print)",
+      "year": 2019
+    },
+    "last_updated": "Thu Jan 11 2024",
+    "missing_values_symbol": null,
+    "name": "Online Shoppers Purchasing Intention Dataset",
+    "num_features": 17,
+    "num_instances": 12330,
+    "repository_url": "https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset",
+    "resolved_download_url": "https://archive.ics.uci.edu/static/public/468/data.csv",
+    "target_col": [
+      "Revenue"
+    ],
+    "tasks": [
+      "Classification",
+      "Clustering"
+    ],
+    "uci_id": 468,
+    "year_of_dataset_creation": 2018
+  }
+}

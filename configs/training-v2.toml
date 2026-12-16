@@ -1,0 +1,13 @@
+schema_version = 1
+phase = "3B-R2"
+parent_config = "configs/training-v1.toml"
+parent_experiment = "c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28"
+output = "artifacts/training/v2"
+global_seconds = 10800
+svc_max_iter = 300000
+equivalence_fold = 0
+equivalence_atol = 0.0
+equivalence_rtol = 0.0
+reuse_tree = 80
+reuse_svc = 45
+

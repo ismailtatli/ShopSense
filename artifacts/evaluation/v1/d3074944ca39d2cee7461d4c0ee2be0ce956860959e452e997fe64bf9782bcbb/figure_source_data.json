@@ -1,0 +1,93 @@
+{
+  "evaluation_id": "d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb",
+  "figure_policy": {
+    "axes": {
+      "metrics": [
+        0,
+        1
+      ],
+      "pr": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "roc": [
+        0,
+        1,
+        0,
+        1
+      ]
+    },
+    "comparison": "all ten fixed-order models; annotated metric heatmap 0..1; primary outlined",
+    "comparison_order": "family then full/without_PageValues",
+    "confusion": "actual rows / predicted columns; [0,1]; integer counts; common scale 0..N",
+    "dpi": 300,
+    "font": "DejaVu Sans",
+    "formats": [
+      "png",
+      "pdf"
+    ],
+    "model_names": {
+      "dummy": "Dummy",
+      "forest": "Random Forest",
+      "mlp": "MLP",
+      "svc": "SVC",
+      "tree": "Decision Tree"
+    },
+    "model_order": [
+      "tree",
+      "svc",
+      "mlp",
+      "forest",
+      "dummy"
+    ],
+    "names": [
+      "roc_full",
+      "pr_full",
+      "roc_without_PageValues",
+      "pr_without_PageValues",
+      "confusion_full",
+      "model_comparison",
+      "pagevalues_sensitivity",
+      "cm_tree_full",
+      "cm_svc_full",
+      "cm_mlp_full",
+      "cm_forest_full",
+      "cm_dummy_full"
+    ],
+    "no_confidence_intervals": true,
+    "palette": {
+      "dummy": "#737373",
+      "forest": "#009E73",
+      "mlp": "#CC79A7",
+      "svc": "#D55E00",
+      "tree": "#0072B2"
+    },
+    "pdf_metadata_timestamp": "2000-01-01T00:00:00+00:00",
+    "pr_draw": "steps-post at observed cutoffs; AP labels, not trapezoidal PR area",
+    "roc_draw": "joined observed empirical points; no smoothing or synthetic points",
+    "sensitivity": "AP/F1/ROC-AUC; separately CV-selected pipelines; without minus full deltas",
+    "version": 1
+  },
+  "input_hashes": {
+    "confusion_matrices": "3c3def715f0658ad1dc7ba5790ab117fdf27a4d1862ac0c6d9db295081a00166",
+    "cv_holdout_comparison": "660945a9548dc8ae3e698aab024f2125d41ac4455f3f1146d97064f1a407e8b8",
+    "feature_set_comparison": "fd5f35ec702f1cd8ab5a98419853c421281beb57f647ec354ef87fbb4635b39c",
+    "metrics": "b900200c9066480decb0f0dda320109d3afde1c5460bb2038adc5e70b0427b84",
+    "pr_points": "c9277b8395506532678ab5ecdd8f2973c296ffcc87d56c4b72be95f3b1a4ab45",
+    "roc_points": "e2882fc94b1a0c50aa175a815a9963a2832e720611b2a3ea90370fd905d9550f"
+  },
+  "model_order": [
+    "e133fb27d324dc28304d522a9d27f055708dc159bd78ed520781d68c1ec27781",
+    "cec4e8e1e7757006f132c35427af517835b84f2c1ed7ac01da2fd60f30b5ed9f",
+    "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+    "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+    "380b8ceeab0d6d68622c33a1b1d7d3daed21649bbcb7f9455d6f92521e9a952c",
+    "4212f1a39e300271016f5349f7a1feeff4291845aaf92687f01fa29072be009c",
+    "21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4",
+    "9af6bf82948aa5c232f1fc371e60aca12c33e4ae8d1707ef650bc3f13d4dbefb",
+    "2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb",
+    "c1400d383853c91df7cac43723220984bc12b9e1b66c60857f507b002e3d9621"
+  ]
+}

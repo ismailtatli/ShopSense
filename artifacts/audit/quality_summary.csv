@@ -1,0 +1,19 @@
+feature,raw_dtype,logical_dtype,nulls,empty_strings,whitespace_only,missing_tokens,missing_total,malformed_numeric,nonfinite_numeric
+Administrative,string,Int64 (nonnegative page count),0,0,0,0,0,0,0
+Administrative_Duration,string,Float64 (nonnegative measurement),0,0,0,0,0,0,0
+Informational,string,Int64 (nonnegative page count),0,0,0,0,0,0,0
+Informational_Duration,string,Float64 (nonnegative measurement),0,0,0,0,0,0,0
+ProductRelated,string,Int64 (nonnegative page count),0,0,0,0,0,0,0
+ProductRelated_Duration,string,Float64 (nonnegative measurement),0,0,0,0,0,0,0
+BounceRates,string,Float64 (nonnegative measurement),0,0,0,0,0,0,0
+ExitRates,string,Float64 (nonnegative measurement),0,0,0,0,0,0,0
+PageValues,string,Float64 (nonnegative measurement),0,0,0,0,0,0,0
+SpecialDay,string,Float64 (nonnegative measurement),0,0,0,0,0,0,0
+Month,string,category (nominal),0,0,0,0,0,0,0
+OperatingSystems,string,category (nominal),0,0,0,0,0,0,0
+Browser,string,category (nominal),0,0,0,0,0,0,0
+Region,string,category (nominal),0,0,0,0,0,0,0
+TrafficType,string,category (nominal),0,0,0,0,0,0,0
+VisitorType,string,category (nominal),0,0,0,0,0,0,0
+Weekend,string,category (nominal),0,0,0,0,0,0,0
+Revenue,string,"Int8 (False=0, True=1)",0,0,0,0,0,0,0

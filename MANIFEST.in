@@ -1,0 +1,24 @@
+include .python-version
+include configs/experiment.toml
+include requirements/phase01.lock
+include requirements/phase02.lock
+include tests/conftest.py
+include tests/dashboard_actions.py
+recursive-include docs *.md
+include AGENTS.md
+recursive-include scripts *.py
+
+include configs/modeling-v1.toml
+include requirements/phase03.lock
+
+include configs/modeling-v2.toml
+include configs/training-v1.toml
+include configs/training-v2.toml
+include configs/evaluation-v1.toml
+include configs/dashboard-artifacts-v1.json
+include requirements/phase05.lock
+include .streamlit/config.toml
+recursive-include app *.py
+recursive-include app *.md
+include requirements/phase05-browser.lock
+include .streamlit/.gitignore

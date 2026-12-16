@@ -1,0 +1,10 @@
+{
+  "record": {
+    "phase": "refit",
+    "reserved_seconds": 300,
+    "started_utc": "2026-11-07T00:23:23.391714+00:00",
+    "task": "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87"
+  },
+  "schema_version": 1,
+  "sha256": "bf7df477aa8acdadaf2b668f1ea3dcef73bd7128c726b84b0f7f8b26895bf381"
+}

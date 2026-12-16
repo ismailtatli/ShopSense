@@ -1,0 +1,286 @@
+{
+  "checks": [
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "e3712fae19ba24ea4c726b0cd6a4cf132cc640adc51752947168baccc3afdf94",
+      "fitting_rows": 7891,
+      "fold": 0,
+      "kind": "scaled",
+      "learned_state_sha256": "c6c87ab6d6fc9ef7c8f18d875d1e7523dd234d3088c2285118853dc186580ae5",
+      "output_columns": 75,
+      "status": "PASS",
+      "validation_row_ids_sha256": "c14473b53693a090b218313d2b3ebefee455850593ce8d667c24eb9b762c0ac0",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "e3712fae19ba24ea4c726b0cd6a4cf132cc640adc51752947168baccc3afdf94",
+      "fitting_rows": 7891,
+      "fold": 0,
+      "kind": "tree",
+      "learned_state_sha256": "42e9e1b516bd342a40ed3ce7094ed3c338f9bf4835837a006beae4d079617da5",
+      "output_columns": 75,
+      "status": "PASS",
+      "validation_row_ids_sha256": "c14473b53693a090b218313d2b3ebefee455850593ce8d667c24eb9b762c0ac0",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "e3712fae19ba24ea4c726b0cd6a4cf132cc640adc51752947168baccc3afdf94",
+      "fitting_rows": 7891,
+      "fold": 0,
+      "kind": "scaled",
+      "learned_state_sha256": "8bcc49ae68bc827913d258576e0338117a6287bdc18728f6884393b5561321d5",
+      "output_columns": 74,
+      "status": "PASS",
+      "validation_row_ids_sha256": "c14473b53693a090b218313d2b3ebefee455850593ce8d667c24eb9b762c0ac0",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "e3712fae19ba24ea4c726b0cd6a4cf132cc640adc51752947168baccc3afdf94",
+      "fitting_rows": 7891,
+      "fold": 0,
+      "kind": "tree",
+      "learned_state_sha256": "dcc032be251d5f3fe171713ec93ff627dec33c5361c56d4c229627aa44b6288d",
+      "output_columns": 74,
+      "status": "PASS",
+      "validation_row_ids_sha256": "c14473b53693a090b218313d2b3ebefee455850593ce8d667c24eb9b762c0ac0",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "8bd23c4f93013c44a9ccc84d8e0d158e0950ec3780fbe3baa8869f7cf8792aad",
+      "fitting_rows": 7891,
+      "fold": 1,
+      "kind": "scaled",
+      "learned_state_sha256": "47ce3c162731c3626e897d9f07a1f89e9e86d3323a16d478c3060ce459cb4e48",
+      "output_columns": 75,
+      "status": "PASS",
+      "validation_row_ids_sha256": "957d498ed7ed27287fa4c04cc6fa3c9403c5c06c6851bc66e475b6596eb57904",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "8bd23c4f93013c44a9ccc84d8e0d158e0950ec3780fbe3baa8869f7cf8792aad",
+      "fitting_rows": 7891,
+      "fold": 1,
+      "kind": "tree",
+      "learned_state_sha256": "667ed8f6a8db813685026b24c159e49af5d9313f3c2f1b11207ed294e611e819",
+      "output_columns": 75,
+      "status": "PASS",
+      "validation_row_ids_sha256": "957d498ed7ed27287fa4c04cc6fa3c9403c5c06c6851bc66e475b6596eb57904",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "8bd23c4f93013c44a9ccc84d8e0d158e0950ec3780fbe3baa8869f7cf8792aad",
+      "fitting_rows": 7891,
+      "fold": 1,
+      "kind": "scaled",
+      "learned_state_sha256": "c718fd85764a2f52ff9c0c45966c396d79a1b9440fe12a29b650cb80426553f4",
+      "output_columns": 74,
+      "status": "PASS",
+      "validation_row_ids_sha256": "957d498ed7ed27287fa4c04cc6fa3c9403c5c06c6851bc66e475b6596eb57904",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "8bd23c4f93013c44a9ccc84d8e0d158e0950ec3780fbe3baa8869f7cf8792aad",
+      "fitting_rows": 7891,
+      "fold": 1,
+      "kind": "tree",
+      "learned_state_sha256": "7d7ec7a56633adbd86451c769f81a14c50892b41a86df0fadd1d15127f96f293",
+      "output_columns": 74,
+      "status": "PASS",
+      "validation_row_ids_sha256": "957d498ed7ed27287fa4c04cc6fa3c9403c5c06c6851bc66e475b6596eb57904",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "90b6550794e8b4f1391c5be43865343e49c0591c3f8ab4932f081d7f85d0cced",
+      "fitting_rows": 7891,
+      "fold": 2,
+      "kind": "scaled",
+      "learned_state_sha256": "7ac7869d74a3f489c8c48de42269d6b652573ea97e9e2424f4996ac75af1e1ce",
+      "output_columns": 75,
+      "status": "PASS",
+      "validation_row_ids_sha256": "f2fc51e8dcd87a8018d9445b7aa593c99b2da1c479a5c3958ef653ae6647fb1e",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "90b6550794e8b4f1391c5be43865343e49c0591c3f8ab4932f081d7f85d0cced",
+      "fitting_rows": 7891,
+      "fold": 2,
+      "kind": "tree",
+      "learned_state_sha256": "f6becf3d1b70dbb5ea13ea1c63ed36611b1d604254955ea4457b7bb1b4527514",
+      "output_columns": 75,
+      "status": "PASS",
+      "validation_row_ids_sha256": "f2fc51e8dcd87a8018d9445b7aa593c99b2da1c479a5c3958ef653ae6647fb1e",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "90b6550794e8b4f1391c5be43865343e49c0591c3f8ab4932f081d7f85d0cced",
+      "fitting_rows": 7891,
+      "fold": 2,
+      "kind": "scaled",
+      "learned_state_sha256": "a4c6129ce748326b7e6649d35ee5f2e966abd5a8f43cf31f26a376c6e9db23ca",
+      "output_columns": 74,
+      "status": "PASS",
+      "validation_row_ids_sha256": "f2fc51e8dcd87a8018d9445b7aa593c99b2da1c479a5c3958ef653ae6647fb1e",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "90b6550794e8b4f1391c5be43865343e49c0591c3f8ab4932f081d7f85d0cced",
+      "fitting_rows": 7891,
+      "fold": 2,
+      "kind": "tree",
+      "learned_state_sha256": "2f50f9205a393c43f6fcdc41a67a54514ecc4ed39a9202f6530f41d1635982e0",
+      "output_columns": 74,
+      "status": "PASS",
+      "validation_row_ids_sha256": "f2fc51e8dcd87a8018d9445b7aa593c99b2da1c479a5c3958ef653ae6647fb1e",
+      "validation_rows": 1973,
+      "warnings": []
+    },
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "3ea5dc79a11fdc7df170497095c5c35fc6d0eec19a88dd489b635b43bc6f386a",
+      "fitting_rows": 7891,
+      "fold": 3,
+      "kind": "scaled",
+      "learned_state_sha256": "44d86ddb3b3d37805852f258e79c6ff636fae567afe9e7a43c5b816771e3115c",
+      "output_columns": 73,
+      "status": "PASS",
+      "validation_row_ids_sha256": "ef22fa8d4d6cbf6881fdc5aaf3f06b74f4cba9b84dab247a03020edb4e59b81b",
+      "validation_rows": 1973,
+      "warnings": [
+        "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+      ]
+    },
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "3ea5dc79a11fdc7df170497095c5c35fc6d0eec19a88dd489b635b43bc6f386a",
+      "fitting_rows": 7891,
+      "fold": 3,
+      "kind": "tree",
+      "learned_state_sha256": "df7f2264d8a100b75f8abe8d7db7b2dc8551714239495e8ff72eed7737802ed5",
+      "output_columns": 73,
+      "status": "PASS",
+      "validation_row_ids_sha256": "ef22fa8d4d6cbf6881fdc5aaf3f06b74f4cba9b84dab247a03020edb4e59b81b",
+      "validation_rows": 1973,
+      "warnings": [
+        "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+      ]
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "3ea5dc79a11fdc7df170497095c5c35fc6d0eec19a88dd489b635b43bc6f386a",
+      "fitting_rows": 7891,
+      "fold": 3,
+      "kind": "scaled",
+      "learned_state_sha256": "2f5a3778fd9b7f0860fea9fb87c31e7d81d5a252735de003fc31150ff854f557",
+      "output_columns": 72,
+      "status": "PASS",
+      "validation_row_ids_sha256": "ef22fa8d4d6cbf6881fdc5aaf3f06b74f4cba9b84dab247a03020edb4e59b81b",
+      "validation_rows": 1973,
+      "warnings": [
+        "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+      ]
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "3ea5dc79a11fdc7df170497095c5c35fc6d0eec19a88dd489b635b43bc6f386a",
+      "fitting_rows": 7891,
+      "fold": 3,
+      "kind": "tree",
+      "learned_state_sha256": "0133d8aecc3d051ae5bb677b778bf159b57a138e0c16f33ff0d93fd032a075fe",
+      "output_columns": 72,
+      "status": "PASS",
+      "validation_row_ids_sha256": "ef22fa8d4d6cbf6881fdc5aaf3f06b74f4cba9b84dab247a03020edb4e59b81b",
+      "validation_rows": 1973,
+      "warnings": [
+        "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+      ]
+    },
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "76448294057468369d54e0960a211c6b5000ecb91a3802647a9ea308db9cbe3b",
+      "fitting_rows": 7892,
+      "fold": 4,
+      "kind": "scaled",
+      "learned_state_sha256": "3312b422d10232d0896a58db97b550e49dd360ecd77b8daa0a10323793bd65f7",
+      "output_columns": 74,
+      "status": "PASS",
+      "validation_row_ids_sha256": "d94ee41b30d738441d08a6bea586f5a252a8e80ed5ee6d7cf0d609581965b5f5",
+      "validation_rows": 1972,
+      "warnings": [
+        "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+      ]
+    },
+    {
+      "feature_set": "full",
+      "fitting_row_ids_sha256": "76448294057468369d54e0960a211c6b5000ecb91a3802647a9ea308db9cbe3b",
+      "fitting_rows": 7892,
+      "fold": 4,
+      "kind": "tree",
+      "learned_state_sha256": "478ef9b381fc335a2f0d8659dc07b6ddd1b5e8f8124a14efd861e895ee5c3b1d",
+      "output_columns": 74,
+      "status": "PASS",
+      "validation_row_ids_sha256": "d94ee41b30d738441d08a6bea586f5a252a8e80ed5ee6d7cf0d609581965b5f5",
+      "validation_rows": 1972,
+      "warnings": [
+        "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+      ]
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "76448294057468369d54e0960a211c6b5000ecb91a3802647a9ea308db9cbe3b",
+      "fitting_rows": 7892,
+      "fold": 4,
+      "kind": "scaled",
+      "learned_state_sha256": "fecd248dd6ff1305874be2f1d51d34a6243479430cc5958f5e0942374bf0fda2",
+      "output_columns": 73,
+      "status": "PASS",
+      "validation_row_ids_sha256": "d94ee41b30d738441d08a6bea586f5a252a8e80ed5ee6d7cf0d609581965b5f5",
+      "validation_rows": 1972,
+      "warnings": [
+        "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+      ]
+    },
+    {
+      "feature_set": "without_PageValues",
+      "fitting_row_ids_sha256": "76448294057468369d54e0960a211c6b5000ecb91a3802647a9ea308db9cbe3b",
+      "fitting_rows": 7892,
+      "fold": 4,
+      "kind": "tree",
+      "learned_state_sha256": "994332836a209e745513ed4ff8952c3ccc84c482645c5780d016846273bcc60b",
+      "output_columns": 73,
+      "status": "PASS",
+      "validation_row_ids_sha256": "d94ee41b30d738441d08a6bea586f5a252a8e80ed5ee6d7cf0d609581965b5f5",
+      "validation_rows": 1972,
+      "warnings": [
+        "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+      ]
+    }
+  ],
+  "configurations_checked": 20,
+  "holdout_fit_calls": 0,
+  "holdout_transform_calls": 0,
+  "split_id": "bb7f93e20224c704e5b7a2eaed0bf8b01803f0d95f29ca0b6439413318e6b82a",
+  "status": "PASS",
+  "training_fingerprint": "af8175b5d47c1c86fd80e5f4e86107081f7a0a1a24fbba38e4f080064d8328c6"
+}

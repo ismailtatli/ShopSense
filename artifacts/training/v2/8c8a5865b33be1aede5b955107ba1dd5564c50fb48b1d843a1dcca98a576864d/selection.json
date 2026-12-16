@@ -1,0 +1,708 @@
+{
+  "complete_cv_results": 330,
+  "development_estimates_only": true,
+  "experiment_id": "8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d",
+  "optimization_policy": {
+    "early_stopping": false,
+    "max_iter": 1000,
+    "name": "mlp_bounded_finite",
+    "random_state": 42,
+    "version": 1,
+    "warm_start": false
+  },
+  "schema_version": 2,
+  "selected": [
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "e133fb27d324dc28304d522a9d27f055708dc159bd78ed520781d68c1ec27781",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "tree",
+      "feature_set": "full",
+      "fit_seconds": 1.0856001251377165,
+      "mean_accuracy": 0.8534067929214786,
+      "mean_average_precision": 0.6892697074915128,
+      "mean_f1": 0.6397195640922028,
+      "mean_precision": 0.5180002295404472,
+      "mean_recall": 0.8381335047680274,
+      "mean_roc_auc": 0.9160966320480355,
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.016583514421813838,
+      "std_average_precision": 0.018177132899817077,
+      "std_f1": 0.0251861015170237,
+      "std_precision": 0.033617443100711915,
+      "std_recall": 0.0076815354973677145,
+      "std_roc_auc": 0.0031128461170904704,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "balanced"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "cec4e8e1e7757006f132c35427af517835b84f2c1ed7ac01da2fd60f30b5ed9f",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 1.0276953750289977,
+      "mean_accuracy": 0.8404294692342568,
+      "mean_average_precision": 0.32332118610813637,
+      "mean_f1": 0.20253752349715928,
+      "mean_precision": 0.44448745607034545,
+      "mean_recall": 0.13239258544948035,
+      "mean_roc_auc": 0.7420088751675398,
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.005200834079933158,
+      "std_average_precision": 0.02186683545796995,
+      "std_f1": 0.04975252759371617,
+      "std_precision": 0.05660140435435832,
+      "std_recall": 0.03841500933097995,
+      "std_roc_auc": 0.012965265601374709,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        [
+          12834
+        ],
+        [
+          13132
+        ],
+        [
+          12603
+        ],
+        [
+          12798
+        ],
+        [
+          13892
+        ]
+      ],
+      "base": 1,
+      "budget_capped_folds": 0,
+      "candidate_id": "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "svc",
+      "feature_set": "full",
+      "fit_seconds": 3.6640188759192824,
+      "mean_accuracy": 0.8937556094496802,
+      "mean_average_precision": 0.6879365328196798,
+      "mean_f1": 0.5869698650393118,
+      "mean_precision": 0.7360609562442024,
+      "mean_recall": 0.48886531661845056,
+      "mean_roc_auc": 0.8826345135501736,
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.005604384150927566,
+      "std_average_precision": 0.015718390753114125,
+      "std_f1": 0.028401077837864955,
+      "std_precision": 0.028053937519993955,
+      "std_recall": 0.03435192397773436,
+      "std_roc_auc": 0.009044181558853814,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        [
+          11599
+        ],
+        [
+          12522
+        ],
+        [
+          12557
+        ],
+        [
+          13174
+        ],
+        [
+          12234
+        ]
+      ],
+      "base": 1,
+      "budget_capped_folds": 0,
+      "candidate_id": "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 7.34902216703631,
+      "mean_accuracy": 0.6500415857483739,
+      "mean_average_precision": 0.33288677542952494,
+      "mean_f1": 0.39295899057453526,
+      "mean_precision": 0.2686546475225956,
+      "mean_recall": 0.7319961427193828,
+      "mean_roc_auc": 0.7532590536669288,
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.012382498038085972,
+      "std_average_precision": 0.01302371430292267,
+      "std_f1": 0.009716536746187573,
+      "std_precision": 0.007916778659191827,
+      "std_recall": 0.023302093679498335,
+      "std_roc_auc": 0.01013513609777519,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "balanced"
+    },
+    {
+      "actual_iterations": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "base": 1,
+      "budget_capped_folds": 5,
+      "candidate_id": "380b8ceeab0d6d68622c33a1b1d7d3daed21649bbcb7f9455d6f92521e9a952c",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "mlp",
+      "feature_set": "full",
+      "fit_seconds": 36.361360498005524,
+      "mean_accuracy": 0.886963150606206,
+      "mean_average_precision": 0.6540248140287553,
+      "mean_f1": 0.611119826890549,
+      "mean_precision": 0.6528607636331796,
+      "mean_recall": 0.5747112396871317,
+      "mean_roc_auc": 0.896089793398098,
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "status": "BUDGET_CAPPED",
+      "std_accuracy": 0.004007390123201234,
+      "std_average_precision": 0.019830496960099794,
+      "std_f1": 0.019597913323284612,
+      "std_precision": 0.011405469812196707,
+      "std_recall": 0.027828776902101865,
+      "std_roc_auc": 0.008185961777160716,
+      "stopping_reasons": [
+        "max_iter_reached"
+      ],
+      "warning_count": 9,
+      "warnings": [
+        {
+          "category": "ConvergenceWarning",
+          "fold": 0,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 1,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 2,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 3,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 4,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "base": 1,
+      "budget_capped_folds": 5,
+      "candidate_id": "4212f1a39e300271016f5349f7a1feeff4291845aaf92687f01fa29072be009c",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 37.34414870874025,
+      "mean_accuracy": 0.7181660839178814,
+      "mean_average_precision": 0.30208472461439034,
+      "mean_f1": 0.36758482460502917,
+      "mean_precision": 0.28170330636311647,
+      "mean_recall": 0.5295274831243973,
+      "mean_roc_auc": 0.7174871856900343,
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "status": "BUDGET_CAPPED",
+      "std_accuracy": 0.014900536778103818,
+      "std_average_precision": 0.015014129074345363,
+      "std_f1": 0.026716266247060715,
+      "std_precision": 0.020843785725312765,
+      "std_recall": 0.04274704094522793,
+      "std_roc_auc": 0.01317373414256974,
+      "stopping_reasons": [
+        "max_iter_reached"
+      ],
+      "warning_count": 9,
+      "warnings": [
+        {
+          "category": "ConvergenceWarning",
+          "fold": 0,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 1,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 2,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 3,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "ConvergenceWarning",
+          "fold": 4,
+          "message": "Stochastic Optimizer: Maximum iterations (1000) reached and the optimization hasn't converged yet."
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "balanced"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 3,
+      "budget_capped_folds": 0,
+      "candidate_id": "21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "forest",
+      "feature_set": "full",
+      "fit_seconds": 9.758751165820286,
+      "mean_accuracy": 0.9039948534423644,
+      "mean_average_precision": 0.7502556557343618,
+      "mean_f1": 0.6572849909459818,
+      "mean_precision": 0.7354975348759133,
+      "mean_recall": 0.5956969891781849,
+      "mean_roc_auc": 0.9325211035576751,
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.0033363027534484596,
+      "std_average_precision": 0.01569187443654765,
+      "std_f1": 0.012668974327391018,
+      "std_precision": 0.028986435028428247,
+      "std_recall": 0.03170636539284056,
+      "std_roc_auc": 0.0032940263223740648,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "9af6bf82948aa5c232f1fc371e60aca12c33e4ae8d1707ef650bc3f13d4dbefb",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 5.1443572929129004,
+      "mean_accuracy": 0.8478304473475078,
+      "mean_average_precision": 0.37916308468570425,
+      "mean_f1": 0.09516153543873791,
+      "mean_precision": 0.599351332398317,
+      "mean_recall": 0.05177756348441016,
+      "mean_roc_auc": 0.7757315109525263,
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "status": "SUCCESS",
+      "std_accuracy": 0.0020753146234231894,
+      "std_average_precision": 0.02808130458231157,
+      "std_f1": 0.013727872867325899,
+      "std_precision": 0.0868548782726261,
+      "std_recall": 0.00787896711809111,
+      "std_roc_auc": 0.012707601638675991,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "dummy",
+      "feature_set": "full",
+      "fit_seconds": 0.9827457508072257,
+      "mean_accuracy": 0.8452960298718295,
+      "mean_average_precision": 0.15470397012817044,
+      "mean_f1": 0.0,
+      "mean_precision": 0.0,
+      "mean_recall": 0.0,
+      "mean_roc_auc": 0.5,
+      "params": {},
+      "status": "SUCCESS",
+      "std_accuracy": 0.00022053045370856007,
+      "std_average_precision": 0.00022053045370852328,
+      "std_f1": 0.0,
+      "std_precision": 0.0,
+      "std_recall": 0.0,
+      "std_roc_auc": 0.0,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    },
+    {
+      "actual_iterations": [
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "base": 0,
+      "budget_capped_folds": 0,
+      "candidate_id": "c1400d383853c91df7cac43723220984bc12b9e1b66c60857f507b002e3d9621",
+      "converged_folds": 0,
+      "failed_folds": 0,
+      "family": "dummy",
+      "feature_set": "without_PageValues",
+      "fit_seconds": 0.9505702080205083,
+      "mean_accuracy": 0.8452960298718295,
+      "mean_average_precision": 0.15470397012817044,
+      "mean_f1": 0.0,
+      "mean_precision": 0.0,
+      "mean_recall": 0.0,
+      "mean_roc_auc": 0.5,
+      "params": {},
+      "status": "SUCCESS",
+      "std_accuracy": 0.00022053045370856007,
+      "std_average_precision": 0.00022053045370852328,
+      "std_f1": 0.0,
+      "std_precision": 0.0,
+      "std_recall": 0.0,
+      "std_roc_auc": 0.0,
+      "stopping_reasons": [
+        "estimator_fit_completed"
+      ],
+      "warning_count": 4,
+      "warnings": [
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 3,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 1, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        },
+        {
+          "category": "UserWarning",
+          "fold": 4,
+          "message": "Unseen categorical values (one-hot unknown handling): {'Month': 0, 'OperatingSystems': 0, 'Browser': 0, 'Region': 0, 'TrafficType': 1, 'VisitorType': 0, 'Weekend': 0}"
+        }
+      ],
+      "weighting": "unweighted"
+    }
+  ],
+  "selection_policy": [
+    "mean_average_precision",
+    "mean_f1",
+    "mean_recall",
+    "candidate_id"
+  ],
+  "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "split_id": "bb7f93e20224c704e5b7a2eaed0bf8b01803f0d95f29ca0b6439413318e6b82a"
+}

@@ -1,0 +1,11 @@
+{
+  "record": {
+    "charged_seconds": 7.5937473750673234,
+    "origin": "artifacts/diagnostics/svc/v1/59aebd0f6bd49fdf875b814bbfca053d3f436e15ad0ad7bb54856561cbd687ae/outcome.json",
+    "origin_sha256": "ed65642af470f28882b65ea34ca78bd0a504f1e4b9568836faa08ecc47690184",
+    "phase": "carryover",
+    "task": "approved_diagnostic"
+  },
+  "schema_version": 1,
+  "sha256": "0e200fc0c8f4a6d2af92a2d3443e7ca1c5308316c8a410daf3a7f04a9d3f22fe"
+}

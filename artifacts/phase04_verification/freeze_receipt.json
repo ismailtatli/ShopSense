@@ -1,0 +1,11 @@
+{
+  "record": {
+    "contract_sha256": "d745781b8a0ba67f14ca0970e8275cce6796aa63d019699db064ca295af3e9d1",
+    "created_utc": "2026-11-07T08:17:04.458926+00:00",
+    "directory": "artifacts/evaluation/v1/d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb",
+    "evaluation_id": "d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb",
+    "holdout_inference_before_freeze": 0
+  },
+  "schema_version": 1,
+  "sha256": "da0cf76c2a9c55bcfc9ea6c79acd063bc06c62430cd8ac6131a251c123b59f24"
+}

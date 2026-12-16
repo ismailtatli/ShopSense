@@ -1,0 +1,56 @@
+{
+  "record": {
+    "experiment_id": "c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28",
+    "outcome": {
+      "kind": "result",
+      "result": {
+        "candidate_id": "7fea2622a3fb19bc344037aa0ca076d9e6921e1a8a3762820bbf3619680bfa44",
+        "eligible": false,
+        "failure": "Unexpected convergence warning; fit ineligible",
+        "family": "svc",
+        "fit_ids_sha256": "e3712fae19ba24ea4c726b0cd6a4cf132cc640adc51752947168baccc3afdf94",
+        "fold": 0,
+        "iterations": 0,
+        "optimization": {
+          "eligible": false,
+          "epochs": [],
+          "error_type": "DataError",
+          "message": "Unexpected convergence warning; fit ineligible",
+          "policy": {
+            "early_stopping": false,
+            "max_iter": 1000,
+            "name": "mlp_bounded_finite",
+            "random_state": 42,
+            "version": 1,
+            "warm_start": false
+          },
+          "status": "FAILED",
+          "stop_reason": "numerical_or_execution_error",
+          "warnings": [
+            {
+              "category": "ConvergenceWarning",
+              "message": "Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler."
+            }
+          ]
+        },
+        "schema_version": 2,
+        "status": "FAILED",
+        "stop_reason": "numerical_or_execution_error",
+        "validation_ids_sha256": "c14473b53693a090b218313d2b3ebefee455850593ce8d667c24eb9b762c0ac0",
+        "warning_count": 1,
+        "warnings": [
+          {
+            "category": "ConvergenceWarning",
+            "message": "Solver terminated early (max_iter=100000).  Consider pre-processing your data with StandardScaler or MinMaxScaler."
+          }
+        ]
+      },
+      "wall_seconds": 4.864978291094303
+    },
+    "schema_version": 2,
+    "status": "FAILED",
+    "task_id": "31889aa68b0e037ce507ea8734b4daf01779df9c138950419987646830df201b"
+  },
+  "schema_version": 1,
+  "sha256": "c5e2cc4be137123c25dcb635fdceddc87e8402d2982c5213918cd469f6abf88b"
+}

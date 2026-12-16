@@ -1,0 +1,467 @@
+[
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_evaluation.py",
+      "tests/test_evaluation_figures.py",
+      "--junitxml=artifacts/phase04_verification/pre_evaluation.xml"
+    ],
+    "started_utc": "2026-11-07T08:08:47.469003+00:00",
+    "seconds": 21.459485750179738,
+    "exit_code": 1,
+    "combined_output": ".............................F....                                       [100%]\n=================================== FAILURES ===================================\n_________ test_partial_inference_failure_is_preserved_and_not_retried __________\n\ncase = ({'evaluation_id': 'synthetic-only', 'figure_policy': {'axes': {'metrics': [0, 1], 'pr': [0, 1, 0, 1], 'roc': [0, 1, 0...': 0.2, 'y_pred': 0, 'y_true': 0}, {'row_id': 'synthetic-5', 'score': 0.7, 'y_pred': 1, 'y_true': 1}, ...], ...}, ...])\ntmp_path = PosixPath('/private/var/folders/zl/j4pjc34j4_37sfmmm5r48jlc0000gn/T/pytest-of-ismailtatli/pytest-125/test_partial_inference_failure0')\nmonkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x1051c2b30>\n\n    def test_partial_inference_failure_is_preserved_and_not_retried(case, tmp_path, monkeypatch):\n        contract, _ = case\n        output = tmp_path / \"output\"\n        monkeypatch.setattr(evaluation, \"EVIDENCE\", tmp_path)\n        monkeypatch.setattr(evaluation, \"frozen\", lambda: (contract, output))\n        monkeypatch.setattr(evaluation, \"history\", lambda: None)\n        X = pd.DataFrame(0, index=range(8), columns=FEATURES)\n        y = pd.Series([0, 0, 1, 1, 0, 1, 0, 0])\n        rows = pd.DataFrame({\"row_id\": contract[\"inputs\"][\"row_ids\"]})\n        monkeypatch.setattr(evaluation, \"input_snapshot\", lambda: (X, y, rows, contract[\"inputs\"]))\n        monkeypatch.setattr(\n            evaluation,\n            \"loaded_model\",\n            lambda s: BrokenModel() if s is contract[\"models\"][1] else NativeModel(),\n        )\n        with pytest.raises(RuntimeError, match=\"synthetic inference failure\"):\n>           evaluation.evaluate()\n\ntests/test_evaluation.py:314: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \nsrc/shopsense/evaluation.py:494: in evaluate\n    \"contract_sha256\": sha256((directory / \"contract.json\").read_bytes()),\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n/opt/anaconda3/lib/python3.13/pathlib/_abc.py:625: in read_bytes\n    with self.open(mode='rb') as f:\n         ^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = PosixPath('/private/var/folders/zl/j4pjc34j4_37sfmmm5r48jlc0000gn/T/pytest-of-ismailtatli/pytest-125/test_partial_inference_failure0/output/contract.json')\nmode = 'rb', buffering = -1, encoding = None, errors = None, newline = None\n\n    def open(self, mode='r', buffering=-1, encoding=None,\n             errors=None, newline=None):\n        \"\"\"\n        Open the file pointed to by this path and return a file object, as\n        the built-in open() function does.\n        \"\"\"\n        if \"b\" not in mode:\n            encoding = io.text_encoding(encoding)\n>       return io.open(self, mode, buffering, encoding, errors, newline)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE       FileNotFoundError: [Errno 2] No such file or directory: '/private/var/folders/zl/j4pjc34j4_37sfmmm5r48jlc0000gn/T/pytest-of-ismailtatli/pytest-125/test_partial_inference_failure0/output/contract.json'\n\n/opt/anaconda3/lib/python3.13/pathlib/_local.py:537: FileNotFoundError\n- generated xml file: /Users/ismailtatli/ShopSense/artifacts/phase04_verification/pre_evaluation.xml -\n=========================== short test summary info ============================\nFAILED tests/test_evaluation.py::test_partial_inference_failure_is_preserved_and_not_retried\n1 failed, 33 passed in 20.51s\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:10:13.274778+00:00",
+    "seconds": 0.031704749912023544,
+    "exit_code": 0,
+    "combined_output": "All checks passed!\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:10:13.378455+00:00",
+    "seconds": 0.03008645912632346,
+    "exit_code": 0,
+    "combined_output": "79 files already formatted\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_evaluation.py",
+      "tests/test_evaluation_figures.py",
+      "--junitxml=artifacts/phase04_verification/pre_evaluation.xml"
+    ],
+    "started_utc": "2026-11-07T08:10:12.120418+00:00",
+    "seconds": 21.03865037485957,
+    "exit_code": 0,
+    "combined_output": "..................................                                       [100%]\n- generated xml file: /Users/ismailtatli/ShopSense/artifacts/phase04_verification/pre_evaluation.xml -\n34 passed in 20.28s\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:12:57.366581+00:00",
+    "seconds": 0.028590333182364702,
+    "exit_code": 0,
+    "combined_output": "All checks passed!\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:12:57.467269+00:00",
+    "seconds": 0.028826666995882988,
+    "exit_code": 0,
+    "combined_output": "80 files already formatted\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_evaluation.py",
+      "tests/test_evaluation_figures.py",
+      "--junitxml=artifacts/phase04_verification/pre_evaluation.xml"
+    ],
+    "started_utc": "2026-11-07T08:12:56.209155+00:00",
+    "seconds": 20.840078415814787,
+    "exit_code": 0,
+    "combined_output": "..................................                                       [100%]\n- generated xml file: /Users/ismailtatli/ShopSense/artifacts/phase04_verification/pre_evaluation.xml -\n34 passed in 20.06s\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:14:15.621849+00:00",
+    "seconds": 0.03046191716566682,
+    "exit_code": 0,
+    "combined_output": "All checks passed!\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:14:15.723197+00:00",
+    "seconds": 0.026484125293791294,
+    "exit_code": 0,
+    "combined_output": "80 files already formatted\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "tests/test_evaluation.py",
+      "tests/test_evaluation_figures.py",
+      "--junitxml=artifacts/phase04_verification/pre_evaluation.xml"
+    ],
+    "started_utc": "2026-11-07T08:14:14.468254+00:00",
+    "seconds": 20.719681083690375,
+    "exit_code": 0,
+    "combined_output": "..................................                                       [100%]\n- generated xml file: /Users/ismailtatli/ShopSense/artifacts/phase04_verification/pre_evaluation.xml -\n34 passed in 20.04s\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "scripts/evaluate_phase04.py",
+      "freeze"
+    ],
+    "started_utc": "2026-11-07T08:15:52.743857+00:00",
+    "seconds": 71.85223891679198,
+    "exit_code": 0,
+    "combined_output": "{\"status\": \"PASS\", \"stage\": \"freeze\", \"evaluation_id\": \"d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\", \"directory\": \"artifacts/evaluation/v1/d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\"}\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "scripts/evaluate_phase04.py",
+      "evaluate"
+    ],
+    "started_utc": "2026-11-07T08:18:08.269996+00:00",
+    "seconds": 7.5978359170258045,
+    "exit_code": 0,
+    "combined_output": "{\"status\": \"PASS\", \"stage\": \"evaluate\", \"evaluation_id\": \"d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\", \"directory\": \"artifacts/evaluation/v1/d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\"}\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "scripts/evaluate_phase04.py",
+      "render"
+    ],
+    "started_utc": "2026-11-07T08:19:08.467748+00:00",
+    "seconds": 6.325367666780949,
+    "exit_code": 0,
+    "combined_output": "{\"status\": \"PASS\", \"stage\": \"render\", \"evaluation_id\": \"d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\", \"directory\": \"artifacts/evaluation/v1/d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\"}\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:20:30.993992+00:00",
+    "seconds": 0.039049833081662655,
+    "exit_code": 0,
+    "combined_output": "All checks passed!\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:20:31.144549+00:00",
+    "seconds": 0.03627541661262512,
+    "exit_code": 0,
+    "combined_output": "81 files already formatted\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "scripts/verify_phase04.py"
+    ],
+    "started_utc": "2026-11-07T08:19:50.211006+00:00",
+    "seconds": 72.6197469998151,
+    "exit_code": 1,
+    "combined_output": "Traceback (most recent call last):\n  File \"/Users/ismailtatli/ShopSense/scripts/verify_phase04.py\", line 67, in <module>\n    run()\n    ~~~^^\n  File \"/Users/ismailtatli/ShopSense/scripts/verify_phase04.py\", line 33, in run\n    evaluation.render(contract, directory, Path(temp))\n    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ismailtatli/ShopSense/src/shopsense/evaluation.py\", line 755, in render\n    atomic_write(destination / f\"{name}.json\", json_bytes(rows))\n    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/ismailtatli/ShopSense/src/shopsense/artifacts.py\", line 28, in atomic_write\n    path = safe_path(path)\n  File \"/Users/ismailtatli/ShopSense/src/shopsense/artifacts.py\", line 22, in safe_path\n    raise DataError(\"Artifact path traversal or symlink rejected\")\nshopsense.schema.DataError: Artifact path traversal or symlink rejected\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "-m",
+      "integration",
+      "--junitxml=artifacts/phase04_verification/integration.xml"
+    ],
+    "started_utc": "2026-11-07T08:20:29.833336+00:00",
+    "seconds": 39.17864995775744,
+    "exit_code": 0,
+    "combined_output": ".....................                                                    [100%]\n- generated xml file: /Users/ismailtatli/ShopSense/artifacts/phase04_verification/integration.xml -\n21 passed, 480 deselected in 38.48s\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "pytest",
+      "-q",
+      "--junitxml=artifacts/phase04_verification/pytest.xml"
+    ],
+    "started_utc": "2026-11-07T08:20:28.669723+00:00",
+    "seconds": 114.65799133433029,
+    "exit_code": 0,
+    "combined_output": "........................................................................ [ 14%]\n........................................................................ [ 28%]\n........................................................................ [ 43%]\n........................................................................ [ 57%]\n........................................................................ [ 71%]\n........................................................................ [ 86%]\n.....................................................................    [100%]\n- generated xml file: /Users/ismailtatli/ShopSense/artifacts/phase04_verification/pytest.xml -\n501 passed in 113.93s (0:01:53)\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "started_utc": "2026-11-07T08:22:27.475801+00:00",
+    "seconds": 0.22416504193097353,
+    "exit_code": 0,
+    "combined_output": "WARNING: The directory '/Users/ismailtatli/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\nNo broken requirements found.\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "pip",
+      "install",
+      "--dry-run",
+      "--no-index",
+      "--find-links",
+      ".wheel-check/wheels",
+      "-r",
+      "requirements/phase03.lock"
+    ],
+    "started_utc": "2026-11-07T08:22:27.750053+00:00",
+    "seconds": 0.3167111249640584,
+    "exit_code": 0,
+    "combined_output": "WARNING: The directory '/Users/ismailtatli/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\nLooking in links: .wheel-check/wheels\nRequirement already satisfied: Pygments==2.21.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 2)) (2.21.0)\nRequirement already satisfied: build==1.6.1 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 3)) (1.6.1)\nRequirement already satisfied: certifi==2026.10.23 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 4)) (2026.10.23)\nRequirement already satisfied: cloudpickle==3.1.2 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 5)) (3.1.2)\nRequirement already satisfied: contourpy==1.4.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 6)) (1.4.0)\nRequirement already satisfied: cycler==0.12.1 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 7)) (0.12.1)\nRequirement already satisfied: fonttools==4.68.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 8)) (4.68.0)\nRequirement already satisfied: iniconfig==2.3.1 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 9)) (2.3.1)\nRequirement already satisfied: joblib==1.6.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 10)) (1.6.0)\nRequirement already satisfied: kiwisolver==1.5.1 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 11)) (1.5.1)\nRequirement already satisfied: matplotlib==3.11.2 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 12)) (3.11.2)\nRequirement already satisfied: narwhals==2.28.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 13)) (2.28.0)\nRequirement already satisfied: numpy==2.5.4 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 14)) (2.5.4)\nRequirement already satisfied: packaging==26.3 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 15)) (26.3)\nRequirement already satisfied: pandas==2.3.3 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 16)) (2.3.3)\nRequirement already satisfied: pillow==13.0.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 17)) (13.0.0)\nRequirement already satisfied: pip==25.2 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 18)) (25.2)\nRequirement already satisfied: pluggy==1.7.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 19)) (1.7.0)\nRequirement already satisfied: pyparsing==3.3.3 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 20)) (3.3.3)\nRequirement already satisfied: pyproject_hooks==1.3.3 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 21)) (1.3.3)\nRequirement already satisfied: pytest==8.4.2 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 22)) (8.4.2)\nRequirement already satisfied: python-dateutil==4.0.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 23)) (4.0.0)\nRequirement already satisfied: pytz==2026.6 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 24)) (2026.6)\nRequirement already satisfied: ruff==0.17.3 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 25)) (0.17.3)\nRequirement already satisfied: scikit-learn==1.9.1 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 26)) (1.9.1)\nRequirement already satisfied: scipy==1.18.1 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 27)) (1.18.1)\nRequirement already satisfied: setuptools==80.10.2 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 28)) (80.10.2)\nRequirement already satisfied: threadpoolctl==3.8.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 29)) (3.8.0)\nRequirement already satisfied: tzdata==2026.6 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 30)) (2026.6)\nRequirement already satisfied: ucimlrepo==0.0.7 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 31)) (0.0.7)\nRequirement already satisfied: wheel==0.48.0 in ./.venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 32)) (0.48.0)\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "build",
+      "--no-isolation",
+      "--outdir",
+      "artifacts/phase04_verification/dist"
+    ],
+    "started_utc": "2026-11-07T08:23:07.678619+00:00",
+    "seconds": 0.8559849997982383,
+    "exit_code": 0,
+    "combined_output": "* Getting build dependencies for sdist...\nrunning egg_info\nwriting src/shopsense.egg-info/PKG-INFO\nwriting dependency_links to src/shopsense.egg-info/dependency_links.txt\nwriting entry points to src/shopsense.egg-info/entry_points.txt\nwriting requirements to src/shopsense.egg-info/requires.txt\nwriting top-level names to src/shopsense.egg-info/top_level.txt\nreading manifest file 'src/shopsense.egg-info/SOURCES.txt'\nreading manifest template 'MANIFEST.in'\nwriting manifest file 'src/shopsense.egg-info/SOURCES.txt'\n* Building sdist...\nrunning sdist\nrunning egg_info\nwriting src/shopsense.egg-info/PKG-INFO\nwriting dependency_links to src/shopsense.egg-info/dependency_links.txt\nwriting entry points to src/shopsense.egg-info/entry_points.txt\nwriting requirements to src/shopsense.egg-info/requires.txt\nwriting top-level names to src/shopsense.egg-info/top_level.txt\nreading manifest file 'src/shopsense.egg-info/SOURCES.txt'\nreading manifest template 'MANIFEST.in'\nwriting manifest file 'src/shopsense.egg-info/SOURCES.txt'\nrunning check\ncreating shopsense-0.3.1\ncreating shopsense-0.3.1/configs\ncreating shopsense-0.3.1/docs\ncreating shopsense-0.3.1/requirements\ncreating shopsense-0.3.1/scripts\ncreating shopsense-0.3.1/src/shopsense\ncreating shopsense-0.3.1/src/shopsense.egg-info\ncreating shopsense-0.3.1/tests\ncopying files to shopsense-0.3.1...\ncopying .python-version -> shopsense-0.3.1\ncopying AGENTS.md -> shopsense-0.3.1\ncopying MANIFEST.in -> shopsense-0.3.1\ncopying README.md -> shopsense-0.3.1\ncopying pyproject.toml -> shopsense-0.3.1\ncopying configs/evaluation-v1.toml -> shopsense-0.3.1/configs\ncopying configs/experiment.toml -> shopsense-0.3.1/configs\ncopying configs/modeling-v1.toml -> shopsense-0.3.1/configs\ncopying configs/modeling-v2.toml -> shopsense-0.3.1/configs\ncopying configs/training-v1.toml -> shopsense-0.3.1/configs\ncopying configs/training-v2.toml -> shopsense-0.3.1/configs\ncopying docs/DATA_DICTIONARY.md -> shopsense-0.3.1/docs\ncopying docs/DATA_PROVENANCE.md -> shopsense-0.3.1/docs\ncopying docs/EXPERIMENT_PROTOCOL.md -> shopsense-0.3.1/docs\ncopying docs/PHASE01_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE02_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03A_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03A_R1_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03A_R2_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03B_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03B_R1_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03B_R2_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE04_EVALUATION_PLAN.md -> shopsense-0.3.1/docs\ncopying docs/PROJECT_BLUEPRINT.md -> shopsense-0.3.1/docs\ncopying docs/SVC_AMENDMENT_V2.md -> shopsense-0.3.1/docs\ncopying requirements/phase01.lock -> shopsense-0.3.1/requirements\ncopying requirements/phase02.lock -> shopsense-0.3.1/requirements\ncopying requirements/phase03.lock -> shopsense-0.3.1/requirements\ncopying scripts/diagnose_mlp.py -> shopsense-0.3.1/scripts\ncopying scripts/diagnose_svc.py -> shopsense-0.3.1/scripts\ncopying scripts/evaluate_phase04.py -> shopsense-0.3.1/scripts\ncopying scripts/finalize_phase03b_r2.py -> shopsense-0.3.1/scripts\ncopying scripts/run_phase03b.py -> shopsense-0.3.1/scripts\ncopying scripts/run_phase03b_r2.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_offline.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase02.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase03.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase03b.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase03b_r2.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase03r2.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase04.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_svc_diagnostic.py -> shopsense-0.3.1/scripts\ncopying src/shopsense/__init__.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/artifacts.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/audit.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/cli.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/data.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/eda.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/evaluation.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/evaluation_figures.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/finalization.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/mlp_diagnostic.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/modeling.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/optimization.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/preprocessing.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/recovery.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/schema.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/scoring.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/search.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/split.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/svc_diagnostic.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/svc_recovery.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/training.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/visualization.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense.egg-info/PKG-INFO -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/SOURCES.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/dependency_links.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/entry_points.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/requires.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/top_level.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying tests/conftest.py -> shopsense-0.3.1/tests\ncopying tests/test_artifacts.py -> shopsense-0.3.1/tests\ncopying tests/test_audit.py -> shopsense-0.3.1/tests\ncopying tests/test_cli.py -> shopsense-0.3.1/tests\ncopying tests/test_data.py -> shopsense-0.3.1/tests\ncopying tests/test_eda.py -> shopsense-0.3.1/tests\ncopying tests/test_evaluation.py -> shopsense-0.3.1/tests\ncopying tests/test_evaluation_figures.py -> shopsense-0.3.1/tests\ncopying tests/test_finalization.py -> shopsense-0.3.1/tests\ncopying tests/test_mlp_diagnostic.py -> shopsense-0.3.1/tests\ncopying tests/test_modeling.py -> shopsense-0.3.1/tests\ncopying tests/test_optimization.py -> shopsense-0.3.1/tests\ncopying tests/test_phase02_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_phase03_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_phase03b_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_phase04_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_preprocessing.py -> shopsense-0.3.1/tests\ncopying tests/test_r2_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_r2_search.py -> shopsense-0.3.1/tests\ncopying tests/test_raw_dataset.py -> shopsense-0.3.1/tests\ncopying tests/test_recovery.py -> shopsense-0.3.1/tests\ncopying tests/test_schema.py -> shopsense-0.3.1/tests\ncopying tests/test_scoring.py -> shopsense-0.3.1/tests\ncopying tests/test_search.py -> shopsense-0.3.1/tests\ncopying tests/test_split.py -> shopsense-0.3.1/tests\ncopying tests/test_svc_diagnostic.py -> shopsense-0.3.1/tests\ncopying tests/test_training.py -> shopsense-0.3.1/tests\ncopying src/shopsense.egg-info/SOURCES.txt -> shopsense-0.3.1/src/shopsense.egg-info\nWriting shopsense-0.3.1/setup.cfg\nCreating tar archive\nremoving 'shopsense-0.3.1' (and everything under it)\n* Building wheel from sdist\n* Getting build dependencies for wheel...\nrunning egg_info\nwriting src/shopsense.egg-info/PKG-INFO\nwriting dependency_links to src/shopsense.egg-info/dependency_links.txt\nwriting entry points to src/shopsense.egg-info/entry_points.txt\nwriting requirements to src/shopsense.egg-info/requires.txt\nwriting top-level names to src/shopsense.egg-info/top_level.txt\nreading manifest file 'src/shopsense.egg-info/SOURCES.txt'\nreading manifest template 'MANIFEST.in'\nwriting manifest file 'src/shopsense.egg-info/SOURCES.txt'\n* Building wheel...\nrunning bdist_wheel\nrunning build\nrunning build_py\ncreating build/lib/shopsense\ncopying src/shopsense/mlp_diagnostic.py -> build/lib/shopsense\ncopying src/shopsense/audit.py -> build/lib/shopsense\ncopying src/shopsense/recovery.py -> build/lib/shopsense\ncopying src/shopsense/finalization.py -> build/lib/shopsense\ncopying src/shopsense/scoring.py -> build/lib/shopsense\ncopying src/shopsense/evaluation.py -> build/lib/shopsense\ncopying src/shopsense/optimization.py -> build/lib/shopsense\ncopying src/shopsense/__init__.py -> build/lib/shopsense\ncopying src/shopsense/visualization.py -> build/lib/shopsense\ncopying src/shopsense/evaluation_figures.py -> build/lib/shopsense\ncopying src/shopsense/eda.py -> build/lib/shopsense\ncopying src/shopsense/cli.py -> build/lib/shopsense\ncopying src/shopsense/split.py -> build/lib/shopsense\ncopying src/shopsense/preprocessing.py -> build/lib/shopsense\ncopying src/shopsense/svc_recovery.py -> build/lib/shopsense\ncopying src/shopsense/search.py -> build/lib/shopsense\ncopying src/shopsense/svc_diagnostic.py -> build/lib/shopsense\ncopying src/shopsense/artifacts.py -> build/lib/shopsense\ncopying src/shopsense/modeling.py -> build/lib/shopsense\ncopying src/shopsense/training.py -> build/lib/shopsense\ncopying src/shopsense/data.py -> build/lib/shopsense\ncopying src/shopsense/schema.py -> build/lib/shopsense\nrunning egg_info\nwriting src/shopsense.egg-info/PKG-INFO\nwriting dependency_links to src/shopsense.egg-info/dependency_links.txt\nwriting entry points to src/shopsense.egg-info/entry_points.txt\nwriting requirements to src/shopsense.egg-info/requires.txt\nwriting top-level names to src/shopsense.egg-info/top_level.txt\nreading manifest file 'src/shopsense.egg-info/SOURCES.txt'\nreading manifest template 'MANIFEST.in'\nwriting manifest file 'src/shopsense.egg-info/SOURCES.txt'\ninstalling to build/bdist.macosx-12.1-arm64/wheel\nrunning install\nrunning install_lib\ncreating build/bdist.macosx-12.1-arm64/wheel\ncreating build/bdist.macosx-12.1-arm64/wheel/shopsense\ncopying build/lib/shopsense/mlp_diagnostic.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/audit.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/recovery.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/finalization.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/scoring.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/evaluation.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/optimization.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/__init__.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/visualization.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/evaluation_figures.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/eda.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/cli.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/split.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/preprocessing.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/svc_recovery.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/search.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/svc_diagnostic.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/artifacts.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/modeling.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/training.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/data.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\ncopying build/lib/shopsense/schema.py -> build/bdist.macosx-12.1-arm64/wheel/./shopsense\nrunning install_egg_info\nCopying src/shopsense.egg-info to build/bdist.macosx-12.1-arm64/wheel/./shopsense-0.3.1-py3.13.egg-info\nrunning install_scripts\ncreating build/bdist.macosx-12.1-arm64/wheel/shopsense-0.3.1.dist-info/WHEEL\ncreating '/Users/ismailtatli/ShopSense/artifacts/phase04_verification/dist/.tmp-t6i3m6gv/shopsense-0.3.1-py3-none-any.whl' and adding 'build/bdist.macosx-12.1-arm64/wheel' to it\nadding 'shopsense/__init__.py'\nadding 'shopsense/artifacts.py'\nadding 'shopsense/audit.py'\nadding 'shopsense/cli.py'\nadding 'shopsense/data.py'\nadding 'shopsense/eda.py'\nadding 'shopsense/evaluation.py'\nadding 'shopsense/evaluation_figures.py'\nadding 'shopsense/finalization.py'\nadding 'shopsense/mlp_diagnostic.py'\nadding 'shopsense/modeling.py'\nadding 'shopsense/optimization.py'\nadding 'shopsense/preprocessing.py'\nadding 'shopsense/recovery.py'\nadding 'shopsense/schema.py'\nadding 'shopsense/scoring.py'\nadding 'shopsense/search.py'\nadding 'shopsense/split.py'\nadding 'shopsense/svc_diagnostic.py'\nadding 'shopsense/svc_recovery.py'\nadding 'shopsense/training.py'\nadding 'shopsense/visualization.py'\nadding 'shopsense-0.3.1.dist-info/METADATA'\nadding 'shopsense-0.3.1.dist-info/WHEEL'\nadding 'shopsense-0.3.1.dist-info/entry_points.txt'\nadding 'shopsense-0.3.1.dist-info/top_level.txt'\nadding 'shopsense-0.3.1.dist-info/RECORD'\nremoving build/bdist.macosx-12.1-arm64/wheel\nSuccessfully built shopsense-0.3.1.tar.gz and shopsense-0.3.1-py3-none-any.whl\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "venv",
+      ".wheel-check/phase04-venv"
+    ],
+    "started_utc": "2026-11-07T08:23:08.582527+00:00",
+    "seconds": 1.3837028751149774,
+    "exit_code": 0,
+    "combined_output": ""
+  },
+  {
+    "argv": [
+      "env",
+      "TMPDIR=/private/tmp",
+      ".venv/bin/python",
+      "scripts/verify_phase04.py"
+    ],
+    "started_utc": "2026-11-07T08:23:06.552773+00:00",
+    "seconds": 76.97835562517866,
+    "exit_code": 0,
+    "combined_output": "{\"archive_members_verified\": 1618, \"class_support\": {\"0\": 2084, \"1\": 382}, \"completion\": \"PHASE04_COMPLETE\", \"evaluation_id\": \"d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\", \"experiment_id\": \"8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d\", \"figure_files\": 24, \"fit_calls\": 0, \"historical_files_unchanged\": 1617, \"holdout_rows\": 2466, \"models\": 10, \"new_predictions_in_verification\": 0, \"primary_model_id\": \"21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4\", \"retuning\": false, \"status\": \"PASS\"}\n"
+  },
+  {
+    "argv": [
+      ".wheel-check/phase04-venv/bin/python",
+      "-m",
+      "pip",
+      "install",
+      "--no-index",
+      "--find-links",
+      ".wheel-check/wheels",
+      "-r",
+      "requirements/phase03.lock",
+      "artifacts/phase04_verification/dist/shopsense-0.3.1-py3-none-any.whl"
+    ],
+    "started_utc": "2026-11-07T08:25:06.327317+00:00",
+    "seconds": 12.801499292254448,
+    "exit_code": 0,
+    "combined_output": "WARNING: The directory '/Users/ismailtatli/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\nLooking in links: .wheel-check/wheels\nProcessing ./artifacts/phase04_verification/dist/shopsense-0.3.1-py3-none-any.whl\nProcessing ./.wheel-check/wheels/pygments-2.21.0-py3-none-any.whl (from -r requirements/phase03.lock (line 2))\nProcessing ./.wheel-check/wheels/build-1.6.1-py3-none-any.whl (from -r requirements/phase03.lock (line 3))\nProcessing ./.wheel-check/wheels/certifi-2026.10.23-py3-none-any.whl (from -r requirements/phase03.lock (line 4))\nProcessing ./.wheel-check/wheels/cloudpickle-3.1.2-py3-none-any.whl (from -r requirements/phase03.lock (line 5))\nProcessing ./.wheel-check/wheels/contourpy-1.4.0-cp313-cp313-macosx_11_0_arm64.whl (from -r requirements/phase03.lock (line 6))\nProcessing ./.wheel-check/wheels/cycler-0.12.1-py3-none-any.whl (from -r requirements/phase03.lock (line 7))\nProcessing ./.wheel-check/wheels/fonttools-4.68.0-cp313-cp313-macosx_10_13_universal2.whl (from -r requirements/phase03.lock (line 8))\nProcessing ./.wheel-check/wheels/iniconfig-2.3.1-py3-none-any.whl (from -r requirements/phase03.lock (line 9))\nProcessing ./.wheel-check/wheels/joblib-1.6.0-py3-none-any.whl (from -r requirements/phase03.lock (line 10))\nProcessing ./.wheel-check/wheels/kiwisolver-1.5.1-cp313-cp313-macosx_11_0_arm64.whl (from -r requirements/phase03.lock (line 11))\nProcessing ./.wheel-check/wheels/matplotlib-3.11.2-cp313-cp313-macosx_11_0_arm64.whl (from -r requirements/phase03.lock (line 12))\nProcessing ./.wheel-check/wheels/narwhals-2.28.0-py3-none-any.whl (from -r requirements/phase03.lock (line 13))\nProcessing ./.wheel-check/wheels/numpy-2.5.4-cp313-cp313-macosx_14_0_arm64.whl (from -r requirements/phase03.lock (line 14))\nProcessing ./.wheel-check/wheels/packaging-26.3-py3-none-any.whl (from -r requirements/phase03.lock (line 15))\nProcessing ./.wheel-check/wheels/pandas-2.3.3-cp313-cp313-macosx_11_0_arm64.whl (from -r requirements/phase03.lock (line 16))\nProcessing ./.wheel-check/wheels/pillow-13.0.0-cp313-cp313-macosx_11_0_arm64.whl (from -r requirements/phase03.lock (line 17))\nRequirement already satisfied: pip==25.2 in ./.wheel-check/phase04-venv/lib/python3.13/site-packages (from -r requirements/phase03.lock (line 18)) (25.2)\nProcessing ./.wheel-check/wheels/pluggy-1.7.0-py3-none-any.whl (from -r requirements/phase03.lock (line 19))\nProcessing ./.wheel-check/wheels/pyparsing-3.3.3-py3-none-any.whl (from -r requirements/phase03.lock (line 20))\nProcessing ./.wheel-check/wheels/pyproject_hooks-1.3.3-py3-none-any.whl (from -r requirements/phase03.lock (line 21))\nProcessing ./.wheel-check/wheels/pytest-8.4.2-py3-none-any.whl (from -r requirements/phase03.lock (line 22))\nProcessing ./.wheel-check/wheels/python_dateutil-4.0.0-py3-none-any.whl (from -r requirements/phase03.lock (line 23))\nProcessing ./.wheel-check/wheels/pytz-2026.6-py2.py3-none-any.whl (from -r requirements/phase03.lock (line 24))\nProcessing ./.wheel-check/wheels/ruff-0.17.3-py3-none-macosx_11_0_arm64.whl (from -r requirements/phase03.lock (line 25))\nProcessing ./.wheel-check/wheels/scikit_learn-1.9.1-cp313-cp313-macosx_12_0_arm64.whl (from -r requirements/phase03.lock (line 26))\nProcessing ./.wheel-check/wheels/scipy-1.18.1-cp313-cp313-macosx_14_0_arm64.whl (from -r requirements/phase03.lock (line 27))\nProcessing ./.wheel-check/wheels/setuptools-80.10.2-py3-none-any.whl (from -r requirements/phase03.lock (line 28))\nProcessing ./.wheel-check/wheels/threadpoolctl-3.8.0-py3-none-any.whl (from -r requirements/phase03.lock (line 29))\nProcessing ./.wheel-check/wheels/tzdata-2026.6-py2.py3-none-any.whl (from -r requirements/phase03.lock (line 30))\nProcessing ./.wheel-check/wheels/ucimlrepo-0.0.7-py3-none-any.whl (from -r requirements/phase03.lock (line 31))\nProcessing ./.wheel-check/wheels/wheel-0.48.0-py3-none-any.whl (from -r requirements/phase03.lock (line 32))\nInstalling collected packages: pytz, tzdata, threadpoolctl, setuptools, ruff, pyproject_hooks, pyparsing, Pygments, pluggy, pillow, packaging, numpy, narwhals, kiwisolver, iniconfig, fonttools, cycler, cloudpickle, certifi, wheel, scipy, python-dateutil, pytest, joblib, contourpy, build, scikit-learn, pandas, matplotlib, ucimlrepo, shopsense\n\nSuccessfully installed Pygments-2.21.0 build-1.6.1 certifi-2026.10.23 cloudpickle-3.1.2 contourpy-1.4.0 cycler-0.12.1 fonttools-4.68.0 iniconfig-2.3.1 joblib-1.6.0 kiwisolver-1.5.1 matplotlib-3.11.2 narwhals-2.28.0 numpy-2.5.4 packaging-26.3 pandas-2.3.3 pillow-13.0.0 pluggy-1.7.0 pyparsing-3.3.3 pyproject_hooks-1.3.3 pytest-8.4.2 python-dateutil-4.0.0 pytz-2026.6 ruff-0.17.3 scikit-learn-1.9.1 scipy-1.18.1 setuptools-80.10.2 shopsense-0.3.1 threadpoolctl-3.8.0 tzdata-2026.6 ucimlrepo-0.0.7 wheel-0.48.0\n"
+  },
+  {
+    "argv": [
+      ".wheel-check/phase04-venv/bin/python",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "started_utc": "2026-11-07T08:27:59.789676+00:00",
+    "seconds": 0.21975191589444876,
+    "exit_code": 0,
+    "combined_output": "WARNING: The directory '/Users/ismailtatli/Library/Caches/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.\nNo broken requirements found.\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/shopsense",
+      "verify",
+      "--offline",
+      "--config",
+      "configs/experiment.toml"
+    ],
+    "started_utc": "2026-11-07T08:28:17.876919+00:00",
+    "seconds": 0.2940084170550108,
+    "exit_code": 2,
+    "combined_output": "usage: shopsense [-h]\n                 {acquire,verify,audit,split,verify-split,eda,check-preprocessing,plan-models,preflight-models,verify-models,search-models,refit-models} ...\nshopsense: error: unrecognized arguments: --offline\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/shopsense",
+      "verify-split",
+      "--offline",
+      "--config",
+      "configs/experiment.toml"
+    ],
+    "started_utc": "2026-11-07T08:28:18.220035+00:00",
+    "seconds": 1.6708124997094274,
+    "exit_code": 0,
+    "combined_output": "{\"assignment_sha256\": \"d98929746dafd7de10f6a536f39cbf61dce23962c7d85638181ce23eac4c7568\", \"diagnostics\": {\"cv_validation_coverage\": 9864, \"folds\": [{\"fitting\": {\"class_counts\": {\"0\": 6671, \"1\": 1220}, \"groups\": 7813, \"positive_fraction\": 0.15460651374984158, \"rows\": 7891}, \"fold\": 0, \"group_overlap\": 0, \"holdout_members\": 0, \"row_overlap\": 0, \"validation\": {\"class_counts\": {\"0\": 1667, \"1\": 306}, \"groups\": 1953, \"positive_fraction\": 0.15509376583882412, \"rows\": 1973}}, {\"fitting\": {\"class_counts\": {\"0\": 6670, \"1\": 1221}, \"groups\": 7813, \"positive_fraction\": 0.15473324040045622, \"rows\": 7891}, \"fold\": 1, \"group_overlap\": 0, \"holdout_members\": 0, \"row_overlap\": 0, \"validation\": {\"class_counts\": {\"0\": 1668, \"1\": 305}, \"groups\": 1953, \"positive_fraction\": 0.15458692346680183, \"rows\": 1973}}, {\"fitting\": {\"class_counts\": {\"0\": 6670, \"1\": 1221}, \"groups\": 7813, \"positive_fraction\": 0.15473324040045622, \"rows\": 7891}, \"fold\": 2, \"group_overlap\": 0, \"holdout_members\": 0, \"row_overlap\": 0, \"validation\": {\"class_counts\": {\"0\": 1668, \"1\": 305}, \"groups\": 1953, \"positive_fraction\": 0.15458692346680183, \"rows\": 1973}}, {\"fitting\": {\"class_counts\": {\"0\": 6670, \"1\": 1221}, \"groups\": 7812, \"positive_fraction\": 0.15473324040045622, \"rows\": 7891}, \"fold\": 3, \"group_overlap\": 0, \"holdout_members\": 0, \"row_overlap\": 0, \"validation\": {\"class_counts\": {\"0\": 1668, \"1\": 305}, \"groups\": 1954, \"positive_fraction\": 0.15458692346680183, \"rows\": 1973}}, {\"fitting\": {\"class_counts\": {\"0\": 6671, \"1\": 1221}, \"groups\": 7813, \"positive_fraction\": 0.1547136340598074, \"rows\": 7892}, \"fold\": 4, \"group_overlap\": 0, \"holdout_members\": 0, \"row_overlap\": 0, \"validation\": {\"class_counts\": {\"0\": 1667, \"1\": 305}, \"groups\": 1953, \"positive_fraction\": 0.1546653144016227, \"rows\": 1972}}], \"holdout\": {\"class_counts\": {\"0\": 2084, \"1\": 382}, \"groups\": 2439, \"positive_fraction\": 0.1549067315490673, \"rows\": 2466}, \"holdout_fraction\": 0.2, \"holdout_group_overlap\": 0, \"holdout_row_overlap\": 0, \"overall\": {\"class_counts\": {\"0\": 10422, \"1\": 1908}, \"groups\": 12205, \"positive_fraction\": 0.15474452554744525, \"rows\": 12330}, \"pagevalues_ablation_overlap\": 0, \"training\": {\"class_counts\": {\"0\": 8338, \"1\": 1526}, \"groups\": 9766, \"positive_fraction\": 0.15470397404703973, \"rows\": 9864}}, \"split_id\": \"bb7f93e20224c704e5b7a2eaed0bf8b01803f0d95f29ca0b6439413318e6b82a\", \"status\": \"PASS\"}\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/shopsense",
+      "verify",
+      "--config",
+      "configs/experiment.toml"
+    ],
+    "started_utc": "2026-11-07T08:28:25.703256+00:00",
+    "seconds": 0.4738883338868618,
+    "exit_code": 0,
+    "combined_output": "{\"features\": 17, \"rows\": 12330, \"sha256\": \"b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9\", \"status\": \"PASS\", \"target_counts\": {\"0\": 10422, \"1\": 1908}}\n"
+  },
+  {
+    "argv": [
+      ".wheel-check/phase04-venv/bin/python",
+      "-I",
+      "/private/tmp/shopsense-phase04-wheel-proof.py"
+    ],
+    "started_utc": "2026-11-07T08:28:47.605369+00:00",
+    "seconds": 1.789991042111069,
+    "exit_code": 0,
+    "combined_output": "{\"status\": \"PASS\", \"editable\": false, \"evaluation_id\": \"d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\", \"figure_module\": \"evaluation_figures.py\", \"model_inference_calls\": 0, \"fit_calls\": 0}\n"
+  },
+  {
+    "argv": [
+      "env",
+      "TMPDIR=/private/tmp",
+      ".wheel-check/phase04-venv/bin/python",
+      "-I",
+      "scripts/verify_phase04.py"
+    ],
+    "started_utc": "2026-11-07T08:27:53.154646+00:00",
+    "seconds": 104.32633474981412,
+    "exit_code": 0,
+    "combined_output": "{\"archive_members_verified\": 1618, \"class_support\": {\"0\": 2084, \"1\": 382}, \"completion\": \"PHASE04_COMPLETE\", \"evaluation_id\": \"d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\", \"experiment_id\": \"8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d\", \"figure_files\": 24, \"fit_calls\": 0, \"historical_files_unchanged\": 1617, \"holdout_rows\": 2466, \"models\": 10, \"new_predictions_in_verification\": 0, \"primary_model_id\": \"21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4\", \"retuning\": false, \"status\": \"PASS\"}\n"
+  },
+  {
+    "argv": [
+      ".wheel-check/phase04-venv/bin/python",
+      "-I",
+      "-m",
+      "pytest",
+      "-q",
+      "--junitxml=artifacts/phase04_verification/wheel_pytest.xml"
+    ],
+    "started_utc": "2026-11-07T08:27:46.273395+00:00",
+    "seconds": 151.1327911252156,
+    "exit_code": 0,
+    "combined_output": "........................................................................ [ 14%]\n........................................................................ [ 28%]\n........................................................................ [ 43%]\n........................................................................ [ 57%]\n........................................................................ [ 71%]\n........................................................................ [ 86%]\n.....................................................................    [100%]\n- generated xml file: /Users/ismailtatli/ShopSense/artifacts/phase04_verification/wheel_pytest.xml -\n501 passed in 139.26s (0:02:19)\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:31:41.128010+00:00",
+    "seconds": 0.0861396249383688,
+    "exit_code": 0,
+    "combined_output": "All checks passed!\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "started_utc": "2026-11-07T08:31:41.263375+00:00",
+    "seconds": 0.026788500137627125,
+    "exit_code": 0,
+    "combined_output": "81 files already formatted\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "-m",
+      "build",
+      "--sdist",
+      "--no-isolation",
+      "--outdir",
+      "artifacts/phase04_verification/dist"
+    ],
+    "started_utc": "2026-11-07T08:32:36.510162+00:00",
+    "seconds": 0.48772712517529726,
+    "exit_code": 0,
+    "combined_output": "* Getting build dependencies for sdist...\nrunning egg_info\nwriting src/shopsense.egg-info/PKG-INFO\nwriting dependency_links to src/shopsense.egg-info/dependency_links.txt\nwriting entry points to src/shopsense.egg-info/entry_points.txt\nwriting requirements to src/shopsense.egg-info/requires.txt\nwriting top-level names to src/shopsense.egg-info/top_level.txt\nreading manifest file 'src/shopsense.egg-info/SOURCES.txt'\nreading manifest template 'MANIFEST.in'\nwriting manifest file 'src/shopsense.egg-info/SOURCES.txt'\n* Building sdist...\nrunning sdist\nrunning egg_info\nwriting src/shopsense.egg-info/PKG-INFO\nwriting dependency_links to src/shopsense.egg-info/dependency_links.txt\nwriting entry points to src/shopsense.egg-info/entry_points.txt\nwriting requirements to src/shopsense.egg-info/requires.txt\nwriting top-level names to src/shopsense.egg-info/top_level.txt\nreading manifest file 'src/shopsense.egg-info/SOURCES.txt'\nreading manifest template 'MANIFEST.in'\nwriting manifest file 'src/shopsense.egg-info/SOURCES.txt'\nrunning check\ncreating shopsense-0.3.1\ncreating shopsense-0.3.1/configs\ncreating shopsense-0.3.1/docs\ncreating shopsense-0.3.1/requirements\ncreating shopsense-0.3.1/scripts\ncreating shopsense-0.3.1/src/shopsense\ncreating shopsense-0.3.1/src/shopsense.egg-info\ncreating shopsense-0.3.1/tests\ncopying files to shopsense-0.3.1...\ncopying .python-version -> shopsense-0.3.1\ncopying AGENTS.md -> shopsense-0.3.1\ncopying MANIFEST.in -> shopsense-0.3.1\ncopying README.md -> shopsense-0.3.1\ncopying pyproject.toml -> shopsense-0.3.1\ncopying configs/evaluation-v1.toml -> shopsense-0.3.1/configs\ncopying configs/experiment.toml -> shopsense-0.3.1/configs\ncopying configs/modeling-v1.toml -> shopsense-0.3.1/configs\ncopying configs/modeling-v2.toml -> shopsense-0.3.1/configs\ncopying configs/training-v1.toml -> shopsense-0.3.1/configs\ncopying configs/training-v2.toml -> shopsense-0.3.1/configs\ncopying docs/DATA_DICTIONARY.md -> shopsense-0.3.1/docs\ncopying docs/DATA_PROVENANCE.md -> shopsense-0.3.1/docs\ncopying docs/EXPERIMENT_PROTOCOL.md -> shopsense-0.3.1/docs\ncopying docs/PHASE01_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE02_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03A_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03A_R1_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03A_R2_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03B_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03B_R1_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE03B_R2_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE04_COMPLETION.md -> shopsense-0.3.1/docs\ncopying docs/PHASE04_EVALUATION_PLAN.md -> shopsense-0.3.1/docs\ncopying docs/PROJECT_BLUEPRINT.md -> shopsense-0.3.1/docs\ncopying docs/SVC_AMENDMENT_V2.md -> shopsense-0.3.1/docs\ncopying requirements/phase01.lock -> shopsense-0.3.1/requirements\ncopying requirements/phase02.lock -> shopsense-0.3.1/requirements\ncopying requirements/phase03.lock -> shopsense-0.3.1/requirements\ncopying scripts/diagnose_mlp.py -> shopsense-0.3.1/scripts\ncopying scripts/diagnose_svc.py -> shopsense-0.3.1/scripts\ncopying scripts/evaluate_phase04.py -> shopsense-0.3.1/scripts\ncopying scripts/finalize_phase03b_r2.py -> shopsense-0.3.1/scripts\ncopying scripts/run_phase03b.py -> shopsense-0.3.1/scripts\ncopying scripts/run_phase03b_r2.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_offline.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase02.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase03.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase03b.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase03b_r2.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase03r2.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_phase04.py -> shopsense-0.3.1/scripts\ncopying scripts/verify_svc_diagnostic.py -> shopsense-0.3.1/scripts\ncopying src/shopsense/__init__.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/artifacts.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/audit.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/cli.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/data.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/eda.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/evaluation.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/evaluation_figures.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/finalization.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/mlp_diagnostic.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/modeling.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/optimization.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/preprocessing.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/recovery.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/schema.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/scoring.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/search.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/split.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/svc_diagnostic.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/svc_recovery.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/training.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense/visualization.py -> shopsense-0.3.1/src/shopsense\ncopying src/shopsense.egg-info/PKG-INFO -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/SOURCES.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/dependency_links.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/entry_points.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/requires.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying src/shopsense.egg-info/top_level.txt -> shopsense-0.3.1/src/shopsense.egg-info\ncopying tests/conftest.py -> shopsense-0.3.1/tests\ncopying tests/test_artifacts.py -> shopsense-0.3.1/tests\ncopying tests/test_audit.py -> shopsense-0.3.1/tests\ncopying tests/test_cli.py -> shopsense-0.3.1/tests\ncopying tests/test_data.py -> shopsense-0.3.1/tests\ncopying tests/test_eda.py -> shopsense-0.3.1/tests\ncopying tests/test_evaluation.py -> shopsense-0.3.1/tests\ncopying tests/test_evaluation_figures.py -> shopsense-0.3.1/tests\ncopying tests/test_finalization.py -> shopsense-0.3.1/tests\ncopying tests/test_mlp_diagnostic.py -> shopsense-0.3.1/tests\ncopying tests/test_modeling.py -> shopsense-0.3.1/tests\ncopying tests/test_optimization.py -> shopsense-0.3.1/tests\ncopying tests/test_phase02_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_phase03_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_phase03b_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_phase04_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_preprocessing.py -> shopsense-0.3.1/tests\ncopying tests/test_r2_integration.py -> shopsense-0.3.1/tests\ncopying tests/test_r2_search.py -> shopsense-0.3.1/tests\ncopying tests/test_raw_dataset.py -> shopsense-0.3.1/tests\ncopying tests/test_recovery.py -> shopsense-0.3.1/tests\ncopying tests/test_schema.py -> shopsense-0.3.1/tests\ncopying tests/test_scoring.py -> shopsense-0.3.1/tests\ncopying tests/test_search.py -> shopsense-0.3.1/tests\ncopying tests/test_split.py -> shopsense-0.3.1/tests\ncopying tests/test_svc_diagnostic.py -> shopsense-0.3.1/tests\ncopying tests/test_training.py -> shopsense-0.3.1/tests\ncopying src/shopsense.egg-info/SOURCES.txt -> shopsense-0.3.1/src/shopsense.egg-info\nWriting shopsense-0.3.1/setup.cfg\nCreating tar archive\nremoving 'shopsense-0.3.1' (and everything under it)\nSuccessfully built shopsense-0.3.1.tar.gz\n"
+  },
+  {
+    "argv": [
+      ".venv/bin/python",
+      "/private/tmp/shopsense-phase04-final-proof.py"
+    ],
+    "started_utc": "2026-11-07T08:32:39.665822+00:00",
+    "seconds": 70.56862441729754,
+    "exit_code": 0,
+    "combined_output": "{\"archive_members_verified\": 1618, \"class_support\": {\"0\": 2084, \"1\": 382}, \"completion\": \"PHASE04_COMPLETE\", \"derived_files\": 37, \"evaluation_files\": 60, \"evaluation_id\": \"d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb\", \"experiment_id\": \"8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d\", \"historical_files_unchanged\": 1617, \"holdout_fit_calls\": 0, \"inference_warnings\": 0, \"installed_wheel_source_modules_verified\": 22, \"models\": 10, \"native_predict_calls_in_authorized_evaluation\": 10, \"new_predictions_in_final_proof\": 0, \"no_commit_push_upload_deploy\": true, \"pdf_figures\": 12, \"phase05_started\": false, \"png_figures\": 12, \"primary_model_id\": \"21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4\", \"ranking_score_calls_in_authorized_evaluation\": 10, \"retuning\": false, \"rows\": 2466, \"status\": \"PASS\", \"unchanged_pipeline_states\": 10}\n"
+  }
+]

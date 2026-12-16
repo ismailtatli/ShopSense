@@ -1,0 +1,64 @@
+{
+  "record": {
+    "candidate": {
+      "base": 1,
+      "candidate_id": "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "unweighted"
+    },
+    "fit_seconds": 1.2159569999203086,
+    "manifest_sha256": "547aa3035bfa7c49dfe068686af4281cc7682fe20da976d36ca5f00b012fa8f9",
+    "model_directory": "models/4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+    "optimization": {
+      "eligible": true,
+      "error": null,
+      "finite_parameters_and_preprocessing": true,
+      "fit_seconds": 1.2159569999203086,
+      "fit_status": 0,
+      "n_iter": [
+        16939
+      ],
+      "n_support": [
+        1325,
+        1136
+      ],
+      "observation_scope": "final_parameters_preprocessing_and_outputs",
+      "policy": {
+        "early_stopping": false,
+        "max_iter": 1000,
+        "name": "mlp_bounded_finite",
+        "random_state": 42,
+        "version": 1,
+        "warm_start": false
+      },
+      "solver_policy": {
+        "convergence_warning_eligible": false,
+        "max_iter": 300000,
+        "name": "svc_strict_solver",
+        "require_fit_status_zero": true,
+        "version": 2
+      },
+      "status": "SUCCESS",
+      "stop_reason": "solver_stopping_criterion_met",
+      "warnings": []
+    },
+    "roundtrip": {
+      "prediction_sha256": "5d1020d3d0e33a8044fe5c1bc2d7f7e403400a4a6f734dc48a05c3afa9b0116c",
+      "row_ids_sha256": "322beb3a272574ac28215aa06f33a95100297438f8588aae12e792dd56497891",
+      "score_type": "decision_margin",
+      "scores_sha256": "6c5e83514ff77787e6dbec49375a1720b2967c25917ac55155ba70f571acce98",
+      "training_probe_rows": 32
+    },
+    "selection_sha256": "decea2dbdb73aa3b31a64615494ab5db12d9cd9dd9cd88ef0498281f1ea49276",
+    "status": "SUCCESS",
+    "wall_seconds": 2.9480545839760453,
+    "warnings": []
+  },
+  "schema_version": 1,
+  "sha256": "a550367f0c0762adb9f5516c18babc304dec569c603e849b8e6d66bcc5bdfc7b"
+}

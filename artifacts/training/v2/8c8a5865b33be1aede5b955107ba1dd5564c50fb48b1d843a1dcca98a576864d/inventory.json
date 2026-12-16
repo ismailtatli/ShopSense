@@ -1,0 +1,1232 @@
+{
+  "assignment_sha256": "d98929746dafd7de10f6a536f39cbf61dce23962c7d85638181ce23eac4c7568",
+  "budget": {
+    "candidates": 66,
+    "dummy_cv_fits": 10,
+    "final_refits": 10,
+    "preflight_fits": 4,
+    "principal_cv_fits": 320,
+    "total_fits": 340
+  },
+  "candidates": [
+    {
+      "base": 0,
+      "candidate_id": "c146484c4aedb6eb575f0cc88873da0e95ae44d1d35d9a6c82010c8215c7d1a6",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "cec4e8e1e7757006f132c35427af517835b84f2c1ed7ac01da2fd60f30b5ed9f",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "e133fb27d324dc28304d522a9d27f055708dc159bd78ed520781d68c1ec27781",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "aac1b24b76b96c8357ad32bd7ca1306ab06578ec37f2d0fa6db9d3a2e492be55",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.0,
+        "max_depth": 6,
+        "min_samples_leaf": 5
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "e3cc3ee68d4f1a59c0066977adf9b4dd3bcb015fcc7e8d1639b6acd16dc90176",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "8f400415a85cb0dac54b39a2cc3fa2222101695f6e976d5cde209064fdcae3b7",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "c9e2c7323f6ecfc71ab01ad09ce1c4e3b6efe2120cbe44835913d45d86a6e04a",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "5cd0a9929f871608fc8bd31366d770958203048a06729cc6037fbb2e05b93474",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": null,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "e282cfab3416d0294a911000cf68b000bf0f3e505fb402b2e48306ea6ef14986",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 3,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "ca18f586c83fa514fa206cc96c985d290b0155579d6b8f11c9d92ba3370412fc",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 3,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "eef653e4cb754b561e89e31bb4d5ca618be29426c7a5a9aed4673872c546bb0a",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 3,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "d2ddb1c82a2bd80e726b9cecf598dd5763a2179ab16493e68f8b2277e4006994",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 3,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "740455a3ee058a70135e5aa9aa7336f690e8bac3dc3ed4ab2d06dc0efd7db039",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "f2badc03cbe52bc4cd7fe0aba2369e56b13ad31a2a64b722f1d375f9d4ec3156",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "cb0197abbf24f9ed8f295a4d467c17f7ee75764302d27a543e615775a5cb6d8b",
+      "family": "tree",
+      "feature_set": "full",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "5642f42832bf79883e985e9c9af400e5b79b758949666cb4636193c5ec6af8a6",
+      "family": "tree",
+      "feature_set": "without_PageValues",
+      "params": {
+        "ccp_alpha": 0.001,
+        "max_depth": 10,
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "39f78c0a4d5869ca5664bc63d2c329634d02c74b9cc62397638f9a0680146edf",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "95461f61c7e9d557ce2ab80351fc6deb6c6e29e5f15421dc966ba4ef8b09b495",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "3350fc3f8742a7e4887ed39da9d5de6cfbb21372f04bde73b39c2511f16ddc8e",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "ab50867834b3856965dd0a8ee4c528d94b338561d3c74b05b945722196d1d0c2",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 1.0,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "cb401e75fc6665d8ffb0c5770ffcf6ae9e2cb174a1d2b2b1d02b02cba78bac58",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "fcfd1a7bb87a24565bb268a8113599b85438260de3ad5af9bea19ba0495da397",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 10.0,
+        "gamma": 0.01
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "781af1067517461e5596568686acbb21d2941d633e4b8c6f5fb46635c409aa10",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "7fea2622a3fb19bc344037aa0ca076d9e6921e1a8a3762820bbf3619680bfa44",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "5ceaffae8ba6b7ee0ae2653b49173d1bac4cf5a6430d028aca6bfa764602690d",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "d82b6a52fbcfd07c2c6f5ace3339ee068048f11e7b6c123a867815b2c01a00b4",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 100.0,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "68947c0bc5dd63f72c30ed9341e5312b8c0a845665a9a8f7b3447a333507a529",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "8a447f23a6b82024203bc7820b397f072f86ae6a7d0caf270068adb72d5fce95",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale"
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "b516e52806db8b92e2d6a1c8e5ddf0f122ebc5ccda0ba079de936abee3a842ac",
+      "family": "svc",
+      "feature_set": "full",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "68e4ecba825194b07ca7ce2b2b506a4d33c13d121efaa2b02c00becbc1cf8181",
+      "family": "svc",
+      "feature_set": "without_PageValues",
+      "params": {
+        "C": 0.1,
+        "gamma": "scale"
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "ed730b4f33aef14f0c3af0b760371a89f11e1c1adb126dc6ca2c14b87d411c45",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "c1e8af2954991d5ddd6c2d0ec672ef8d4e4af6d770cb4c0610ccc08b30f88ab9",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "9f2480305f784c3f657f89449d2871bfcf0a57a611a69f881ffc53d5864546f9",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "453ec4345a66631a2543cfa18c9be268784a66f375f8dc2316a3a773119dd289",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "380b8ceeab0d6d68622c33a1b1d7d3daed21649bbcb7f9455d6f92521e9a952c",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "688d4938621de35f102906982473f44a2b210794c2b8ccc7b6ff103cd7437763",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "450d9775a9071a98e13ae241406f2031b355561136d30ff445823f864d630da8",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "4212f1a39e300271016f5349f7a1feeff4291845aaf92687f01fa29072be009c",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.0003
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "5e8957fed1195ece7503e2a10db4e726ce99ce68080c514fe781527c048a70ac",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "6c8b14f0fb7b58a23dacfb9ad0a0073eef8b73e8f733cd7580182742aa24a85e",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "af4decccca72796696e080808e97281f0b69e3ab876d3c1042628824fe910a23",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "94c4a982addb3b4e4c3275b85c27c46e9f62aee92059718c67c895663f420185",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "5c586ef4e60fe8592c1bb38e23511c6b76b20f36eb07154e768dfbbec5214164",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "50974e35c0469214602df0bacbe5022aabd639f905dd51e7fa9c021c78cfc862",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "a81a90ef42060ae97890396a4926044fa3bcb204761f24bdb380318d85f675ac",
+      "family": "mlp",
+      "feature_set": "full",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "29dc511b73d0058c0a50d03c5e0679320999653c72fd19c011b2af07eddc81ff",
+      "family": "mlp",
+      "feature_set": "without_PageValues",
+      "params": {
+        "alpha": 0.0001,
+        "hidden_layer_sizes": [
+          32,
+          16
+        ],
+        "learning_rate_init": 0.001
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "406376d05fa7442621d0c816ee90af620fa617995ac9e9552607e5ee9bbf1495",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "9af6bf82948aa5c232f1fc371e60aca12c33e4ae8d1707ef650bc3f13d4dbefb",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "7b923b1d0197a91032f42c7b140125cc91a37af6e5d4ffdbc10002da81e683d5",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "ecc38b02cf8fbeeb922298bd65af3d7d2a226afd8932359368efaca7bdce1b5d",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": null,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "a2049ea8f890db7651e284d2e129ed752b10bdce6ab94a43ffea4f65ca9f3996",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "d91a54c00881d7a70317bd7b6b58c2a422d2b1888e06ecc2f169af7ae6c3a4e5",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 1,
+      "candidate_id": "d71f7e13b54d98b9b7d797525473eabeb615995ae713afdd5542b9ed29689fc5",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 1,
+      "candidate_id": "09f1e9e93993e22d15b02cc66ae4261a9133dcb784ac29efafbc1cf787fe824c",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 1
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "da38e96ad6e230904365a6b8ef4896b71736ed99c914ecaccd7e2e9fc0094459",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "c12a7da29086eeaf37b7b5378cb7976a5e080c33436f5128439876b4458461a7",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 2,
+      "candidate_id": "5469d28a0a3054036bed304273697c20f86d18e1f1434d9e02211a43be42f592",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 2,
+      "candidate_id": "52db14e75fdee575c4884e21ad47e89c33d14d5b386f07d3ab5df437c63f72d0",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": "sqrt",
+        "min_samples_leaf": 3
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "21f1df6b5693cfe0557c2aa28effc7a354f0428e2fb470f80df087e08cd8e1d4",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "f2e81747a5d10274af50880c36136e330098b9d88d092a062d95b578c4bb2930",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "weighting": "unweighted"
+    },
+    {
+      "base": 3,
+      "candidate_id": "bc0d5f7425acf0c7c1ae16d9bdcac4584ffc2a11243e612db769bea641adb384",
+      "family": "forest",
+      "feature_set": "full",
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 3,
+      "candidate_id": "4c1f69da31232c05e6b514972db3507af51f7898ef25a59934ba43fd83f792a6",
+      "family": "forest",
+      "feature_set": "without_PageValues",
+      "params": {
+        "max_depth": 8,
+        "max_features": 0.5,
+        "min_samples_leaf": 10
+      },
+      "weighting": "balanced"
+    },
+    {
+      "base": 0,
+      "candidate_id": "2ef00cd3e1140538c2835dd7d57405967c20d8929eba446dc31d9308d5dd0cbb",
+      "family": "dummy",
+      "feature_set": "full",
+      "params": {},
+      "weighting": "unweighted"
+    },
+    {
+      "base": 0,
+      "candidate_id": "c1400d383853c91df7cac43723220984bc12b9e1b66c60857f507b002e3d9621",
+      "family": "dummy",
+      "feature_set": "without_PageValues",
+      "params": {},
+      "weighting": "unweighted"
+    }
+  ],
+  "code_sha256": {
+    "artifacts.py": "2e159fd8198b00ee604e1ac577e9b7f1b23aa119d95391fde89250589087dfa8",
+    "modeling.py": "b167402b7f9c040b5aa86baaa110c8dc01b6333ead2b0f839b693695a79700ac",
+    "optimization.py": "f58af3c8c2aa29edf576c065dba3315b70d4d07d714376c7d20cffe8c98d0948",
+    "preprocessing.py": "f0000065c653c8784b5dca7f384b284ccebe2c5c8dcfd21df6e9f54397459f0a",
+    "schema.py": "a026f536d7a27f2e5671cc743d120b604da23972afabbfef8d6a3cde13e34b9b",
+    "scoring.py": "5d984c48e3e6b6e9c6e1ff933590b0a7ddc7f522858693f198b7e8cb6e3655a5",
+    "search.py": "01ac79aaa80ee0b6abb42d90b004dd623af6ce15193fe6135f6762ad5cd5eddf",
+    "split.py": "107082eaeabe52093931140b032bb96bc9ee7867bf526d85d2bb2f468b015a43"
+  },
+  "config": {
+    "base_configurations": 4,
+    "cv_folds": 5,
+    "driver_sha256": {
+      "training.py": "410b63b4023e47914960e3101e56cce03285979345e618df18766f080d0ae747"
+    },
+    "execution": "full_training",
+    "experiment_config": "configs/experiment.toml",
+    "feature_sets": [
+      "full",
+      "without_PageValues"
+    ],
+    "global_seconds": 10800,
+    "limits": {
+      "dummy": 120,
+      "forest": 180,
+      "mlp": 300,
+      "svc": 300,
+      "tree": 120
+    },
+    "optimization": {
+      "early_stopping": false,
+      "max_iter": 1000,
+      "name": "mlp_bounded_finite",
+      "random_state": 42,
+      "version": 1,
+      "warm_start": false
+    },
+    "output": "artifacts/training/v2",
+    "phase": "3B-R2",
+    "phase3b_execution": {
+      "cv_fits": 330,
+      "execution": "full_training",
+      "global_seconds": 10800,
+      "modeling_config": "configs/modeling-v2.toml",
+      "output": "artifacts/training/v1",
+      "phase": "3B",
+      "refits": 10,
+      "schema_version": 1,
+      "seed": 42,
+      "selection_metric": "average_precision",
+      "tie_tolerance": 1e-12
+    },
+    "preflight_fold": 0,
+    "recovery": {
+      "adapter_sha256": {
+        "recovery.py": "9af4e57cdcea616672e308a18be147267a29b0c98faed4dbbaf4964624ca2bb8",
+        "svc_recovery.py": "5aa7484e8d8179b4646ce83f86c3d970d3c6acb2e1af230f3524c02823069739"
+      },
+      "contract": {
+        "equivalence_atol": 0.0,
+        "equivalence_fold": 0,
+        "equivalence_rtol": 0.0,
+        "global_seconds": 10800,
+        "output": "artifacts/training/v2",
+        "parent_config": "configs/training-v1.toml",
+        "parent_experiment": "c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28",
+        "phase": "3B-R2",
+        "reuse_svc": 45,
+        "reuse_tree": 80,
+        "schema_version": 1,
+        "svc_max_iter": 300000
+      },
+      "diagnostic_sha256": "ed65642af470f28882b65ea34ca78bd0a504f1e4b9568836faa08ecc47690184",
+      "equivalence_plan": [
+        {
+          "candidate_id": "3350fc3f8742a7e4887ed39da9d5de6cfbb21372f04bde73b39c2511f16ddc8e",
+          "fold": 0,
+          "origin_sha256": "813fdda2e575dbb9505385cddf14714088d1b877fb009599975bd71a998c8055"
+        },
+        {
+          "candidate_id": "39f78c0a4d5869ca5664bc63d2c329634d02c74b9cc62397638f9a0680146edf",
+          "fold": 0,
+          "origin_sha256": "4fdfd06a05b5a241ee9c26258d087dfaa17d447a6bb55252f7ecc210afa6bec5"
+        },
+        {
+          "candidate_id": "4c959dd1ff2a6d88fc41be04a6dfde0b2d806c3386aa26fabac386ea93a30d87",
+          "fold": 0,
+          "origin_sha256": "96f4dc025ee7427ddd126d03142c1faa905af528065307012cb4fadf148cc8be"
+        },
+        {
+          "candidate_id": "781af1067517461e5596568686acbb21d2941d633e4b8c6f5fb46635c409aa10",
+          "fold": 0,
+          "origin_sha256": "56f4cc59b21e1e17f7d3dd8d206f7e7b5662a5a9b46bcdefd1396ac34e1f2515"
+        },
+        {
+          "candidate_id": "95461f61c7e9d557ce2ab80351fc6deb6c6e29e5f15421dc966ba4ef8b09b495",
+          "fold": 0,
+          "origin_sha256": "93dc86581be2d6373bb86d56f0308eced85c2365a9d3ead7f962d2cf763cfd48"
+        },
+        {
+          "candidate_id": "ab50867834b3856965dd0a8ee4c528d94b338561d3c74b05b945722196d1d0c2",
+          "fold": 0,
+          "origin_sha256": "ed1100d2a83916811771be6cc6b1841a774d6e8cadf616c2e795bd7ad776d78d"
+        },
+        {
+          "candidate_id": "cb401e75fc6665d8ffb0c5770ffcf6ae9e2cb174a1d2b2b1d02b02cba78bac58",
+          "fold": 0,
+          "origin_sha256": "d736847cb5c7868fbef1d246fdebbb92521af5661ff18cb8c204a710d16167ca"
+        },
+        {
+          "candidate_id": "f60a847117c82b4ea80b164a4b0364bbdb28195c3665550bfc801df5232cf9f4",
+          "fold": 0,
+          "origin_sha256": "20207a4c2ff6e3ab207b5e6e8e117a85fc5cf4dec6efa00db88cd842d984c1e4"
+        },
+        {
+          "candidate_id": "fcfd1a7bb87a24565bb268a8113599b85438260de3ad5af9bea19ba0495da397",
+          "fold": 0,
+          "origin_sha256": "153e6a240bd0adf328cd6c8d62870cf0e78a02a711c0ad5757598a35fc12d4a9"
+        }
+      ],
+      "historical_checkpoint_sha256": {
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/0154df646c138f19c493fd16514bf4bb6dc1ce957cbb8054eb3458b7a74634d5.json": "06a7f69bac6e568e8440650e925843feefb3c76a34f1e7eba1ad7a9bb02ca77a",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/053ab05480ee9eda75af03a78e9b4a1aa5bfa8afd23ff138940b1ebf95e0edc3.json": "679b1385dd51ef496c1f18ba9eb824860b28893dabd64bb1154904fb18a9303d",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/083741282ab3c85a592cb027fbaee372dd987ecf1e520703fd529390d4965e1a.json": "0b1e0d6c405b6612b8eea80eb02c369df076c7e1098073bce723e1220a54d699",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/0fc880744bb289f05784146d17275858590c1e54cbc0aaf3f5a7be3ba1bc48ca.json": "7d7ccb5d28585c6077ec11c53e5522e1951fdc6163c426e466eb75258238018e",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/1063c4a9fdd92074ad2649844bbdd5df59a71d6a6676b66855f14d20fd0c0143.json": "ffeedac3d882c2c228fbdde71e4d3ca46002a550e76719e11597e1c4a3adb0d4",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/120f8d39b79bbc9bfb56fbf8caccc1712fd2752b2398494c364acf25f51e6042.json": "4ec5578c773a60103185849c672e005bc501840388056db06180c62ea3c06da4",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/12c67c52bfc4aaf38c95cf8634ce046f8635ac1ba6ce1aead76a98bd1fd936b9.json": "280a62ed32079f215966561317920a5dd28303b1cd012d5ba86b77c58a2cbae7",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/12c8e6ec7413dac1bccea0bd648663b21d1f22c76c8f492a541fbbc0b8aac1d8.json": "8a0b6235b9b03ee1536f876d6a41450c64be919609900b16ec0e47f34ad8cef3",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/16dd080b6a8e2f8ac1e9357151cd69ec48368d86cc2f7fc19596682ee0b54274.json": "5212254d4211feef9739e1f80b1ce0892e7591264708906c107e814a4d33c949",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/1a6f7382cd10fd0385ae7100100d2eb4b712eb5e496ef745841a253a24589b99.json": "2a9845dba3b7f89006bbeb493879e6b6c7201828e4e46fd4f03457b97652034d",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/1af6188f35f929214057ff99436c6684c0dd5290981cc9b6f03e84a267af5336.json": "d9a5aa7158f89d771dff854e511c4bf548c3035cdab755b5bf8e9861d87160ae",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/1f2700624432f9296cc4c672b452dbd645adfae99469ff0ed415bbf23bce6c7f.json": "56f4cc59b21e1e17f7d3dd8d206f7e7b5662a5a9b46bcdefd1396ac34e1f2515",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/224e5b23d9471cf14c83737fb708f5bb16cae343a837d412334aeb535eb3f494.json": "20207a4c2ff6e3ab207b5e6e8e117a85fc5cf4dec6efa00db88cd842d984c1e4",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/23f3035fe5dfc4663a07a68f8c38bdbd555add6f917b9af01c10be1f3a90d175.json": "25ebe9851a4a59630522d2907e8154a3b47576dca4b0ea41ee98f9307666f044",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/254d49a96ba663c106b3169f8855a4b7037db79365bc89e69da254d78e77a940.json": "b39b55d5bf69c8a6db9cfc41e9bc453045e1331e591f460d647a1af39402b3f1",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/267b8c369a8fb2c67ea59069f050fef5d60536b81a49385d92dd58639593139c.json": "b3b0681cbb8f908c7d9750c8d0c6ab7ce297653cd165f9bbc6e15988a4f6f9c3",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/2b05ddb9170699e3fdddc8c3b5c98cf3c62a7ca4a7f250e6bdb0ccb464c5d766.json": "3d7ae9646487d87fb2e4c49c0fd14145b6569b2ed58c16c66a606080dd21b6e1",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/2b70417708af8458461fcf2f078b69ebe36b84f306d84d0eccd8ab18aee19d6c.json": "233a2304d54a05765a932349410b9595d82b8ca05a2c68dfa38430a82a1aa137",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/2c57177f6f4bd8f119de6f021ae7f6a2053d6658feff3df29680b47d1e917eff.json": "46ead5c91706cd63a620a41df066ff38724dc83daf7376e0e16704ec89c24a88",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/2d29a076df1f39c38c21abb7dd10d6ca7eb4561c5b5801dc25e308c0af824acf.json": "575783a016db459e9b4539c3294caa89985aef58e8f34c6b1bc9379642cd7b79",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/2d904d87610d0e4641a661e335d7c9a06feeacad8d5e02fbb3e3e5f1204f96ef.json": "470a574ab0dfb79b78c5a3d2b475e741106435c00939e02ba9d11d33bc4b3e8c",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/2fead2f24dce3fa527fdffc7244435d56636af099c2e3e788ac14bc63235987a.json": "4092d873af673f945be17c675c8b381f54a9b58070919fc613cf094c9f8590e1",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/30c6857b0c2c3d75d495cf89148255f906e7b890058df6089f4d048ceb3a7684.json": "678fc9419b414f1fdbab5d503d453bce674313deaf5aa4156e6b751abb44c6f7",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/31889aa68b0e037ce507ea8734b4daf01779df9c138950419987646830df201b.json": "f4accc8afcdfceb8a243f56539cc52393484e0e3524b687a2d8f809285f338d6",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/318d155fc35f3331fcd90910b44f1aa6218ea8a4a8994331e2632bb4c1a8e357.json": "90ff1395282874e5b5ef665a5740c39486815608c9558bf73e55a8ce6663ffa6",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/31f861bd73d2d4e0622374e0a38a1bdbb0c4a9a0d7a96ea28a236e742603b842.json": "f775d89e6e815c3dfba6d627de6278f01e7f5d921e6bbe129c7448596e37d97f",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/330bc9cc8b28adf06182d6ccaf353ee40e7e0155368f0d34f2229a7fbc9f1dd1.json": "bb7dc72f9255f9adc81a220fd1a3e7ec4bfe205139b66128ac4eed168ef3466e",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/372f35833ecb4e7eaf03eaf538e8aa91f852f840b4609669a37e8ac7753a378e.json": "f3320580254b2a288d9090609707d4d81cf6803f0733ace2508781df4f1729a0",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/37a23db78fa9e3a4a97fa3d0dc1cd04d9f94550037e08b42e38acfeaeb1fb14c.json": "153e6a240bd0adf328cd6c8d62870cf0e78a02a711c0ad5757598a35fc12d4a9",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/38ee89a6db6604d0903662685e67bc3db1cc78d01fc9429631a818add9195cf6.json": "536573ff5c33c307917dd36b331f8e72668ce186724fe1bf4813b2c44390f86b",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/398987870c32f2155c339200d893e6f80ee329f292231564d6c2907843d5ff13.json": "5e179e782c4038c7bb11b9f6d966c97ecc03fcde4d7635e0cad508bb0f4a7e19",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/3ca246efac7e0158b3d1bc6aab886c30a09fd00b5a9db039348a95d6ffa228bb.json": "a8aaae3a2f746254aedd227628985650abeddd3754ad8bf8d9bb2f0ead12cd9b",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/423efcefb3c349548b101d0f646fb6e83d851a501b5da346e5c149ccbb9e5644.json": "48b221cbe575bea25d150d7e8f4d32aa9f6b288e3765cc2ef152079d722cd487",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/438c952d0a5c75106e79c688b6a0236633cca7f11e756de32cbc729c956ab641.json": "85f0f91a86036e0cce78e3fec317e350ff263d827713fa0ca7830e9e963fa913",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/44ba5e1003ba80e9736f780c1c2de9a6486308bfbf2002a18b15e46341b06af6.json": "2a828d10955443ffb7d55c7f97537513d0c6226b422c141ee669d56933c25bc0",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/44cd94e4839431bb43ceed089b101423777086b53a3602202dc950085cf4e570.json": "d01b7cac4ae9500787f24e9ee9aea5f5a87463f93b4c49930a33cafd9ab58182",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/458530bd36dcd4e6737ecbe7ac80d84497bdafc4512b9b07224db3cdb0fc1484.json": "29ddfbe2e7a363ae2bfb90fc2026b890c5fbbcc98d4abedb6e4a35da061f324f",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/4788b2c71af3f13284e111f58a9d1b714e59dc37569867695b65bde2b810fe01.json": "8a9c66b4c39fe699c4613b83fffa0846cab997c480f5fa4492786be702499d3c",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/48471e9f689441f216332221751c1ce9f4c59855bb31cf3e9a0cc71d5f455283.json": "1fa8bf7ff2d48a9abb6da718d09f201e140d5bdaba01376a85695dc825867f33",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/4a2b818a23d9a08e441d65bfe3253e0765d2a33ca2255158f71544ec9e69b4d3.json": "0e3048d6c95d0e19fc4217c8c62b67cc82c8c21a3e64d8db8548019e3f045059",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/4b5795e64ada047c5af53e12ac5f6c70113d854c2bd23e57bf8cce1fb7023664.json": "76ad7b463e1b49d41246fc4b2d02a62eb50701f6e619b8a153243831279a250e",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/4f7a38771335353007b2ef39af16d6e958952a661040de845a6f84090be8d317.json": "561ac46563e9bdddafc93ce375c3b8cffd4169e13b496b5cc0de9e54786cb578",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/521702c4618829fd9943dd92f9636c66e2412709fd9644261934492e1ea12eae.json": "40a15407f2a2623f1538a9ac452e6fbbca3b7f2fccca3246154066dafdb7df85",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/5286666de611745acc4c81cace5fcba9b0330a4f9fee9e29b7c46a36167b8589.json": "cb3ef237c1725d4019574d9fdc6b17b668d38c98f8f08f3703b9eb367480184a",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/555c52770c0c8a3044220c5819f0c7d89a6cddc6e460be69bcb7008f0aaa065b.json": "ebed431dfcc873ac9e8a3057c6378b9a0df1273dbc37cea636e304e8ac66658b",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/5855d07f48c48abb982fe2ba6a17eebc9befa9be347c93f982b5fba4f92fe76c.json": "62856e3ae5ff34aa1a75829181e74a00c6fe209aa99e211d08f6e4687411d12a",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/58dd766db8938b2e50107e228dcc922888c87a65e8d6606e4732d380682aefdf.json": "6b6a9a08da5ae557bdc4309481a4d7db219243942c2fe3e48f3544dcf2c2ada3",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/59d3135ac5d5cc161fc88a03a346d87d0e3e8b0c3ce63230d236282ed0a1f494.json": "39d45220910065ba629fecbbe8c95d9011561229f2c5521c0ac41e2462fd0e70",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/5d44eab05f18fbdab1fb8abe8715aacbb2b6f665fafe4dd7fbb665b77f888d00.json": "574cdff00e610169d959dda847c5e323eb87ed2bd18a0b1d4b9a0fd2dfc58dcb",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/653aa26f69d47d7fd5e1601d95db1c998bad044226ce48235108a75d2fcd430d.json": "4c518509da3791c5586c5333d8863673e5e0a550428b447c1cd414320c3b6559",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/6571c93d7980cf0dc4f589d0562f7a9c15a7f60e6e0bcfb17695010d8799e185.json": "844e57f96a6154513a449d5ef27c5edaeed2fb205c6ecc5394d729c8fccc93c6",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/65b3d930b00d8ccc2a7e926a7e2d9b638f0e905ff551e74d2661000d9fe3380f.json": "3e737ce8ab10d85cf11fcae013b1fe7788c4b4f3202c38ed2b8d973e21606fcc",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/65e96229b8170a51c46a9b60becc67e0a593fc668225b6631bb3102b40dee4b8.json": "cf0387fef0ffe558d15cf747ce6d3e7c96be92f905631245dcb93a52f4a70429",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/67288ffa01f78d2416493edca63858efbdf6bbc72ed8ed1d933ece3fdf8db5e6.json": "a79dd946ea0fd9ff8605adb393209b548718d38dcf726fcda06f591aa9951c67",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/67b5dcd7fdc1513c3fe06485a569d609c8ad50d472be828da91d87d067ffd646.json": "e8afc3cb3115ecf174802d50d6ead77ea133b1b58fd14c2fdc2873f5c2daa39d",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/67f0a6c4f0663e1cd3d83b6ad7722caeacc6870aea706fc7713978a9dc66aebb.json": "0764aa856fe6e50961bb4de289b416e169f04936a57e2e3cea1fb38672a8e595",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/690525715b51c914e04b858af7d8d434e58a9499990dba120671ee97815a672c.json": "725a9f6478b377009108343084ad5752cc715922533d7ae141a46ba5f3270f11",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/69a242a3e52e5c8871b1f9eab1cc4943816344f3610024dff912bdd5747a8321.json": "d5353565b92fee1e2ec5c4408d7aed96000ff8e2b74dc757f08a7f258b56a2ae",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/69f033e3c6cd1bbbe596e815905cf41555a6f4e9d472759d0196ff0390056bd6.json": "18ec972d6772c00c8b21a2433a10e822a2f9904ec118ea255c20dfbf25084e31",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/6a2e1b46a9c89f0482585dd5283465c564dfec6c5e99735cc53baaceed32855d.json": "927d7ad622dc23e7a1e7eec9a4b6c250ca6268728e9b6f2db586abced371e929",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/6c9dca9907ca2c97fbac647b5a9a46bdfa0a7c36e91ef70b257bb34a6fcc6823.json": "57305120be1e51b37c4fc63bbc07f4d3aba6293d4f563a5f81ed0f6e6798d8e2",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/6e0c19b893e008f3c1aebbfd4af5e380d7658f027ffa86471865a9aec1716af8.json": "5cdebb6459caaaae62dca74bbea9d9c551e8b7f8ae737f67167cdc90a88930d7",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/70f78703d69e19fd27170374b0b8f912db4481d1a96fdc6423e669d1aa5c849f.json": "f904669ff0bb81374866b00b93945c10940cf747eb8199598387e0c27a11add1",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/78555ee18c54894d7198396ed870ac5a6e0964ea21699bd7d4aa820d1477102e.json": "dc142a45873cce629156cfe2ef183a9e3ce5047f383963b3d50ad37cb8148377",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/7b26b1e8dcc7870cbd8a8154f1eb66fe69c8befd2de6af8f62174706dc65cd2f.json": "299032020b87e3fb0639f19037d80471327a2f141b6e16a336df0851a1157144",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/7dd0522dfb1f7af4c0bc547509978ca9e4389aba5c6d46492a9f10804babff8c.json": "2a464d0f59f2b7c5b9c8bccf7d824f6a171d8f477ed1ddee08a46b1c000e421f",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/7f9d70c42e6fbf887b31c83231fc7f0f4658c723384d4f8ef77794743c7fa5cc.json": "bc58c5adba35154c48af06293263ff8a16a3e59c40f576d1d77974adfa015849",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/7fe0e298cc43d06e5f51346b117c7ae46cc74ab1172c06229d8a2846c5085c42.json": "6d869aa24382e8a52a57037ef0a415556e211cb457e93f9a760cc360be5d48e4",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/80f183ce7402a0cb6cc7eef6ae9671928e0d78d2113bcc7a15790af05b6672e7.json": "86615f813ed8d85642155aaccbd79f582ec81b1a9b008ac98cd1b0d933ed8045",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/8147fffdc3a0f9158e07078036217b35e765474417538c2748ad382e390268d9.json": "620949f34ac327a8cc9c4dc0db993a9ceee4608eadb97c759b9394bed728ee84",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/84b657f77a61e83fced9f17395657f07d1b1c7438234154a55fa5b1c258d5ca2.json": "0d0471aaf00042a0f52f480fc47f6a9ee9913042a7f6c60dacc9c7dcb6c7965e",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/8a63a251bb3280b6c14fdf862d5fe342a267d0c1b8eef47f542d1f6839f5d467.json": "1f3e802744e756c96765d21395a040e970869363a6f03f9e9b1ccd2b7ccf6aae",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/8f1faed60c2f6b49c0b26e6b4d601d7e3bf935e86a500b91df8a3f4be1ff0274.json": "76370c4722b2339e76eefccd3bed49978a124878592a8646526c664b13af7fe8",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/90ad88797ace3180182ffc3fc2b619db350a34650a757d48812876bca6acdd61.json": "ed1100d2a83916811771be6cc6b1841a774d6e8cadf616c2e795bd7ad776d78d",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/91c98b0fdbbfed756b37f4e7804575416820e49203042d415298205906322522.json": "bac4465b51419be925c47f657f98c4a212734f063adc9337ba1aa09de3163838",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/93a056f71445105d37d0b5448825a2351b61e2b5bc65890ad91265364eb52e4d.json": "79ca6be5353d23738637c0bce13e10d93430e5a5f95346ba48cd9ff0af4e823c",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/96327bddfbb047f240e04ceb3c5e24c55c3a79d439d46b0e7ffcbb7759d05a1c.json": "96f4dc025ee7427ddd126d03142c1faa905af528065307012cb4fadf148cc8be",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/964dbc9e8dea45f55460014cd391ea2e5fb3643f0934404c325d3dab015b5d7c.json": "1b2e15dab7ee1bfc4ff54860417e2ac7388ba47085fb3bd269fa00d9338adf43",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/9876a2ae1d58beab9870690985b7b626e7344708693533e89c392f3a483b6bd4.json": "2504273d126883f171243a7acb7888094bebecb95496dba73c8524e5e343c71e",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/99c690e1d43605df4507ffe8d9a85656774e92346dddd3bf81a558ea6c65d119.json": "2b54f4b639c4bae9556e7682baa5b1ff91d8387568d46dc42f5da6742dfe32cc",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/9a467b883a4c5978bde320a06d002b53ee236a11e5a67df3483eab08c2e965da.json": "637ce2afd2f7fa13fc6783c1a7a02d527aea649dd7fb8e2732c8fe54239be51f",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/9a81d45d1277f66b4743b92e560f52377a62a93fb8c6e49deef57c5eb706d2d9.json": "e22de2d54292b7301c2e4f8eb0717c140cbf28abf7590d69764db8ad94023315",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/9b31180cb9d9ca780b5eda1afff0f4c1e8d8e556c3a86ec4b61a4cff03d57fda.json": "3988910756c47493a2c4047fd4c1d39d4c4e9da6876d19d84a2a793367dcb387",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/9b8ff2c0faf36ad61fc6a2a13bfe98edba9768e737eb2b8ed2a2bdafc0b7bbce.json": "192d6af1921fb3cb775288a5b2203909f2c4890b389153b69fd7a5168f67db62",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/9c9d3d6a4216fc65a4c3fbd0d7d2404caa6c481d5b4bb2c80ffebe085fece91f.json": "ed664bea6dfacf4b25e9cafd851e5c4b6e28a72ec178f447b8f765e2e285b22b",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/9cf4a28ab28536bdf5a6ab9443e1c151c161c53ba786a8e6e6b0a1cd59a33972.json": "4e737ba338e01008e703ed79d421d8438eeebcea5214b1f07ff04134862c46b0",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/9eaa407974463c1126857f28623014f4be63f0bf9305280f914b1a625f435ee4.json": "4d0b3679382aae9877b02b6db76e6856dedf93c7af32f18118da574d06cc15d1",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/a00d98f2df2380eb29d8f76497618fb07705d42d4659131e08f71c607b57ac62.json": "90eab1810a6a882acc5304d710c72fb6f900e2b11e13ddef598809e9bd1e9b3f",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/aa116f5d69e7abf0f8b5d1e49413ebd07a72b6fe7ac31c2c7c6db51ecd9a0db1.json": "ce2309dfa1403b02e61e254de83e7908105abc021d15f345b1d9b3c65d491a25",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/af36c5bc88563ce85e2d17c7476953147f8040ce1c96963149e560fc76225603.json": "02c824c5f7d3b1bdbf931edac86475d9f57c827998dc4c13eb4ac44a62f6f66b",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/afd86192a21ad9f5b0d268708978ed2c57a406f0d253eae7adcdae99b45e9898.json": "d736847cb5c7868fbef1d246fdebbb92521af5661ff18cb8c204a710d16167ca",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/b103b741d45c8a01601b15d1563ad68d80997d681096c5688334a251f6b20160.json": "69e972b07a1ed6bb50f29c9b43c96f262782115531ad95860c90a4265c5abed9",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/b2df825515de7ccdc6fc253fdc6cc9b0308778ca9438da0f51d8560e025029e7.json": "e791f7b86152575f9b98910f074dd5a4d948a402102e9afbd5f322bc2234dd64",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/b477aa3b0bb56cc1471238a9ce1ac18d7f88a2350c635ae0759798ba4401b09c.json": "b64011cc661e264aaf6ab04bd66e3c5c982c4c0d96fcdd157da4a52c80372f8e",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/b9cfaf83c3d0c5055dfa0a36fc110c7e11c0f2846da735b46332e8bf13943544.json": "bb6fe6e946d1fa352f7719a18e889b5932f6a5c8ff3204e66251f9974a276f04",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/bec36f58a5b4c205962bf718f0c199437b5800976aae01a4d9ebedaf9ddc69c5.json": "0f4ff2dd74819bddc2ca00ee39bd61e2b1efe2f9eaaf7ada5eb875e899088221",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/c2ed74d06f3708c030d3ffe87db406f222a7133c3bcf7a72cafedaa4837b8319.json": "4356cedfd38d6df05eae8b79c27b70df3f8bb2999818692805b289f999ad38b9",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/c77a00130b8ce7e0ba153bd0d29cf923936f539578702df233495be470b56e39.json": "1a4e8ef6411c4c8ee2438bc8942df33ee14e179aceec26dc13da4be487f107e1",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/cbb264a8f60baf26d32dce34828da65486bea01b8a6db344bb024fb4c082f49d.json": "51a0c2bf60ffb33de3720963898cd0560f14f994741b09041d337ecdb1da4dcd",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/cc40af3046871923d5c89255c95de64a2b69becad9e07c80df766f4814fe1c4a.json": "9703ff18b7af27b84f42239c35ac4e1e64d66994ce051f613fe6c947b08df8ce",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/cc71b3150e2099ab239f88ac8e3123de84061a3db5c1b272a0bfcecc22dea0eb.json": "d212a7020d21b57e9993a6b80a287d9fcc3f67264a99233108cf081d718105de",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/ccb201faf8a7597386fbe6ab018c9e6652ee59487e1071a433b6a648b8e0dd5f.json": "e2cd68deffc3a301abe14c4d3ce580027e2343f9b15a0dc2a3e2a5a39eb1be54",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/ce58fcec8a1140ac54d0a401cd3ae0b2534f79539da80f602db5ee1072992e1f.json": "42d4e27bbcae191db0d22f6523d98dec4142a5b514f0817e7b263cbfc320a755",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/d110ba22defe5e92fe53b0232666842654361c2aa63fc1a223e2295306f1439d.json": "a616372c11f914515a3e17790a55135d3d01405adb55ff0e7dbbbf3adbe4bbde",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/d64ae9685638b891ee97f69579d3763b2e514d98be7f81f2bc4d11e1889e1988.json": "764a1d96d161dbe6d69e2785bb684a6c8ffd56431419e64d321a0b14229f5604",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/d6d7e36fa51944249edb86b7792bec9e4279b54c7b42fc3a383d6cc05b17e97b.json": "d16e7764488f8855dce4acd41cba8458d3faaae7083c31e14ebf6cbf20f7c446",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/da78ef8bb0083cd58a6bd4e2bb2eba4ba16452c07333e1a45cb71b350913760d.json": "813fdda2e575dbb9505385cddf14714088d1b877fb009599975bd71a998c8055",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/dcf32e94e08ee81e6af97a0775e423a1481b6ba0e148bde15e646c6ba2a1b451.json": "15c0234099587c6b87cd5c3f49ce5554ba152b929b0d82cc3616b0ee18e79622",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/dfad3a7812f819ed1df305c310a9ed52a7dc24ea86105e0746987a4aac2d26dc.json": "9b8ea531d6c838b6a43cefc325ea6163e0962285c02dd7a4e93338bc9e03f506",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/e149451dc58695c2238ec9298f6c8166fe3768f821f7b5bbf8e8fd115a45a4e9.json": "cf04eb87e990ccfb975cd19fe5a59caa3b6f5b7a620e65421fe508859f66942b",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/e3f80f9def8aef4f7a64a68490661288677cd3f687030c66a0b099decc19db86.json": "5f066b6ed2c588f8eda2459fc510735b3c054e2a0da38a5215e7590ee18fd18b",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/e66a24baabe8280635b973800610c8edff5229b3863572b9882f860da39a5b7c.json": "869da1ff21f0478df550dbf864a32c42401adfa25ebae8a4b5ccdb227defcc37",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/e78d0540defe18953f10b8638ec6307004b8b94e62a11ee77184397bc455b8d3.json": "75392616a13ad5edf6736ec06b6dd45fa3604dec90a56c28bf6264ddf26d7deb",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/e87d1c4c8bb4a6cf1142310420eebe5a96f29810aafcaa67043e72ee803ec2aa.json": "47a71b1c6c92c651e01e085a19b1d0bc9cc5717317a4dd225d6e60e2cc892049",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/ea04549670b3fb9ff6e4b95507d0e7bd62a02e70f9df9813f41f9c520b96a485.json": "d2ef2ee3fc6dd5cbf8adca72e4a4ed3ed8e2352b2c8b62345b04e94b77e099cb",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/ea9068b7253d3150fc9aa825d25f9a2766ab31edaa7b23375b3d573342013b3f.json": "de21b8a5a9de4bbacfdcd480d7775b9cc2ad43882db1d56825d3bf53fc0a8d5c",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/eb007476454e21d664b67605e8fdb9bb58becaa1cd912e33012f01565c9a8272.json": "4fdfd06a05b5a241ee9c26258d087dfaa17d447a6bb55252f7ecc210afa6bec5",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/ef573896e3bbc1a4ba90a695b44f4687778e035f116d807e8f0b8d73dd34c26a.json": "8b4488c914b655fc0c9bcd4fda69d840484dedd01486949ea3695d1eb8d44728",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/f250c74a965fceb111cdb7ae0737b2b0ea3a1256906a8c00cd96c1095e386b85.json": "13982dc7c33b2e69692b4ad70226040458c15aaee7d4b2c2855a9286ac66e918",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/f3c515f47caf225fa6ccec6c0c6f14f7fc1acd8ef335556ff98e68d41f64a525.json": "c78eab5cdde983b1236e611e9f4425caa1f6298f9abdfcfdfbe6869cff86e2cd",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/f6da3324fbfd1979ec5b5df72afc23e15b85aee3975ac303591249cac96c2aa3.json": "594cd8667916d6ab73bf323c49ac8e9e86133713f17d0be619951dee944862ac",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/f79002c3786c633fdf9290151ad256cbb57b10bd30d89de18909fa429cf8ff5b.json": "8d25e098bc062e89d72dca0f6137c32fbfd874c35f292ec7283d5d6f38f6db59",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/f87d9537e141b434a185b5cf43b4662321c573ca4aec818ac6b7ae1d7a574dae.json": "5f452b8e22aade6cf10587444f0842aa7f51db3d75b01f7bfa42bf94ce5b2cbc",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/fa6d20d869a7e795ee15ffd9c7cbbd9b208e8ad7d0abab1e9a2dc07da246ebee.json": "93dc86581be2d6373bb86d56f0308eced85c2365a9d3ead7f962d2cf763cfd48",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/fac16d00c87067d14941eaf6f24c72e9b9405f479f91d9a84b781130b896bdf7.json": "4002f10b731b35d7096ca2efe473e966f9e67bf3fac41663fd7d930e97b8e6e1",
+        "/Users/ismailtatli/ShopSense/artifacts/training/v1/c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28/checkpoints/fe4da6f3c46e84993c1f6c7c09bacb232cdd839ec442d544c831ace6b744c813.json": "42a06329a9b083b67d93d7193bc08b8b1a3699fa941e02b43b347d86c4257006"
+      },
+      "installed_solver_sha256": {
+        "_base.py": "be4d5a830d357be28e2a85d6c80c208d8aa8536858a62e17cad50abf0f7fe62f",
+        "_libsvm.cpython-313-darwin.so": "3568066ecd0966d0b480085edddbd8828f866ad9d2e75ae3cff97c8bdf00deb6",
+        "_libsvm.pyx": "126c087b59c55f00f811028ad719deaf857e1b5bb82f968a5ae916bbbf240afb",
+        "src/libsvm/svm.cpp": "8e9c41f2e01ac93e07ece96fe8943699cfb7f0323e071d7321fb0032a666c3d6"
+      },
+      "parent_experiment_id": "c07c5a4be7dc4c6e2afaaae5747f88abce53831f2c89b49b354eefac683f1e28",
+      "parent_inventory_sha256": "c89eeadf0cc17c3377ed155a05a135123988cd5003abddd5a2483cef16191072",
+      "runner_sha256": "ca3590c7ff242d4dd3371f6da920dc87fb7a34c2dff49535f0b26b777368fe98",
+      "svc_policy": {
+        "convergence_warning_eligible": false,
+        "max_iter": 300000,
+        "name": "svc_strict_solver",
+        "require_fit_status_zero": true,
+        "version": 2
+      }
+    },
+    "schema_version": 2,
+    "seed": 42,
+    "selection_metric": "average_precision",
+    "spaces": {
+      "forest": {
+        "max_depth": [
+          8,
+          16,
+          "none"
+        ],
+        "max_features": [
+          "sqrt",
+          0.5
+        ],
+        "min_samples_leaf": [
+          1,
+          3,
+          10
+        ]
+      },
+      "mlp": {
+        "alpha": [
+          0.0001,
+          0.001,
+          0.01
+        ],
+        "hidden_layer_sizes": [
+          [
+            32
+          ],
+          [
+            64
+          ],
+          [
+            32,
+            16
+          ]
+        ],
+        "learning_rate_init": [
+          0.0003,
+          0.001
+        ]
+      },
+      "svc": {
+        "C": [
+          0.1,
+          1.0,
+          10.0,
+          100.0
+        ],
+        "gamma": [
+          "scale",
+          0.001,
+          0.01,
+          0.1
+        ]
+      },
+      "tree": {
+        "ccp_alpha": [
+          0.0,
+          0.001
+        ],
+        "max_depth": [
+          3,
+          6,
+          10,
+          "none"
+        ],
+        "min_samples_leaf": [
+          1,
+          5,
+          20,
+          50
+        ]
+      }
+    },
+    "threads": 1,
+    "tie_tolerance": 1e-12,
+    "weighting": [
+      "unweighted",
+      "balanced"
+    ]
+  },
+  "environment": {
+    "architecture": "arm64",
+    "packages": {
+      "build": "1.6.1",
+      "joblib": "1.6.0",
+      "matplotlib": "3.11.2",
+      "narwhals": "2.28.0",
+      "numpy": "2.5.4",
+      "pandas": "2.3.3",
+      "pip": "25.2",
+      "pytest": "8.4.2",
+      "ruff": "0.17.3",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "setuptools": "80.10.2",
+      "shopsense": "0.3.1",
+      "threadpoolctl": "3.8.0",
+      "ucimlrepo": "0.0.7",
+      "wheel": "0.48.0"
+    },
+    "platform": "darwin",
+    "python": "3.13.9"
+  },
+  "experiment_id": "8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d",
+  "folds": [
+    {
+      "fit_ids_sha256": "e3712fae19ba24ea4c726b0cd6a4cf132cc640adc51752947168baccc3afdf94",
+      "fit_rows": 7891,
+      "fold": 0,
+      "validation_ids_sha256": "c14473b53693a090b218313d2b3ebefee455850593ce8d667c24eb9b762c0ac0",
+      "validation_rows": 1973
+    },
+    {
+      "fit_ids_sha256": "8bd23c4f93013c44a9ccc84d8e0d158e0950ec3780fbe3baa8869f7cf8792aad",
+      "fit_rows": 7891,
+      "fold": 1,
+      "validation_ids_sha256": "957d498ed7ed27287fa4c04cc6fa3c9403c5c06c6851bc66e475b6596eb57904",
+      "validation_rows": 1973
+    },
+    {
+      "fit_ids_sha256": "90b6550794e8b4f1391c5be43865343e49c0591c3f8ab4932f081d7f85d0cced",
+      "fit_rows": 7891,
+      "fold": 2,
+      "validation_ids_sha256": "f2fc51e8dcd87a8018d9445b7aa593c99b2da1c479a5c3958ef653ae6647fb1e",
+      "validation_rows": 1973
+    },
+    {
+      "fit_ids_sha256": "3ea5dc79a11fdc7df170497095c5c35fc6d0eec19a88dd489b635b43bc6f386a",
+      "fit_rows": 7891,
+      "fold": 3,
+      "validation_ids_sha256": "ef22fa8d4d6cbf6881fdc5aaf3f06b74f4cba9b84dab247a03020edb4e59b81b",
+      "validation_rows": 1973
+    },
+    {
+      "fit_ids_sha256": "76448294057468369d54e0960a211c6b5000ecb91a3802647a9ea308db9cbe3b",
+      "fit_rows": 7892,
+      "fold": 4,
+      "validation_ids_sha256": "d94ee41b30d738441d08a6bea586f5a252a8e80ed5ee6d7cf0d609581965b5f5",
+      "validation_rows": 1972
+    }
+  ],
+  "schema_version": 2,
+  "source_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "split_id": "bb7f93e20224c704e5b7a2eaed0bf8b01803f0d95f29ca0b6439413318e6b82a",
+  "training_fingerprint": "af8175b5d47c1c86fd80e5f4e86107081f7a0a1a24fbba38e4f080064d8328c6",
+  "training_rows": 9864
+}

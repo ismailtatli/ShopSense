@@ -1,0 +1,10 @@
+{
+  "record": {
+    "phase": "cv",
+    "reserved_seconds": 300,
+    "started_utc": "2026-11-07T00:13:45.168567+00:00",
+    "task": "a81a90ef42060ae97890396a4926044fa3bcb204761f24bdb380318d85f675ac:4"
+  },
+  "schema_version": 1,
+  "sha256": "3215d025979b817f0a1930ec3f40263796eb0409bc59cb5b0427ebd6c46fd92c"
+}

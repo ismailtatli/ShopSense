@@ -1,0 +1,21 @@
+{
+  "baseline_command": [
+    ".venv/bin/python",
+    "-m",
+    "pytest",
+    "-q"
+  ],
+  "baseline_exit_code": 0,
+  "baseline_reported_seconds": 100.55,
+  "baseline_tests": 464,
+  "fixture_errors": 0,
+  "fixture_failures": 0,
+  "fixture_junit_sha256": "d9d74211e38151fa471ac5b58f45812fb15f7124775dddcd9da73a5447c4b61b",
+  "fixture_skipped": 0,
+  "fixture_tests": 34,
+  "format_exit_code": 0,
+  "holdout_inference_calls": 0,
+  "lint_exit_code": 0,
+  "synthetic_figure_files_checked": 24,
+  "training_only_models_checked": 10
+}

@@ -1,0 +1,9 @@
+{
+  "record": {
+    "evaluation_id": "d3074944ca39d2cee7461d4c0ee2be0ce956860959e452e997fe64bf9782bcbb",
+    "inference_started": true,
+    "model_id": "9af6bf82948aa5c232f1fc371e60aca12c33e4ae8d1707ef650bc3f13d4dbefb"
+  },
+  "schema_version": 1,
+  "sha256": "26ee7863c80df40c5ae39431af35b4b620e7f3cc12bf0c857719442aa278ccad"
+}
