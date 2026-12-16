@@ -1,93 +1,127 @@
-# ShopSense — Online Purchase Intention Prediction
+# ShopSense
 
-**Student:** İsmail Tatlı · **Student ID:** 220303044  
-**Course:** Data Mining · **Instructor:** Assoc. Prof. Dr. Nazife ÇEVİK  
-**Dataset:** UCI Online Shoppers Purchasing Intention (ID 468)
+**Online Purchase Intention Prediction Using Comparative Data Mining Algorithms**
 
-ShopSense is an offline-capable, presentation with Turkish explanations and English technical terminology of a completed Data Mining study. It compares **Decision Tree, SVM, MLP and Random Forest** for binary purchase-intention classification. A **Dummy majority-class classifier** appears only as an evaluation reference. The 17-feature models are used in the live demonstration; the original 10 saved model files and all 128 trusted scientific artifacts remain unchanged.
+ShopSense is a reproducible Data Mining project that compares four classification algorithms on the UCI Online Shoppers Purchasing Intention dataset. It includes the original data, preprocessing and training code, frozen experiment outputs, saved models, and a four-page Streamlit application for exploring results and running predictions.
 
-## Project map — files to show during the presentation
+## Dataset
 
-Open this single **ShopSense** folder in VS Code. Launch from this folder with
-`sh run_demo.sh` after setup. All source, data, models and results are inside it.
+| Attribute | Description |
+| --- | --- |
+| Source | [UCI Online Shoppers Purchasing Intention, ID 468](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset) |
+| Observations | 12,330 online shopping sessions |
+| Predictors | 17 numerical and categorical attributes |
+| Target | `Revenue`: whether the session resulted in a purchase |
+| Class distribution | 10,422 non-purchase sessions; 1,908 purchase sessions |
+| License | [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) |
 
-| What the instructor asks for | File to open |
-|---|---|
-| Main application / entry point | [`app/streamlit_app.py`](app/streamlit_app.py) |
-| Four presentation pages | [`src/shopsense/dashboard_final_en.py`](src/shopsense/dashboard_final_en.py) |
-| Algorithm definitions and pipelines | [`src/shopsense/modeling.py`](src/shopsense/modeling.py) — `pipeline()` |
-| Preprocessing: encoding, imputation, scaling | [`src/shopsense/preprocessing.py`](src/shopsense/preprocessing.py) — `build_preprocessor()` |
-| Model fitting: the actual `.fit(...)` call | [`src/shopsense/optimization.py`](src/shopsense/optimization.py) — `checked_fit()` |
-| Frozen Cross-Validation, search and final fits | [`src/shopsense/search.py`](src/shopsense/search.py) — `_run_fold_v2()`, `_run_refit_v2()`; SVC recovery uses [`src/shopsense/svc_recovery.py`](src/shopsense/svc_recovery.py) |
-| Approved training-run orchestration | [`scripts/run_phase03b_r2.py`](scripts/run_phase03b_r2.py), [`src/shopsense/recovery.py`](src/shopsense/recovery.py) |
-| Metrics and independent evaluation code | [`src/shopsense/scoring.py`](src/shopsense/scoring.py), [`src/shopsense/evaluation.py`](src/shopsense/evaluation.py) |
-| Live prediction from the saved models | [`src/shopsense/dashboard_inference.py`](src/shopsense/dashboard_inference.py) — `predict()` |
-| Original data | [`data/raw/online_shoppers_intention.csv`](data/raw/online_shoppers_intention.csv) |
-| Frozen split, CV and parameter settings | `data/splits/v1/`, `configs/modeling-v2.toml`, `configs/training-v2.toml` |
-| Ten saved models | `artifacts/training/v2/8c8a5865b33be1aede5b955107ba1dd5564c50fb48b1d843a1dcca98a576864d/models/` — each bundle contains `pipeline.joblib` and its integrity manifest |
-| Completed scientific results | `artifacts/evaluation/v1/`, `artifacts/eda/v1/`, `artifacts/presentation/v1/` |
+The original CSV is included in [`data/raw/`](data/raw/). Source attribution, acquisition metadata, and the dataset checksum are documented in [`docs/DATA_PROVENANCE.md`](docs/DATA_PROVENANCE.md).
 
-For a code walkthrough: **main → pipeline → preprocessing → checked_fit → CV → evaluation**.
-The training and evaluation files are shown as source during the presentation;
-the live application loads the existing verified models without retraining or repeating holdout evaluation.
+## Methodology
 
-## Setup and launch
+The study compares **Decision Tree (DT)**, **Support Vector Machine (SVM)**, **Multilayer Perceptron (MLP)**, and **Random Forest (RF)**. A majority-class **Dummy Classifier** provides a baseline.
 
-The saved models were verified on **macOS Apple Silicon, Python 3.13.9**, with the exact pinned project dependencies. This environment matters because the trusted model loader validates Python and package versions. Other platforms have not been independently validated.
+- **Data partitioning:** a frozen Training Set of 9,864 sessions and an independent Test Set of 2,466 sessions. Identical predictor vectors are grouped to prevent overlap between partitions and Cross-Validation folds.
+- **Model selection:** five-fold stratified group-aware Cross-Validation on the Training Set. Average Precision is the primary selection metric; Random Forest was selected before independent Test Set evaluation.
+- **Preprocessing:** model-specific pipelines handle numerical transformations and One-Hot Encoding. Coded identifiers such as `Browser` and `Region` are treated as categorical variables. Learned preprocessing is fitted within each training fold.
+- **Class Imbalance:** unweighted and balanced-weight configurations are compared. SMOTE is not applied, and observed Outliers are retained.
+- **Feature sensitivity:** separate experiments use all 17 predictors and 16 predictors excluding `PageValues`. Their results remain distinct.
 
-From the extracted ZIP's **ShopSense** folder:
+The repository preserves 10 model bundles: five model families across the two feature sets. Configuration files and experiment artifacts record the bounded parameter search, optimization diagnostics, selected parameters, and evaluation results.
+
+## Results
+
+The following results are read from the saved independent Test Set evaluation for the **17-feature** models. The positive class is `Revenue = 1`; all metrics below are expressed on a 0–1 scale.
+
+| Model | Accuracy | Precision | Recall | F1-score | ROC-AUC | Average Precision |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Decision Tree | 0.8475 | 0.5047 | 0.8482 | 0.6328 | 0.9204 | 0.6855 |
+| Support Vector Machine | 0.8938 | 0.7308 | 0.4974 | 0.5919 | 0.8907 | 0.7022 |
+| Multilayer Perceptron | 0.8921 | 0.6726 | 0.5916 | 0.6295 | 0.9121 | 0.6932 |
+| Random Forest | 0.9124 | 0.7627 | 0.6309 | 0.6905 | 0.9372 | 0.7680 |
+| Dummy Classifier | 0.8451 | 0.0000 | 0.0000 | 0.0000 | 0.5000 | 0.1549 |
+
+Random Forest was selected using Training Set Cross-Validation, rather than these Test Set results. The Dummy Classifier's Accuracy illustrates why Accuracy alone is insufficient for this imbalanced dataset.
+
+Saved evaluation tables, Confusion Matrices, and ROC and Precision–Recall curves are available under [`artifacts/evaluation/v1/`](artifacts/evaluation/v1/).
+
+## Application
+
+| Page | Content |
+| --- | --- |
+| Dataset | Dataset provenance, class distribution, feature definitions, and training-only exploratory analysis |
+| Preparation | Missing Values, Outliers, Feature Scaling, One-Hot Encoding, and Class Weighting evidence |
+| Models & Results | Algorithm descriptions, Hyperparameter Tuning, metric comparisons, horizontal charts, common ROC curves, Confusion Matrices, and Feature Importance |
+| Live Demo | Three synthetic profiles, editable inputs, and predictions from all four classifiers using the same 17-feature session |
+
+The interface uses Turkish explanations with English technical terminology. It loads saved models and verified local artifacts; application startup and prediction do not retrain models or repeat Test Set evaluation. After dependency installation, the demo operates offline.
+
+## Installation
+
+The saved models were verified on **macOS Apple Silicon with Python 3.13.9**. The model loader checks environment compatibility and artifact integrity. Use the pinned dependencies; other platforms and Python versions have not been independently validated.
 
 ```bash
+git clone https://github.com/ismailtatli/ShopSense.git
+cd ShopSense
 python3.13 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python -m pip install --no-deps --no-build-isolation -e .
 .venv/bin/python -m pip check
+```
+
+Ensure that `python3.13` resolves to **Python 3.13.9** before creating the environment. The dependency entry point is [`requirements.txt`](requirements.txt), which includes the pinned lock files under [`requirements/`](requirements/).
+
+## Run
+
+From the repository root:
+
+```bash
 sh run_demo.sh
 ```
 
-The launcher always uses this project's `.venv/bin/python`, even when Anaconda
-is active. Do not use a global `streamlit` command: the frozen model loader rejects
-incompatible environments. For example, the verified scikit-learn version is
-**1.9.1**, whereas the failing Anaconda environment used **1.7.2**. Install all
-included pins, including the editable `shopsense` package; retain model integrity checks.
-The direct equivalent is `.venv/bin/python -m streamlit run app/streamlit_app.py`.
+Open [http://localhost:8501](http://localhost:8501). The launcher uses the repository's `.venv` environment. The equivalent direct command is:
 
-Then open `http://127.0.0.1:8501`. Once dependencies are installed, the live presentation uses locally saved data and models. It does not download datasets, train models or retune outcomes.
+```bash
+.venv/bin/python -m streamlit run app/streamlit_app.py
+```
 
-## Presentation route (about 5–6 minutes)
+## Repository Structure
 
-1. **Dataset.** Introduce the purchase/no-purchase target, UCI provenance, the 12,330 historical sessions, 17 predictors and class imbalance. The expandable section contains training-only month rates, a correlation heatmap and the full data dictionary.
-2. **Hazırlık.** Show the frozen train/test split and five preprocessing checks: missing values, outliers, feature scaling, one-hot encoding and class imbalance. Open the evidence tabs if asked. No SMOTE or arbitrary outlier deletion is claimed.
-3. **Modeller ve Sonuçlar.** Show the four classifiers and one Dummy reference in a single performance table. Review the **common ROC plot** and selected model **Confusion Matrix**. Open hyperparameter tuning and feature-importance details for the instructor; Average Precision selected the primary Random Forest using training CV.
-4. **Canlı Demo.** Choose a synthetic browsing profile, optionally edit product pages viewed and visitor type, and click **Run Prediction**. All four trained classifiers predict the **same 17-field input**; other inputs are visible in the advanced panel. SVM's margin is not labeled a probability.
+| Path | Purpose |
+| --- | --- |
+| [`app/streamlit_app.py`](app/streamlit_app.py) | Application entry point |
+| [`src/shopsense/`](src/shopsense/) | Data validation, analysis, preprocessing, modeling, evaluation, and dashboard modules |
+| [`src/shopsense/preprocessing.py`](src/shopsense/preprocessing.py) | Preprocessing pipeline construction |
+| [`src/shopsense/modeling.py`](src/shopsense/modeling.py) | Estimator definitions and model-specific pipelines |
+| [`src/shopsense/search.py`](src/shopsense/search.py) | Cross-Validation, candidate evaluation, and final fitting implementation |
+| [`src/shopsense/evaluation.py`](src/shopsense/evaluation.py) | Independent evaluation implementation |
+| [`src/shopsense/dashboard_inference.py`](src/shopsense/dashboard_inference.py) | Validated inference from saved models |
+| [`configs/`](configs/) | Frozen experiment configuration and artifact catalog |
+| [`data/`](data/) | Original dataset and frozen partition assignments |
+| [`artifacts/`](artifacts/) | Scientific outputs, optimization diagnostics, model bundles, and dashboard analysis |
+| [`tests/`](tests/) | Application and inference tests |
+| [`report.pdf`](report.pdf) | Academic report |
 
-### Key scientific cautions
+## Verification and Reproducibility
 
-- `Revenue` is the observed binary session outcome. Scores are not calibrated purchase probabilities or guarantees of future customer behavior.
-- The data are historical; feature timing (especially `PageValues`) and external validity remain uncertain. A saved optional 16-feature sensitivity analysis is not proof of causation or leakage.
-- Dummy always predicts the majority class; its high Accuracy with zero purchase Recall explains why additional metrics matter.
-- Some MLP fits reached their recorded iteration budget; convergence must not be claimed.
-- No holdout evaluation, refitting, retraining, model re-selection or prediction threshold optimization occurs on app launch.
+```bash
+.venv/bin/python -m pytest -q
+```
 
-## Files and submission
+The application verifies the hashes of 128 trusted scientific files and validates saved model bundles before inference. Dataset provenance and experiment records retain checksums, random seeds, configuration, and environment information. The source code for training and evaluation is included for inspection; neither process is required to run the dashboard.
 
-- `app/streamlit_app.py` — the single launch entry point for the approved four-page dashboard.
-- `src/shopsense/dashboard_final_en.py` and `dashboard_final_theme_en.py` — Turkish-explained presentation layer and visual tokens.
-- `src/shopsense/` — original scientific source, preprocessing, training, evaluation and validated inference.
-- `data/`, `configs/`, `requirements/`, `artifacts/` — UCI source data, configuration, saved models and frozen scientific outputs.
-- `docs/data-mining-template.pdf` — original instructor instructions.
+## Interpretation and Limitations
 
-**Submission:** Upload the project ZIP under the instructor's current `ID_NameSurname` filename rule. Submit the separate **one-page printed report** on the course date. No slide deck is required.
+- Predictions describe the historical session outcome represented by `Revenue`; they are not guarantees of future customer behavior.
+- SVM outputs are decision scores, not probabilities. Scores from the other classifiers are not calibrated purchase probabilities.
+- `PageValues` availability at prediction time requires care. The separate 16-feature experiment is a sensitivity analysis, not proof of causality or leakage.
+- Some MLP fits reached their fixed iteration budget. Finite, budget-capped results are recorded without claiming convergence.
+- Feature Importance describes model behavior and does not establish causal relationships.
+- Performance on this historical dataset does not establish generalization to another retailer or a current production environment.
 
-**Data attribution:** Sakar & Kastro (2018), *Online Shoppers Purchasing Intention Dataset*, UCI Machine Learning Repository, [DOI: 10.24432/C5F88Q](https://doi.org/10.24432/C5F88Q), CC BY 4.0.
+## Attribution
 
-## UI verification
+**Author:** İsmail Tatlı · **Student ID:** 220303044
+**Course:** Data Mining · **Instructor:** Assoc. Prof. Dr. Nazife ÇEVİK
 
-Run the included application tests with `.venv/bin/python -m pytest -q`.
-The navigation has four pages: Dataset, Hazırlık, Modeller ve Sonuçlar and Canlı Demo.
-Explanations are Turkish; technical terms, Feature identifiers and internal model IDs remain unchanged.
-Before/After shows actual data transformations, not a separate model-performance experiment.
-
-The Models & Results page includes a Horizontal Bar Chart for the six existing primary metrics.
-Metric selection changes the view only; the CV-selected primary model and scientific results remain fixed.
-Algorithm display names use full names followed by abbreviations; model IDs remain unchanged.
+**Dataset citation:** Sakar, C. & Kastro, Y. (2018). *Online Shoppers Purchasing Intention Dataset*. UCI Machine Learning Repository. [https://doi.org/10.24432/C5F88Q](https://doi.org/10.24432/C5F88Q). Dataset licensed under CC BY 4.0.
